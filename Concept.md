@@ -6,6 +6,8 @@ All `files` inside `config/fuji` are called `configuration file`
 # Module
 A `module` means a `standalone` unit to provide a purpose.
 
+> `Standalone` means that all the codes about a module are separated, if some modules just don't work, you can `disable the whole module`. (A disabled module will works like the code never exists.)
+
 e.g. `ChatModule` to provide basic chat functions.
 e.g. `TpaModule` to provide `tpa` commands.
 
