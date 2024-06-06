@@ -80,7 +80,11 @@ The runtime-control configuration file is `config.json`, which controls whether 
     "command_cooldown": {
       "enable": "false",
       "command_regex_2_cooldown_ms@comment": "Use regex language to define issued command cooldown. The cooldown for each command is per-player, no globally.",
-      "command_regex_2_cooldown_ms": {}
+      "command_regex_2_cooldown_ms": {
+        "download\\s*": 120000,
+        "rw tp (overworld|the_nether|the_end)": 120000,
+        "chunks\\s*": 60000
+      }
     },
     "top_chunks": {
       "enable": "false",
@@ -91,7 +95,64 @@ The runtime-control configuration file is `config.json`, which controls whether 
       "hide_location@comment": "Should we hide the chunk-position for a laggy-chunk?",
       "hide_location": "true",
       "type2score@comment": "The dict to define how laggy a type(entity/entity_block) should be.",
-      "type2score": {}
+      "type2score": {
+        "entity.minecraft.armor_stand": 10,
+        "block.minecraft.jukebox": 35,
+        "block.minecraft.beehive": 15,
+        "entity.minecraft.falling_block": 10,
+        "entity.minecraft.item": 10,
+        "block.minecraft.beacon": 35,
+        "entity.minecraft.zoglin": 8,
+        "entity.minecraft.vindicator": 20,
+        "entity.minecraft.villager": 25,
+        "entity.minecraft.bee": 15,
+        "block.minecraft.mob_spawner": 100,
+        "entity.minecraft.endermite": 5,
+        "entity.minecraft.chest_boat": 5,
+        "block.minecraft.conduit": 40,
+        "entity.minecraft.cow": 3,
+        "block.minecraft.piston": 10,
+        "block.minecraft.comparator": 5,
+        "entity.minecraft.creeper": 3,
+        "entity.minecraft.item_frame": 3,
+        "entity.minecraft.skeleton": 2,
+        "entity.minecraft.cat": 8,
+        "entity.minecraft.glow_item_frame": 3,
+        "entity.minecraft.player": 15,
+        "block.minecraft.trapped_chest": 2,
+        "entity.minecraft.zombie": 4,
+        "block.minecraft.chest": 1,
+        "block.minecraft.dispenser": 10,
+        "block.minecraft.furnace": 3,
+        "entity.minecraft.zombified_piglin": 5,
+        "entity.minecraft.ravager": 80,
+        "entity.minecraft.panda": 5,
+        "entity.minecraft.tnt": 70,
+        "entity.minecraft.chicken": 3,
+        "entity.minecraft.piglin": 2,
+        "entity.minecraft.spider": 2,
+        "default": 1,
+        "entity.minecraft.evoker": 20,
+        "entity.minecraft.enderman": 4,
+        "entity.minecraft.boat": 5,
+        "block.minecraft.smoker": 3,
+        "entity.minecraft.hopper_minecart": 20,
+        "block.minecraft.hopper": 8,
+        "entity.minecraft.pillager": 20,
+        "entity.minecraft.mooshroom": 3,
+        "entity.minecraft.zombie_villager": 8,
+        "entity.minecraft.wither": 55,
+        "block.minecraft.daylight_detector": 25,
+        "block.minecraft.blast_furnace": 4,
+        "entity.minecraft.guardian": 6,
+        "block.minecraft.dropper": 10,
+        "entity.minecraft.drowned": 2,
+        "entity.minecraft.sheep": 5,
+        "block.minecraft.barrel": 1,
+        "entity.minecraft.vex": 20,
+        "entity.minecraft.experience_orb": 3,
+        "entity.minecraft.wolf": 8
+      }
     },
     "chat": {
       "enable": "false",
@@ -300,7 +361,12 @@ The runtime-control configuration file is `config.json`, which controls whether 
     "system_message": {
       "enable": "false",
       "key2value@comment": "The language key in `lang/en_us.json` to hijack.",
-      "key2value": {}
+      "key2value": {
+        "multiplayer.player.joined": "\u003crainbow\u003e+ %s",
+        "multiplayer.disconnect.not_whitelisted": "\u003crainbow\u003ePlease apply a whitelist first!",
+        "death.attack.explosion.player": "\u003crainbow\u003e%1$s booooooom because of %2$s",
+        "commands.seed.success": "\u003crainbow\u003e Seeeeeeeeeeed: %s"
+      }
     },
     "enderchest": {
       "enable": "false"
