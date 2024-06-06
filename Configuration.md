@@ -8,7 +8,6 @@ This page explains files in `config/fuji/`.
 
 The runtime-control configuration file is `config.json`, which controls whether to enable/disable a `module`
 
-<details>
 ```
 {
   "common": {
@@ -484,4 +483,3 @@ The runtime-control configuration file is `config.json`, which controls whether 
   }
 }
 ```
-</details>
