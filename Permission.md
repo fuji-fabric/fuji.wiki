@@ -1,5 +1,6 @@
 # Permission
 
+## Introduction
 Fuji uses a low-level permission system (The mojang vanilla permission system includes the following permission-level 0/1/2/3/4/op)
 
 Most of the commands provides by fuji requires `no permission` to use.
@@ -9,8 +10,8 @@ However, if you really want to define `permission` for each `command`, you can u
 
 **The `CommandPermissionModule` is used to `override` the `required permission of the command`.**
 
----
-Example 1
+## Example
+### Example 1
 
 The command `/seed` provided by mojang requires `no permission`, but requires the `permission-level` to be `op`.
 
@@ -18,8 +19,7 @@ Let's say you **want** to let normal players to use `/seed` command, but you don
 Then you can grant `/lp group default permission set fuji.seed true` (This means `override` the `required permission of the command` to `fuji.seed`) for them.
 >  
 
----
-Example 2
+### Example 2
 
 The command `/list` provides by mojang requires `no permision`.
 
@@ -27,8 +27,7 @@ Let's say you **don't want** to let normal players to use `/list` command.
 But since this command requires `no permission`, so you can't ban it via `luckperms`.
 In this case, you can grant `/lp group default permission set fuji.list false` (This means `override` the `required permission of the command` to `fuji.list`) for them.
 
----
-Example 3
+### Example 3
 
 You want to undo the overrides.
 
