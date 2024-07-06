@@ -2,9 +2,6 @@
 
 _**By default, all the modules are disabled, and this mod does nothing to the vanilla minecraft.**_
 
-<details>
-<summary>Click here to display all the modules</summary>
-
 ## PvpModule
 provides a command to toggle the pvp status. (/pvp [on/off/status/list])
 <img src="https://github.com/SakuraWald/fuji-fabric/raw/1.20.2/.github/images/pvp-toggle.gif" alt="module presentation gif">
@@ -235,5 +232,3 @@ provides command alias so that you can alias existed commands in a short name.
 
 ## CommandRewriteModule
 provides command rewrite so that you can use regex to rewrite the command players issued.
-
-</details>
