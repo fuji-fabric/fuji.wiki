@@ -112,6 +112,9 @@ a fix patch for ServerWorld#PlayerList, to avoid CME in player-list (e.g. someti
 ## FixWhitelist module
 for offline whitelist, this makes whitelist ONLY compare the username and ignore UUID!
 
+## CommandPermission module
+No documentation.
+
 ## Head module
 This module provides `/head` command, so that players can buy custom-head.
 
@@ -139,6 +142,9 @@ Bypass the max players limit of the server.
 
 ## Config module
 This module provides `/fuji reload` command, so that you can reload modules in game.
+
+## Test module
+No documentation.
 
 ## Hat module
 This module provides `/hat` command.
