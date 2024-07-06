@@ -1,4 +1,44 @@
 # Permission
-This mod uses a low-level permission system, which means that most of the admin commands are required level-permission to use. However, if you really want a command-permission-node for every command, you can use the `fuji-command-permission` module (This module adds a prefix command-permission for ALL commands, even the command is not provided by this mod!).
 
-> In other words, most of the commands doesn't require any permission to use, but if you want, you can use `CommandPermissionModule` to add a prefix-permission for every command!
+Fuji uses a low-level permission system (The mojang vanilla permission system includes the following permission-level 0/1/2/3/4/op)
+
+Most of the commands provides by fuji requires `no permission` to use.
+Some of the commands requires the `permission-level` to be `op` to use.
+
+However, if you really want to define `permission` for each `command`, you can use `CommandPermissionModule`.
+
+**The `CommandPermissionModule` is used to `override` the `required permission of the command`.**
+
+---
+Example 1
+
+The command `/seed` provided by mojang requires `no permission`, but requires the `permission-level` to be `op`.
+
+Let's say you **want** to let normal players to use `/seed` command, but you don't want to set `op` for them.
+Then you can grant `/lp group default permission set fuji.seed true` (This means `override` the `required permission of the command` to `fuji.seed`) for them.
+>  
+
+---
+Example 2
+
+The command `/list` provides by mojang requires `no permision`.
+
+Let's say you **don't want** to let normal players to use `/list` command.
+But since this command requires `no permission`, so you can't ban it via `luckperms`.
+In this case, you can grant `/lp group default permission set fuji.list false` (This means `override` the `required permission of the command` to `fuji.list`) for them.
+
+---
+Example 3
+
+You want to undo the overrides.
+
+Just issue `/lp group default permission set fuji.seed unset`.
+
+
+
+
+
+
+
+
+
