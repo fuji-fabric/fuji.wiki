@@ -119,10 +119,10 @@ auto deop an op-player when he leaves the server.
 makes every EnderPortal generate its own Obsidian Platform (Up to 128 in survival-mode, you can even use creative-mode to build more Ender Portal and more ObsidianPlatform. Please note that: all the obsidian-platform are vanilla-respect, which means they have the SAME chunk-layout and the SAME behaviour as vanilla obsidian-platform which locates in (100,50,0))
 <img src="https://github.com/SakuraWald/fuji-fabric/raw/1.20.2/.github/images/multi-obsidian-platform.gif" alt="module presentation gif">
 
-## StrongerPlayerListModule
+## FixPlayerListCMEModule
 a fix patch for ServerWorld#PlayerList, to avoid CME in player-list (e.g. sometimes tick-entity and tick-block-entity will randomly crash the server because of player-list CME)
 
-## WhitelistFixModule
+## FixWhitelistModule
 for offline whitelist, this makes whitelist ONLY compare the username and ignore UUID!
 
 ## CommandSpyModule
