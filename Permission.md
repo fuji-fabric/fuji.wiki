@@ -9,7 +9,7 @@ Some of the commands requires the `permission-level` to be `op` to use.
 
 However, if you really want to define `permission` for each `command`, you can use `CommandPermissionModule`.
 
-**The `CommandPermissionModule` is used to `override` the `required permission of the command`.**
+**In short, the `CommandPermissionModule` is used to `override` the `required permission of the command`.**
 
 ## Example
 ### Example 1
