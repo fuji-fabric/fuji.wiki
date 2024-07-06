@@ -1,6 +1,8 @@
 # Modules
 
-_**By default, all the modules are disabled, and this mod does nothing to the vanilla minecraft.**_
+_**By default, all the modules are disabled.**_
+
+_**To get more detailed documentation, read [the runtime-control configuration](https://github.com/sakurawald/fuji-fabric/blob/dev/src/main/java/io/github/sakurawald/config/model/ConfigModel.java)**_
 
 ## PvpModule
 provides a command to toggle the pvp status. (/pvp [on/off/status/list])
