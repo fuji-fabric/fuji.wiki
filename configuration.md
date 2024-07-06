@@ -8,13 +8,14 @@ This page explains files in `config/fuji/`.
 > 
 > See [all configuration files](https://github.com/sakurawald/fuji-fabric/tree/dev/src/main/java/io/github/sakurawald/config/model)
 
-## The Runtime-Control Configuration File
+## Explanation
+### The Runtime-Control Configuration File
 
 The runtime-control configuration file is `config.json`, which controls whether to enable/disable a `module`
 
 See: [the runtime-control configuration file](https://github.com/sakurawald/fuji-fabric/blob/dev/src/main/java/io/github/sakurawald/config/model/ConfigModel.java)
 
-## Single-Module Configuration File
+### Single-Module Configuration File
 The single-module configuration is for a `module`. Some module will generate its own module configuration.
 
 ## FAQ
