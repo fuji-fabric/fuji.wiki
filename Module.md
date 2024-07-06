@@ -113,7 +113,7 @@ a fix patch for ServerWorld#PlayerList, to avoid CME in player-list (e.g. someti
 for offline whitelist, this makes whitelist ONLY compare the username and ignore UUID!
 
 ## CommandPermission module
-No documentation.
+See [permission](https://github.com/sakurawald/fuji-fabric/wiki/Permission)
 
 ## Head module
 This module provides `/head` command, so that players can buy custom-head.
