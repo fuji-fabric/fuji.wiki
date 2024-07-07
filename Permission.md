@@ -1,7 +1,7 @@
 # Permission
 
 ## Introduction
-Fuji uses a low-level permission system (The mojang vanilla permission system includes the following permission-level 0/1/2/3/4/op)
+Fuji uses the mojang vanilla permission system which includes the following permission-level: 0/1/2/3/4/op
 
 Most of the commands provides by fuji requires `no permission` to use.
 
