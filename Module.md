@@ -144,7 +144,9 @@ Bypass the max players limit of the server.
 This module provides `/fuji reload` command, so that you can reload modules in game.
 
 ## Test module
-No documentation.
+This module provides some test commands for development.
+This module only works in development-environment.
+If you enable this module in a production-environment, then nothing will happen.
 
 ## Hat module
 This module provides `/hat` command.
@@ -265,4 +267,19 @@ The requirement of comamnd-node is extended.
 
 ## CommandRewrite module
 This module provides command rewrite, so that you can use `regex language` to rewrite the `command line` a player issued.
+
+## Loom module
+This module provides `/loom` command.
+
+## Cartography module
+This module provides `/cartography` command.
+
+## Smithing module
+This module provides `/smithing` command.
+
+## World module
+This module provides `/world` command, which teleport the player to target dimension.
+
+## Realname module
+This module provides `/realname` command.
 
