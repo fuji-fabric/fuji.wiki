@@ -283,3 +283,6 @@ This module provides `/world` command, which teleport the player to target dimen
 ## Realname module
 This module provides `/realname` command.
 
+## Protect module
+This module provides damage-cancel by permission.
+
