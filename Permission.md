@@ -17,7 +17,7 @@ However, if you really want to define `permission` for each `command`, you can u
 The command `/seed` provided by mojang requires `no permission`, **but requires the `permission-level` to be `op`**.
 
 Let's say you **want** to let normal players to use `/seed` command, but you don't want to set `op` for them.
-Then you can grant `/lp group default permission set fuji.seed true` (This means `override` the `required permission of the command` to `fuji.seed`) for them.
+Then you can grant `/lp group default permission set fuji.permission.seed true` (This means `override` the `required permission of the command` to `fuji.permission.seed`) for them.
 >  
 
 ### Example 2
@@ -26,13 +26,13 @@ The command `/list` provides by mojang requires `no permision`.
 
 Let's say you **don't want** to let normal players to use `/list` command.
 But since this command requires `no permission`, so you can't ban it via `luckperms`.
-In this case, you can grant `/lp group default permission set fuji.list false` (This means `override` the `required permission of the command` to `fuji.list`) for them.
+In this case, you can grant `/lp group default permission set fuji.permission.list false` (This means `override` the `required permission of the command` to `fuji.permission.list`) for them.
 
 ### Example 3
 
 You want to undo the overrides.
 
-Just issue `/lp group default permission set fuji.seed unset`.
+Just issue `/lp group default permission set fuji.permission.seed unset`.
 
 
 
