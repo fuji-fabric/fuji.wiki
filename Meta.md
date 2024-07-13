@@ -2,6 +2,7 @@
 
 ## Description
 A `meta` which is used for option purpose is like a `permission`.
+
 You can grant a `meta` for a `player` or `group` in a similar way.
 
 > A `meta` **is not** a `permission`, you can't use the way `/lp group default permission ...` to set a `meta`
