@@ -3,6 +3,7 @@
 * [Module](./Module)
 * [Configuration](./Configuration)
 * [Permission](./Permission)
+* [Meta](./Meta)
 * [Diagnosis](./Diagnosis)
 * [Optimization](./Optimization)
 * [Development](./Development)

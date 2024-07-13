@@ -11,6 +11,8 @@ However, if you really want to define `permission` for each `command`, you can u
 
 **In short, the `CommandPermissionModule` is used to `override` the `required permission of the command`.**
 
+> Please note that, some modules support `meta`, see also: [meta](https://github.com/sakurawald/fuji-fabric/wiki/Meta)
+
 ## Example
 ### Example 1
 
