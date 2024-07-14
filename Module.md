@@ -49,7 +49,11 @@ This module provides chat custom.
 
 Command: /chat
 
-You can also insert some placeholder in chat message: `pos`
+Features:
+- You can insert `placeholder` in the chat message, like `%world:name%`
+- 
+
+
 
 ## Skin module
 This module provides player skin management.
@@ -84,7 +88,7 @@ This module provides `/deathlog` command.
 Log player's inventory when he die, so that we can restore his inventory later.
 
 ## MainStats module
-This module provides some useful stats, you can use the stats placeholder with ChatModule and MotdModule
+This module provides some useful stats, you can use the stats playerSumUpPlaceholder with ChatModule and MotdModule
 
 Placeholders: total_playtime, total_mined, total_placed, total_killed and total_moved (We call these 5 stats `MainStats`).
 You can use these placeholders in `Chat module` and `MOTD module`
