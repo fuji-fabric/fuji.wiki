@@ -88,7 +88,7 @@ This module provides `/deathlog` command.
 Log player's inventory when he die, so that we can restore his inventory later.
 
 ## MainStats module
-This module provides some useful stats, you can use the stats playerSumUpPlaceholder with ChatModule and MotdModule
+This module provides some useful stats, you can use the stats sumUpPlaceholder with ChatModule and MotdModule
 
 Placeholders: total_playtime, total_mined, total_placed, total_killed and total_moved (We call these 5 stats `MainStats`).
 You can use these placeholders in `Chat module` and `MOTD module`
