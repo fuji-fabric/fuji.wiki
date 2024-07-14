@@ -5,7 +5,7 @@
 > _**By default, all the modules are disabled.**_
 
 ## ResourceWorld module
-This module adds another 3 worlds called `resource world`: resrouce_overworld, resource_nether, resource_the_end .
+This module adds another 3 worlds called `resource world`: resource_overworld, resource_nether, resource_the_end .
 
 Command: /rw
 
@@ -49,11 +49,40 @@ This module provides chat custom.
 
 Command: /chat
 
-Features:
-- You can insert `placeholder` in the chat message, like `%world:name%`
-- 
+Feature:
+- You can create your own `regex transformaer` to repalce the input message.
+- You can insert any `placeholder` like `%world:name%` in the chat message. (See more placeholders in: https://placeholders.pb4.eu/user/default-placeholders/)
+- You can insert player's prefix and suffix. Just insert `fuji:player_prefix` and `fuji:player_suffix`.
+    Requires `luckperms` installed`. See also: https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta
+    After you installed `luckperms` mod, just issue `/lp group default meta setprefix <yellow>[awesome]` to assign prefix.
+    Don't forget to change the format of `Chat module`, and issue `/fuji reload`
+- You can insert `item`, `inv` and `ender` to display your `item in your hand`, `your inventory` and `your enderchest`
+- You can insert `@Steve` to mention another player.
+- You can insert `pos` to show the position.
+- You can use `mini-message language` to define complex format.
+    See: https://docs.advntr.dev/minimessage/format.html
+    See: https://placeholders.pb4.eu/user/quicktext
 
+Placeholder:
+- %fuji:item%
+- %fuji:inv%
+- %fuji:ender%
+- %fuji:pos%
+- %fuji:date%
+- %fuji:player_prefix%
+- %fuji:player_suffix%
 
+Note:
+- In vanilla minecraft, `chat message` is marked as `system message` and its type is `MessageType.CHAT`.
+
+  However, fuji will hijack the vanilla `chat message`, and `re-send` them as the type of `MessageType.SYSTEM`.
+  This means, if you use `Chat` module provides by fuji, then all the `MessageType.CHAT` message will be re-send as `MessageType.SYSTEM` message
+
+  In this case, you players will not need to download mods like `No Chat Reports`.
+  Any player can messages from other players, and `vaniila chat filter` will not work with `MessageType.SYSTEM`.
+
+  If you have some other mods that relative to chats, and they only works with `MessageType.CHAT`, then
+  these mods may not work.
 
 ## Skin module
 This module provides player skin management.
@@ -87,11 +116,22 @@ This module provides `/deathlog` command.
 
 Log player's inventory when he die, so that we can restore his inventory later.
 
-## MainStats module
-This module provides some useful stats, you can use the stats sumUpPlaceholder with ChatModule and MotdModule
+## Placeholder module
+This module provides some extra `placeholder`.
+Extra placeholder:
+- %fuji:player_mined%
+- %fuji:server_mined%
+- %fuji:player_placed%
+- %fuji:server_placed%
+- %fuji:player_killed%
+- %fuji:server_killed%
+- %fuji:player_moved%
+- %fuji:server_moved%
+- %fuji:player_playtime%
+- %fuji:server_playtime%
 
-Placeholders: total_playtime, total_mined, total_placed, total_killed and total_moved (We call these 5 stats `MainStats`).
-You can use these placeholders in `Chat module` and `MOTD module`
+You also use [the default available placeholders](https://placeholders.pb4.eu/user/default-placeholders/)
+in anywhere. (Yeah, you can use `placeholder` in the `en_us.json` language file, it works)
 
 ## MultiObsidianPlatform module
 In vanilla minecraft, each `ender-portal` links to `the only one obsidian platform`.
@@ -223,6 +263,9 @@ This module provides `/extinguish` command.
 ## Home module
 This module provides `/home` command.
 
+Meta:
+- Integer `fuji.home.home_limit` # The home number per player limit.
+
 ## Ping module
 This module provides `/ping` command.
 
@@ -303,4 +346,24 @@ If you want to protect all the players from fall damage, you should do:
 
 If you grant permission `/lp group default permission set fuji.protect.*`, then it means cancel
 all the damage types inside the `damage_type_checklist`.
+
+## AntiBuild module
+This module provides anti-build purpose.
+
+Use-case: ban some item/block/entity
+
+Anti types:
+- break_block
+- place_block
+- interact_item
+- interact_block
+- interact_entity
+
+For example, let's say you want to ban TNT:
+1. add `minecraft:tnt` into `place_block` list
+
+And it's done.
+
+Use `/lp user <player> permission set fuji.anti_build.place_block.bypass.minecraft:tnt` to
+allow a player place the tnt.
 
