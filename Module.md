@@ -74,18 +74,6 @@ Placeholder:
 - %fuji:player_prefix%
 - %fuji:player_suffix%
 
-Note:
-- In vanilla minecraft, `chat message` is marked as `system message` and its type is `MessageType.CHAT`.
-
-  However, fuji will hijack the vanilla `chat message`, and `re-send` them as the type of `MessageType.SYSTEM`.
-  This means, if you use `Chat` module provides by fuji, then all the `MessageType.CHAT` message will be re-send as `MessageType.SYSTEM` message
-
-  In this case, you players will not need to download mods like `No Chat Reports`.
-  Any player can messages from other players, and `vaniila chat filter` will not work with `MessageType.SYSTEM`.
-
-  If you have some other mods that relative to chats, and they only works with `MessageType.CHAT`, then
-  these mods may not work.
-
 ## Skin module
 This module provides player skin management.
 
@@ -132,7 +120,7 @@ Extra placeholder:
 - %fuji:player_playtime%
 - %fuji:server_playtime%
 
-You also use [the default available placeholders](https://placeholders.pb4.eu/user/default-placeholders/)
+You can also use [the default available placeholders](https://placeholders.pb4.eu/user/default-placeholders/)
 in anywhere. (Yeah, you can use `placeholder` in the `en_us.json` language file, it works)
 
 ## MultiObsidianPlatform module
