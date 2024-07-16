@@ -131,7 +131,7 @@ This module makes each `ender-portal` links to its own `obsidian platform`.
 makes every EnderPortal generate its own Obsidian Platform (Up to 128 in survival-mode.
 You can even use creative-mode to build more Ender Portal and more ObsidianPlatform.
 
-Please note that: all the obsidian-platform are vanilla-respect, which means they have the SAME chunk-layout and the SAME behaviour as vanilla obsidian-platform which locates in (100,50,0))
+Please note that: all the obsidian-platform are vanilla-respect, which means they have the same chunk-layout and the same behaviour as vanilla obsidian-platform which locates in (100,50,0))
 
 Use-case: you want more `obsidian platform` for your redstone-struture.
 
@@ -372,4 +372,10 @@ And it's done.
 
 Use `/lp user <player> permission set fuji.anti_build.place_block.bypass.minecraft:tnt` to
 allow a player place the tnt.
+
+## Nickname module
+This module provides `/nickname` command.
+
+## Color module
+This module provides colorize for: sign, anvil
 
