@@ -57,8 +57,9 @@ Feature:
     After you installed `luckperms` mod, just issue `/lp group default meta setprefix <yellow>[awesome]` to assign prefix.
     Don't forget to change the format of `Chat module`, and issue `/fuji reload`
 - You can insert `item`, `inv` and `ender` to display your `item in your hand`, `your inventory` and `your enderchest`
-- You can insert `@Steve` to mention another player.
+- You can insert `Steve` to mention another player named `Steve`.
 - You can insert `pos` to show the position.
+- You can use `markdown language` to define simple format.
 - You can use `mini-message language` to define complex format.
 
     See: https://docs.advntr.dev/minimessage/format.html
@@ -84,7 +85,7 @@ This module provides `/back` command.
 This module provides `/tpa`, `/tpahere`, `/tpaacept` and `/tpadeny` commands.
 
 ## Works module
-This module provides `/work` command.
+This module provides `/works` command.
 
 A `work` means a project (a building, a red-stone device ...) that crafted by a player.
 
@@ -320,22 +321,28 @@ This module provides `/world` command, which teleport the player to target dimen
 ## Realname module
 This module provides `/realname` command.
 
-## Protect module
-This module provides damage-cancel by permission.
+## Multiplier module
+This module provides some `numeric multiplier`.
 
-For performance considered:
-1. This module only check damage_type inside this checklist.
-2. The permission is checked by cache.
+Supported numeric types:
+- damage
+- experience
 
-You can query damage_type list in minecraft using `/damage @r 1 <damage_type>`
+- Example 1
+If you want to `doubled` the damage from zombie to a player.
+You can set a meta by: `/lp group default meta set fuji.multiplier.damage.minecraft:zombie 2`
 
-For example,
-If you want to protect all the players from fall damage, you should do:
-1. add `minecraft:fall` into the `damage_type_checklist`.
-2. grant the permission for players: `/lp group default permission set fuji.protect.minecraft:fall`
+- Example 2
+If you want to cancel fall damage for all players. You can use `damage multiplier`.
+You can set a meta by: `/lp group default meta set fuji.multiplier.damage.minecraft:fall 0`
 
-If you grant permission `/lp group default permission set fuji.protect.*`, then it means cancel
-all the damage types inside the `damage_type_checklist`.
+- Example 3
+If you want to `doubled` all the damages to a player.
+You can set a meta by: `/lp group default meta set fuji.multiplier.damage.all 2`
+
+- Example 4
+If you want to `doubled` all the experience a player gained.
+You can set a meta by: `/lp group default meta set fuji.multiplier.experience.all 2`
 
 ## AntiBuild module
 This module provides anti-build purpose.
