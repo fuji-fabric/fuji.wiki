@@ -2,13 +2,13 @@
 {
   "common": {
     "quartz": {
-      # The fuji logger level.\nOptions: OFF/FATAL/ERROR/WARN/INFO/DEBUG/TRACE/ALL\n\nSet to `OFF` to supress all the messages from fuji.\nSet to `ALL` to display all the messages from fuji.\n
+      "logger_level@documentation": "The fuji logger level.\nOptions: OFF/FATAL/ERROR/WARN/INFO/DEBUG/TRACE/ALL\n\nSet to `OFF` to supress all the messages from fuji.\nSet to `ALL` to display all the messages from fuji.\n",
       "logger_level": "WARN"
     },
     "backup": {
-      # How many backup should we keep?
+      "max_slots@documentation": "How many backup should we keep?",
       "max_slots": "15",
-      # The list of `path resolver` to skip\n
+      "skip@documentation": "The list of `path resolver` to skip\n",
       "skip": [
         "head"
       ]
@@ -25,9 +25,9 @@
         "enable_the_nether": "true",
         "enable_the_end": "true"
       },
-      # When to auto reset resource worlds
+      "auto_reset_cron@documentation": "When to auto reset resource worlds",
       "auto_reset_cron": "0 0 20 * * ?",
-      # The seed for resource worlds: overworld, the_nether and the_end.\n\nYou don\u0027t need to input this field, since the `seed` field will randomly generated and write every time resource worlds gets reset.\n
+      "seed@documentation": "The seed for resource worlds: overworld, the_nether and the_end.\n\nYou don\u0027t need to input this field, since the `seed` field will randomly generated and write every time resource worlds gets reset.\n",
       "seed": "0"
     },
     "newbie_welcome": {
@@ -40,22 +40,22 @@
     },
     "teleport_warmup": {
       "enable": "false",
-      # The second to wait before the teleportation.
+      "warmup_second@documentation": "The second to wait before the teleportation.",
       "warmup_second": "3",
-      # How far should we cancel the teleportation.
+      "interrupt_distance@documentation": "How far should we cancel the teleportation.",
       "interrupt_distance": "1.0"
     },
     "motd": {
       "enable": "false",
       "enable_custom_server_icon": "true",
-      # Fuji will randomly pick a motd each time the player refresh server list.\n
+      "list@documentation": "Fuji will randomly pick a motd each time the player refresh server list.\n",
       "list": [
         "\u003cgradient:#FF66B2:#FFB5CC\u003ePure Survival %server:version% / Up %server:uptime% ❤ Discord Group XXX\u003c/gradient\u003e\u003cnewline\u003e\u003cgradient:#99CCFF:#BBDFFF\u003e%fuji:server_playtime%🔥 %fuji:server_mined%⛏ %fuji:server_placed%🔳 %fuji:server_killed%🗡 %fuji:server_moved%🌍"
       ]
     },
     "fake_player_manager": {
       "enable": "false",
-      # How many fake-player can each player spawn (in different time)?\n\nThe tuple means (day_of_week, minutes_of_the_day, max_fake_player_per_player).\nThe range of day_of_week is [1,7].\nThe range of minutes_of_the_day is [0, 1440].\n\nFor example: (1, 0, 2) means if the days_of_week \u003e\u003d 1, and minutes_of_the_day \u003e\u003d 0, then the max_fake_player_per_player now is 2.\n\nBesides, you can add multi rules, the rules are checked from up to down.\nThe first rule that matches current time will be used to decide the max_fake_player_per_player.\n\nYou can issue `/player who` to see the owner of the fake-player.\nOnly the owner can operates the fake-player. (Op can bypass this limit)\n\n
+      "caps_limit_rule@documentation": "How many fake-player can each player spawn (in different time)?\n\nThe tuple means (day_of_week, minutes_of_the_day, max_fake_player_per_player).\nThe range of day_of_week is [1,7].\nThe range of minutes_of_the_day is [0, 1440].\n\nFor example: (1, 0, 2) means if the days_of_week \u003e\u003d 1, and minutes_of_the_day \u003e\u003d 0, then the max_fake_player_per_player now is 2.\n\nBesides, you can add multi rules, the rules are checked from up to down.\nThe first rule that matches current time will be used to decide the max_fake_player_per_player.\n\nYou can issue `/player who` to see the owner of the fake-player.\nOnly the owner can operates the fake-player. (Op can bypass this limit)\n\n",
       "caps_limit_rule": [
         [
           1,
@@ -63,11 +63,11 @@
           2
         ]
       ],
-      # How long should we renew when a player issue command `/player renew`\n\nThe command `/player renew` allows the player to manually renew all of his `fake-player`.\n\nIf a fake-player don\u0027t gets renew, then it will expired and get killed.\n\nUse-case: to avoid some long-term alive fake-player.\n
+      "renew_duration_ms@documentation": "How long should we renew when a player issue command `/player renew`\n\nThe command `/player renew` allows the player to manually renew all of his `fake-player`.\n\nIf a fake-player don\u0027t gets renew, then it will expired and get killed.\n\nUse-case: to avoid some long-term alive fake-player.\n",
       "renew_duration_ms": "43200000",
-      # The rule to transform the name of fake-player.\n\nUse-case: add prefix or suffix for fake-player.\n
+      "transform_name@documentation": "The rule to transform the name of fake-player.\n\nUse-case: add prefix or suffix for fake-player.\n",
       "transform_name": "_fake_%name%",
-      # Should we use local skin for fake-player?\n\nEnable this can prevent fetching skins from mojang official server each time the fake-player is spawned.\nThis is mainly used in some network siatuation if your network to mojang official server is bad.\n
+      "use_local_random_skins_for_fake_player@documentation": "Should we use local skin for fake-player?\n\nEnable this can prevent fetching skins from mojang official server each time the fake-player is spawned.\nThis is mainly used in some network siatuation if your network to mojang official server is bad.\n",
       "use_local_random_skins_for_fake_player": "true"
     },
     "better_info": {
@@ -75,7 +75,7 @@
     },
     "command_cooldown": {
       "enable": "false",
-      # Use `regex language` to define issued command cooldown.\n\nFor each player, each command has its cooldown.\n
+      "command_regex_2_cooldown_ms@documentation": "Use `regex language` to define issued command cooldown.\n\nFor each player, each command has its cooldown.\n",
       "command_regex_2_cooldown_ms": {
         "download\\s*": 120000,
         "rw tp (overworld|the_nether|the_end)": 120000,
@@ -86,11 +86,11 @@
       "enable": "false",
       "rows": "10",
       "columns": "10",
-      # For a chunk, how much the radius used to search `the nearest player` around the chunk.
+      "nearest_distance@documentation": "For a chunk, how much the radius used to search `the nearest player` around the chunk.",
       "nearest_distance": "128",
-      # Should we hide the chunk-position for a laggy-chunk?\n\nHide chunk location to avoid grief or privacy purpose.\n
+      "hide_location@documentation": "Should we hide the chunk-position for a laggy-chunk?\n\nHide chunk location to avoid grief or privacy purpose.\n",
       "hide_location": "true",
-      # The dict to define how laggy a type(entity/entity_block) should be.\n\nFor example,\n`this.put(\"entity.minecraft.zombie\", 4);` means there are 15 zombies inside a chunk,\nthen the chunk gets score 15 * 4 \u003d 60\n\nAny other types not inside the dict used the score defined for type `default`\n
+      "type2score@documentation": "The dict to define how laggy a type(entity/entity_block) should be.\n\nFor example,\n`this.put(\"entity.minecraft.zombie\", 4);` means there are 15 zombies inside a chunk,\nthen the chunk gets score 15 * 4 \u003d 60\n\nAny other types not inside the dict used the score defined for type `default`\n",
       "type2score": {
         "entity.minecraft.armor_stand": 10,
         "block.minecraft.jukebox": 35,
@@ -152,7 +152,7 @@
     },
     "chat": {
       "enable": "false",
-      # The server chat format for all players.\n
+      "format@documentation": "The server chat format for all players.\n",
       "format": "\u003c#B1B2FF\u003e[%fuji:player_playtime%🔥 %fuji:player_mined%⛏ %fuji:player_placed%🔳 %fuji:player_killed%🗡 %fuji:player_moved%🌍]\u003creset\u003e \u003c\u003cdark_green\u003e\u003cclick:suggest_command:/msg %player:name% \u003e\u003chover:show_text:\"Time: %fuji:date%\u003cnewline\u003e\u003citalic\u003eClick to Message\"\u003e%player:displayname_visual%\u003c/hover\u003e\u003c/click\u003e\u003c/dark_green\u003e\u003e %message%",
       "mention_player": {
         "sound": "entity.experience_orb.pickup",
@@ -162,11 +162,11 @@
         "interval_ms": "1000"
       },
       "history": {
-        # How many chat components should we save, so that we can send for a new-join player.
+        "cache_size@documentation": "How many chat components should we save, so that we can send for a new-join player.",
         "cache_size": "50"
       },
       "display": {
-        # For each display data, how long should we save in the memory.\nNote that if a player shares its inventory items, then fuji will save a copy of his inventory data in the memory.\n
+        "expiration_duration_s@documentation": "For each display data, how long should we save in the memory.\nNote that if a player shares its inventory items, then fuji will save a copy of his inventory data in the memory.\n",
         "expiration_duration_s": "3600"
       },
       "pattern": {
@@ -200,9 +200,9 @@
     },
     "skin": {
       "enable": "false",
-      # The `default skin` used for player who has no skin set.
+      "default_skin@documentation": "The `default skin` used for player who has no skin set.",
       "default_skin": {},
-      # Random skin for fake-player, if you enable the local skin for fake-player. See: FakePlayerManagerModule
+      "random_skins@documentation": "Random skin for fake-player, if you enable the local skin for fake-player. See: FakePlayerManagerModule",
       "random_skins": [
         {
           "name": "textures",
@@ -233,31 +233,31 @@
     },
     "back": {
       "enable": "false",
-      # If the player\u0027s teleportation destination is close enough, we ignore this telepotation.
+      "ignore_distance@documentation": "If the player\u0027s teleportation destination is close enough, we ignore this telepotation.",
       "ignore_distance": "32.0"
     },
     "tpa": {
       "enable": "false",
-      # Tpa request expiration duration. unit is second
+      "timeout@documentation": "Tpa request expiration duration. unit is second",
       "timeout": "300"
     },
     "works": {
       "enable": "false",
-      # For a production-work, how long should we sample it ?
+      "sample_time_ms@documentation": "For a production-work, how long should we sample it ?",
       "sample_time_ms": "3600000",
-      # For a production-work, how large the radius should we considered as the work\u0027s production
+      "sample_distance_limit@documentation": "For a production-work, how large the radius should we considered as the work\u0027s production",
       "sample_distance_limit": "512",
-      # For a production-work, we only display the topN output items
+      "sample_counter_top_n@documentation": "For a production-work, we only display the topN output items",
       "sample_counter_top_n": "20"
     },
     "world_downloader": {
       "enable": "false",
-      # The url format used to broadcast
+      "url_format@documentation": "The url format used to broadcast",
       "url_format": "http://example.com:%port%%path%",
       "port": "22222",
-      # Max download speed limit for each connection.
+      "bytes_per_second_limit@documentation": "Max download speed limit for each connection.",
       "bytes_per_second_limit": "128000",
-      # Max download request allowed in the memory at the same time.
+      "context_cache_size@documentation": "Max download request allowed in the memory at the same time.",
       "context_cache_size": "5"
     },
     "deathlog": {
@@ -268,7 +268,7 @@
     },
     "multi_obsidian_platform": {
       "enable": "false",
-      # The coordination-convertion factor between overworld and the_end.\nIn vanilla minecraft, the factor between overworld and the_nether is 8.
+      "factor@documentation": "The coordination-convertion factor between overworld and the_end.\nIn vanilla minecraft, the factor between overworld and the_nether is 8.",
       "factor": "4.0"
     },
     "op_protect": {
@@ -330,13 +330,13 @@
     },
     "afk": {
       "enable": "false",
-      # The tab-name format when a player is afk
+      "format@documentation": "The tab-name format when a player is afk",
       "format": "\u003cgray\u003e[AFK] \u003creset\u003e%player:name_visual%",
-      # The afk checker is a timer to check and mark the player\u0027s recently active time.
+      "afk_checker@documentation": "The afk checker is a timer to check and mark the player\u0027s recently active time.",
       "afk_checker": {
-        # The cron to define how the afk_checker is triggered.
+        "cron@documentation": "The cron to define how the afk_checker is triggered.",
         "cron": "0 0/5 * ? * *",
-        # Should we kick a player if he is afk ?
+        "kick_player@documentation": "Should we kick a player if he is afk ?",
         "kick_player": "false"
       }
     },
@@ -345,7 +345,7 @@
     },
     "command_interactive": {
       "enable": "false",
-      # Should we log the command used by signs into the console ?
+      "log_use@documentation": "Should we log the command used by signs into the console ?",
       "log_use": "true"
     },
     "heal": {
@@ -374,7 +374,7 @@
     },
     "system_message": {
       "enable": "false",
-      # The language keys to hijack.
+      "key2value@documentation": "The language keys to hijack.",
       "key2value": {
         "multiplayer.player.joined": "\u003crainbow\u003e+ %s",
         "multiplayer.disconnect.not_whitelisted": "\u003crainbow\u003ePlease apply a whitelist first!",
@@ -390,10 +390,10 @@
     },
     "enchantment": {
       "enable": "false",
-      # Should we override the power of proviers for the opened enchant table?
+      "override_power@documentation": "Should we override the power of proviers for the opened enchant table?",
       "override_power": {
         "enable": "true",
-        # How many power providers for the opened enchant table.\nFor a max level of enchant table, it requires 15 power providers.
+        "power_provider_amount@documentation": "How many power providers for the opened enchant table.\nFor a max level of enchant table, it requires 15 power providers.",
         "power_provider_amount": "15"
       }
     },
