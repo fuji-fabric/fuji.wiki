@@ -234,6 +234,14 @@ prefix /say first
 /say the last command
 ```
 
+Example 3
+```
+prefix /say this is
+the first /say and the
+second
+line 4 empty
+```
+
 Note:
 
 - You need to press `shift + right click` to edit an `interactive sign`
