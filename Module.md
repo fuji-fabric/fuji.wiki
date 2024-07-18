@@ -26,14 +26,6 @@ The teleportation will be cancelled if:
 ## MOTD module
 This module customs your MOTD in server-list.
 
-## FakePlayerManager module
-Enable this module requires `carpet-fabric` mod installed.
-
-This module provides some management for `fake-player` and `/player` command.
-
-## BetterInfo module
-Adds nbt query and entity query for carpet command `/info`.
-
 ## CommandCooldown module
 This module provides a cooldown before each command the player issued.
 
@@ -138,10 +130,7 @@ auto deop an op-player when he leaves the server.
 ## Pvp module
 This module provides `/pvp` command.
 
-## FixPlayerListCME module
-a fix patch for ServerWorld#PlayerList, to avoid CME in player-list (e.g. sometimes tick-entity and tick-block-entity will randomly crash the server because of player-list CME)
-
-## FixWhitelist module
+## Whitelist module
 for offline whitelist, this makes whitelist ONLY compare the username and ignore UUID!
 
 ## CommandPermission module
@@ -163,15 +152,6 @@ This module provides scheduler for auto-run jobs, and `/schudler_trigger` comman
 
 You can add schedule jobs by cron expression, set the random command-list to be executed.
 
-## BypassChatSpeed module
-This module bypass "Kicked for spamming"
-
-## BypassMoveSpeed module
-Disable `moved too quickly` and `vehicle too quickly` check
-
-## BypassMaxPlayerLimit module
-Bypass the max players limit of the server.
-
 ## Config module
 This module provides `/fuji reload` command, so that you can reload modules in game.
 
@@ -180,27 +160,20 @@ This module provides some test commands for development.
 This module only works in development-environment.
 If you enable this module in a production-environment, then nothing will happen.
 
-## Hat module
-This module provides `/hat` command.
-
-## Fly module
-This module provides `/fly` command.
-
-## God module
-This module provides `/god` command.
-
 ## Language module
 This module provides multi-language support for your players.
-(Disable this module will force all the players to use the default language)
 
-- The default language is en_us.
+Disable this module: all the players use the `default_language`
+
+Enable this module: will try to respect the player's client-side language, if the server-side supports its
+language
+
+
+Feature:
 - Respect the player's client-side language-setting.
 - If the player's client-side language-setting is not supported, then use the default language.
 - Lazy-load support, which means if a language is not required, then it will not be loaded.
 - Dynamic-reload support, you need to enable `ConfigModule` to use reload command.
-
-## Reply module
-This module provides `/reply` command, which replys the recent player who `/msg` you
 
 ## Afk module
 This module provides afk detection.
@@ -209,9 +182,6 @@ If a player is idle long enough, he will be marked as afk state.
 A afk player will display in `tab list`.
 
 A player can issue `/afk` command to afk manually.
-
-## Suicide module
-This module provides `/suicide` command.
 
 ## CommandInteractive module
 This module allows you to write commands in `sign block`.
@@ -247,32 +217,11 @@ Note:
 - You need to press `shift + right click` to edit an `interactive sign`
 - The command is executed as `the player in the console`. (Not executed as the console)
 
-## Heal module
-This module provides `/heal` command.
-
-## Feed module
-This module provides `/feed` command.
-
-## Repair module
-This module provides `/repair` command.
-
-## Seen module
-This module provides `/seen` command.
-
-## More module
-This module provides `/more` command.
-
-## Extinguish module
-This module provides `/extinguish` command.
-
 ## Home module
 This module provides `/home` command.
 
 Meta:
 - Integer `fuji.home.home_limit` # The home number per player limit.
-
-## Ping module
-This module provides `/ping` command.
 
 ## SystemMessage module
 This module allows you to custom every system-message defined by mojang in `./assets/minecraft/lang/en_us.json`
@@ -285,28 +234,7 @@ The system messages including:
 - Player death message
 - Player command feedback
 - Player white-list message
-- ... (and 7000+ other system messages)
-
-## EnderChest module
-This module provides `/enderchest` command.
-
-## Workbench module
-This module provides `/workbench` command.
-
-## Enchantment module
-This module provides `/enchantment` command.
-
-## Anvil module
-This module provides `/anvil` command.
-
-## GrindStone module
-This module provides `/grindstone` command.
-
-## StoneCutter module
-This module provides `/stonecutter` command.
-
-## Bed module
-This module provides `/bed` command, which teleports the player to his bed.
+- ... (More possibility)
 
 ## Sit module
 This module provides `/sit` command, and the ability to sit by right-click any chair.
@@ -320,20 +248,8 @@ The requirement of comamnd-node is extended.
 ## CommandRewrite module
 This module provides command rewrite, so that you can use `regex language` to rewrite the `command line` a player issued.
 
-## Loom module
-This module provides `/loom` command.
-
-## Cartography module
-This module provides `/cartography` command.
-
-## Smithing module
-This module provides `/smithing` command.
-
 ## World module
 This module provides `/world` command, which teleport the player to target dimension.
-
-## Realname module
-This module provides `/realname` command.
 
 ## Multiplier module
 This module provides some `numeric multiplier`.
@@ -367,6 +283,12 @@ Example 5
 If you want to `half` all the damages to a player.
 You can set a meta by: `/lp group default meta set fuji.multiplier.damage.all 0.5`
 
+## CommandWarmup module
+No documentation.
+
+## Disabler module
+This module provides `disabler` to disable checkers in `vaniila minecraft`.
+
 ## AntiBuild module
 This module provides anti-build purpose.
 
@@ -392,4 +314,14 @@ This module provides `/nickname` command.
 
 ## Color module
 This module provides colorize for: sign, anvil
+
+## Functional module
+This module provides commands to open `remote functional blocks` (e.g. workbench, enderchest...)
+
+## Carpet module
+This module provides some purpose about `carpet-fabric` mod.
+
+## CommandToolbox module
+This module provies some `simple` commands.
+We said a `command` is `simple` since its puporse is not big enough to be a standalone `facility`.
 
