@@ -234,7 +234,7 @@ The system messages including:
 - Player death message
 - Player command feedback
 - Player white-list message
-- ... (More possibility)
+- ... (and 7000+ other system messages)
 
 ## Sit module
 This module provides `/sit` command, and the ability to sit by right-click any chair.
