@@ -1,4 +1,4 @@
-> $\color{Aquamarine}{"Welcome\ to\ fuji-fabric\ 's\ offical\ documentation.\nThis\ page\ is\ the\ `source\ code`\ used\ to\ generate\ the\ default\ `config.json`\ file.\n\nYou\ can\ press\ `CTRL\ +\ F`\ keys\ in\ your\ keyboard,\ and\ search\ any\ `option\ key`\ that\ you\ want\ to\ konw.\n\nAll\ the\ text\ inside\ `@Documentation`\ are\ the\ documentation\ text,\ which\ describe\ the\ following\ field.\n"}$
+> $\color{Aquamarine}{"Welcome\ to\ fuji-fabric\ 's\ offical\ documentation.\nThis\ page\ is\ the\ \`source\ code\`\ used\ to\ generate\ the\ default\ \`config.json\`\ file.\n\nYou\ can\ press\ \`CTRL\ +\ F\`\ keys\ in\ your\ keyboard,\ and\ search\ any\ \`option\ key\`\ that\ you\ want\ to\ konw.\n\nAll\ the\ text\ inside\ \`@Documentation\`\ are\ the\ documentation\ text,\ which\ describe\ the\ following\ field.\n"}$
 > 
 > **common**
 > 
@@ -8,7 +8,7 @@
 >> 
 >>> $\color{Aquamarine}{"Fuji\ use\ quartz\ library\ as\ scheduler,\ all\ the\ timer\ are\ managed\ by\ quartz.\nYou\ can\ use\ quartz\ language\ to\ define\ when\ to\ trigger\ a\ job.\nSee:\ https://www.freeformatter.com/cron-expression-generator-quartz.html\n"}$
 >>> 
->>> $\color{Aquamarine}{"The\ fuji\ logger\ level.\nOptions:\ OFF/FATAL/ERROR/WARN/INFO/DEBUG/TRACE/ALL\n\nSet\ to\ `OFF`\ to\ supress\ all\ the\ messages\ from\ fuji.\nSet\ to\ `ALL`\ to\ display\ all\ the\ messages\ from\ fuji.\n"}$
+>>> $\color{Aquamarine}{"The\ fuji\ logger\ level.\nOptions:\ OFF/FATAL/ERROR/WARN/INFO/DEBUG/TRACE/ALL\n\nSet\ to\ \`OFF\`\ to\ supress\ all\ the\ messages\ from\ fuji.\nSet\ to\ \`ALL\`\ to\ display\ all\ the\ messages\ from\ fuji.\n"}$
 >>> 
 >>> ```json
 >>> logger_level = "WARN"
@@ -22,7 +22,7 @@
 >>> max_slots = "15"
 >>> ```
 >>> 
->>> $\color{Aquamarine}{"The\ list\ of\ `path\ resolver`\ to\ skip\n"}$
+>>> $\color{Aquamarine}{"The\ list\ of\ \`path\ resolver\`\ to\ skip\n"}$
 >>> 
 >>> ```json
 >>> skip = ["head"]
@@ -40,7 +40,7 @@
 >> 
 >> **resource_world**
 >> 
->>> $\color{Aquamarine}{"This\ module\ adds\ another\ 3\ worlds\ called\ `resource\ world`:\ resource_overworld,\ resource_nether,\ resource_the_end\ .\n\nCommand:\ /rw\n\nUse-case:\ you\ have\ 3\ permanent-world\ which\ is\ boundary-limited,\ and\ you\ want\ to\ provides\ infinite\nresource\ for\ the\ newbie\ players,\ then\ you\ can\ use\ `resource\ world`\ while\ keeping\ the\ permanent-world.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ adds\ another\ 3\ worlds\ called\ \`resource\ world\`:\ resource_overworld,\ resource_nether,\ resource_the_end\ .\n\nCommand:\ /rw\n\nUse-case:\ you\ have\ 3\ permanent-world\ which\ is\ boundary-limited,\ and\ you\ want\ to\ provides\ infinite\nresource\ for\ the\ newbie\ players,\ then\ you\ can\ use\ \`resource\ world\`\ while\ keeping\ the\ permanent-world.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -68,7 +68,7 @@
 >>> auto_reset_cron = "0 0 20 * * ?"
 >>> ```
 >>> 
->>> $\color{Aquamarine}{"The\ seed\ for\ resource\ worlds:\ overworld,\ the_nether\ and\ the_end.\n\nYou\ don't\ need\ to\ input\ this\ field,\ since\ the\ `seed`\ field\ will\ randomly\ generated\ and\ write\ every\ time\ resource\ worlds\ gets\ reset.\n"}$
+>>> $\color{Aquamarine}{"The\ seed\ for\ resource\ worlds:\ overworld,\ the_nether\ and\ the_end.\n\nYou\ don't\ need\ to\ input\ this\ field,\ since\ the\ \`seed\`\ field\ will\ randomly\ generated\ and\ write\ every\ time\ resource\ worlds\ gets\ reset.\n"}$
 >>> 
 >>> ```json
 >>> seed = "0"
@@ -144,7 +144,7 @@
 >>> enable = "false"
 >>> ```
 >>> 
->>> $\color{Aquamarine}{"Use\ `regex\ language`\ to\ define\ issued\ command\ cooldown.\n\nFor\ each\ player,\ each\ command\ has\ its\ cooldown.\n"}$
+>>> $\color{Aquamarine}{"Use\ \`regex\ language\`\ to\ define\ issued\ command\ cooldown.\n\nFor\ each\ player,\ each\ command\ has\ its\ cooldown.\n"}$
 >>> 
 >>> **command_regex_2_cooldown_ms**
 >>> 
@@ -154,7 +154,7 @@
 >>> 
 >> **top_chunks**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ the\ `/chunks`\ command,\ which\ shows\ the\ `top\ laggy\ chunks`\ in\ the\ server.\n\nThe\ output\ is\ a\ score\ list,\ each\ score\ means\ a\ chunk,\ and\ how\ laggy\ the\ chunk\ is.\ (Large\ score\ means\ more\ laggy)\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ the\ \`/chunks\`\ command,\ which\ shows\ the\ \`top\ laggy\ chunks\`\ in\ the\ server.\n\nThe\ output\ is\ a\ score\ list,\ each\ score\ means\ a\ chunk,\ and\ how\ laggy\ the\ chunk\ is.\ (Large\ score\ means\ more\ laggy)\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -168,7 +168,7 @@
 >>> columns = "10"
 >>> ```
 >>> 
->>> $\color{Aquamarine}{"For\ a\ chunk,\ how\ much\ the\ radius\ used\ to\ search\ `the\ nearest\ player`\ around\ the\ chunk."}$
+>>> $\color{Aquamarine}{"For\ a\ chunk,\ how\ much\ the\ radius\ used\ to\ search\ \`the\ nearest\ player\`\ around\ the\ chunk."}$
 >>> 
 >>> ```json
 >>> nearest_distance = "128"
@@ -180,7 +180,7 @@
 >>> hide_location = "true"
 >>> ```
 >>> 
->>> $\color{Aquamarine}{"The\ dict\ to\ define\ how\ laggy\ a\ type(entity/entity_block)\ should\ be.\n\nFor\ example,\n`this.put(\"entity.minecraft.zombie\",\ 4);`\ means\ there\ are\ 15\ zombies\ inside\ a\ chunk,\nthen\ the\ chunk\ gets\ score\ 15\ *\ 4\ =\ 60\n\nAny\ other\ types\ not\ inside\ the\ dict\ used\ the\ score\ defined\ for\ type\ `default`\n"}$
+>>> $\color{Aquamarine}{"The\ dict\ to\ define\ how\ laggy\ a\ type(entity/entity_block)\ should\ be.\n\nFor\ example,\n\`this.put(\"entity.minecraft.zombie\",\ 4);\`\ means\ there\ are\ 15\ zombies\ inside\ a\ chunk,\nthen\ the\ chunk\ gets\ score\ 15\ *\ 4\ =\ 60\n\nAny\ other\ types\ not\ inside\ the\ dict\ used\ the\ score\ defined\ for\ type\ \`default\`\n"}$
 >>> 
 >>> **type2score**
 >>> 
@@ -190,7 +190,7 @@
 >>> 
 >> **chat**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ chat\ custom.\ (You\ might\ also\ want\ to\ enable\ `placeholder\ module`)\n\nCommand:\ /chat\n\nFeature:\n-\ You\ can\ create\ your\ own\ `regex\ transformaer`\ to\ repalce\ the\ input\ message.\n-\ You\ can\ insert\ any\ `placeholder`\ like\ `%world:name%`\ in\ the\ chat\ message.\ (See\ more\ placeholders\ in:\ https://placeholders.pb4.eu/user/default-placeholders/)\n-\ You\ can\ insert\ player's\ prefix\ and\ suffix.\ Just\ insert\ `fuji:player_prefix`\ and\ `fuji:player_suffix`.\n\ >\ Requires\ `luckperms`\ installed.\ See\ also:\ https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta\n\ >\ After\ you\ installed\ `luckperms`\ mod,\ just\ issue\ `/lp\ group\ default\ meta\ setprefix\ <yellow>[awesome]`\ to\ assign\ prefix.\n\ >\ Don't\ forget\ to\ change\ the\ format\ of\ `Chat\ module`,\ and\ issue\ `/fuji\ reload`\n-\ You\ can\ insert\ `item`,\ `inv`\ and\ `ender`\ to\ display\ your\ `item\ in\ your\ hand`,\ `your\ inventory`\ and\ `your\ enderchest`\n-\ You\ can\ insert\ `Steve`\ to\ mention\ another\ player\ named\ `Steve`.\n-\ You\ can\ insert\ `pos`\ to\ show\ the\ position.\n-\ You\ can\ use\ `markdown\ language`\ to\ define\ simple\ format.\n-\ You\ can\ use\ `mini-message\ language`\ to\ define\ complex\ format.\n\ >\ See:\ https://docs.advntr.dev/minimessage/format.html\n\ >\ See:\ https://placeholders.pb4.eu/user/quicktext\nPlaceholder:\n-\ %fuji:item%\n-\ %fuji:inv%\n-\ %fuji:ender%\n-\ %fuji:pos%\n-\ %fuji:date%\n-\ %fuji:player_prefix%\n-\ %fuji:player_suffix%\n\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ chat\ custom.\ (You\ might\ also\ want\ to\ enable\ \`placeholder\ module\`)\n\nCommand:\ /chat\n\nFeature:\n-\ You\ can\ create\ your\ own\ \`regex\ transformaer\`\ to\ repalce\ the\ input\ message.\n-\ You\ can\ insert\ any\ \`placeholder\`\ like\ \`%world:name%\`\ in\ the\ chat\ message.\ (See\ more\ placeholders\ in:\ https://placeholders.pb4.eu/user/default-placeholders/)\n-\ You\ can\ insert\ player's\ prefix\ and\ suffix.\ Just\ insert\ \`fuji:player_prefix\`\ and\ \`fuji:player_suffix\`.\n\ >\ Requires\ \`luckperms\`\ installed.\ See\ also:\ https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta\n\ >\ After\ you\ installed\ \`luckperms\`\ mod,\ just\ issue\ \`/lp\ group\ default\ meta\ setprefix\ <yellow>[awesome]\`\ to\ assign\ prefix.\n\ >\ Don't\ forget\ to\ change\ the\ format\ of\ \`Chat\ module\`,\ and\ issue\ \`/fuji\ reload\`\n-\ You\ can\ insert\ \`item\`,\ \`inv\`\ and\ \`ender\`\ to\ display\ your\ \`item\ in\ your\ hand\`,\ \`your\ inventory\`\ and\ \`your\ enderchest\`\n-\ You\ can\ insert\ \`Steve\`\ to\ mention\ another\ player\ named\ \`Steve\`.\n-\ You\ can\ insert\ \`pos\`\ to\ show\ the\ position.\n-\ You\ can\ use\ \`markdown\ language\`\ to\ define\ simple\ format.\n-\ You\ can\ use\ \`mini-message\ language\`\ to\ define\ complex\ format.\n\ >\ See:\ https://docs.advntr.dev/minimessage/format.html\n\ >\ See:\ https://placeholders.pb4.eu/user/quicktext\nPlaceholder:\n-\ %fuji:item%\n-\ %fuji:inv%\n-\ %fuji:ender%\n-\ %fuji:pos%\n-\ %fuji:date%\n-\ %fuji:player_prefix%\n-\ %fuji:player_suffix%\n\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -204,7 +204,7 @@
 >>> 
 >>> **mention_player**
 >>> 
->>>> $\color{Aquamarine}{"If\ you\ insert\ `Steve`\ in\ chat\ message,\ then\ the\ player\ named\ `Steve`\ will\ get\ audio\ mention.\n"}$
+>>>> $\color{Aquamarine}{"If\ you\ insert\ \`Steve\`\ in\ chat\ message,\ then\ the\ player\ named\ \`Steve\`\ will\ get\ audio\ mention.\n"}$
 >>>> 
 >>>> ```json
 >>>> sound = "entity.experience_orb.pickup"
@@ -238,7 +238,7 @@
 >>>> 
 >>> **display**
 >>> 
->>>> $\color{Aquamarine}{"You\ can\ insert\ `item`,\ `inv`\ and\ `ender`\ in\ message\ to\ display\ something\ with\ other\ players.\n"}$
+>>>> $\color{Aquamarine}{"You\ can\ insert\ \`item\`,\ \`inv\`\ and\ \`ender\`\ in\ message\ to\ display\ something\ with\ other\ players.\n"}$
 >>>> 
 >>>> $\color{Aquamarine}{"For\ each\ display\ data,\ how\ long\ should\ we\ save\ in\ the\ memory.\nNote\ that\ if\ a\ player\ shares\ its\ inventory\ items,\ then\ fuji\ will\ save\ a\ copy\ of\ his\ inventory\ data\ in\ the\ memory.\n"}$
 >>>> 
@@ -260,7 +260,7 @@
 >>> enable = "false"
 >>> ```
 >>> 
->>> $\color{Aquamarine}{"The\ `default\ skin`\ used\ for\ player\ who\ has\ no\ skin\ set."}$
+>>> $\color{Aquamarine}{"The\ \`default\ skin\`\ used\ for\ player\ who\ has\ no\ skin\ set."}$
 >>> 
 >>> **default_skin**
 >>> 
@@ -272,7 +272,7 @@
 >>> 
 >> **back**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ `/back`\ command.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ \`/back\`\ command.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -286,7 +286,7 @@
 >>> 
 >> **tpa**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ `/tpa`,\ `/tpahere`,\ `/tpaacept`\ and\ `/tpadeny`\ commands.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ \`/tpa\`,\ \`/tpahere\`,\ \`/tpaacept\`\ and\ \`/tpadeny\`\ commands.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -300,7 +300,7 @@
 >>> 
 >> **works**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ `/works`\ command.\n\nA\ `work`\ means\ a\ project\ (a\ building,\ a\ red-stone\ device\ ...)\ that\ crafted\ by\ a\ player.\n\nAll\ `work`\ types:\n1.\ Non-production\ work:\ the\ project\ don't\ produce\ any\ resource\ (e.g.\ bone,\ string,\ coal).\n2.\ Production\ work:\ the\ project\ produce\ some\ resource.\n\ \ \ For\ a\ production-work,\ fuji\ provides\ the\ `production\ sample`\ to\ count\ the\ `hopper`\ and\ `minecart-hopper`\n\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ \`/works\`\ command.\n\nA\ \`work\`\ means\ a\ project\ (a\ building,\ a\ red-stone\ device\ ...)\ that\ crafted\ by\ a\ player.\n\nAll\ \`work\`\ types:\n1.\ Non-production\ work:\ the\ project\ don't\ produce\ any\ resource\ (e.g.\ bone,\ string,\ coal).\n2.\ Production\ work:\ the\ project\ produce\ some\ resource.\n\ \ \ For\ a\ production-work,\ fuji\ provides\ the\ \`production\ sample\`\ to\ count\ the\ \`hopper\`\ and\ \`minecart-hopper\`\n\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -326,7 +326,7 @@
 >>> 
 >> **world_downloader**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ `/download`\ command.\n\nThis\ command\ allows\ to\ downlaod\ nearby\ chunks\ around\ a\ player.\n\nUse-case:\ if\ a\ player\ wants\ to\ download\ his\ buildings,\ or\ just\ want\ to\ download\ the\ redstone-structure\nso\ that\ he\ can\ debug\ in\ his\ single-player\ world.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ \`/download\`\ command.\n\nThis\ command\ allows\ to\ downlaod\ nearby\ chunks\ around\ a\ player.\n\nUse-case:\ if\ a\ player\ wants\ to\ download\ his\ buildings,\ or\ just\ want\ to\ download\ the\ redstone-structure\nso\ that\ he\ can\ debug\ in\ his\ single-player\ world.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -356,7 +356,7 @@
 >>> 
 >> **deathlog**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ `/deathlog`\ command.\n\nLog\ player's\ inventory\ when\ he\ die,\ so\ that\ we\ can\ restore\ his\ inventory\ later.\n\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ \`/deathlog\`\ command.\n\nLog\ player's\ inventory\ when\ he\ die,\ so\ that\ we\ can\ restore\ his\ inventory\ later.\n\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -364,7 +364,7 @@
 >>> 
 >> **placeholder**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ some\ extra\ `placeholder`.\nExtra\ placeholder:\n-\ %fuji:player_mined%\n-\ %fuji:server_mined%\n-\ %fuji:player_placed%\n-\ %fuji:server_placed%\n-\ %fuji:player_killed%\n-\ %fuji:server_killed%\n-\ %fuji:player_moved%\n-\ %fuji:server_moved%\n-\ %fuji:player_playtime%\n-\ %fuji:server_playtime%\n\nYou\ can\ also\ use\ [the\ default\ available\ placeholders](https://placeholders.pb4.eu/user/default-placeholders/)\nin\ anywhere.\ (Yeah,\ you\ can\ use\ `placeholder`\ in\ the\ `en_us.json`\ language\ file,\ it\ works)\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ some\ extra\ \`placeholder\`.\nExtra\ placeholder:\n-\ %fuji:player_mined%\n-\ %fuji:server_mined%\n-\ %fuji:player_placed%\n-\ %fuji:server_placed%\n-\ %fuji:player_killed%\n-\ %fuji:server_killed%\n-\ %fuji:player_moved%\n-\ %fuji:server_moved%\n-\ %fuji:player_playtime%\n-\ %fuji:server_playtime%\n\nYou\ can\ also\ use\ [the\ default\ available\ placeholders](https://placeholders.pb4.eu/user/default-placeholders/)\nin\ anywhere.\ (Yeah,\ you\ can\ use\ \`placeholder\`\ in\ the\ \`en_us.json\`\ language\ file,\ it\ works)\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -372,7 +372,7 @@
 >>> 
 >> **multi_obsidian_platform**
 >> 
->>> $\color{Aquamarine}{"In\ vanilla\ minecraft,\ each\ `ender-portal`\ links\ to\ `the\ only\ one\ obsidian\ platform`.\nThis\ module\ makes\ each\ `ender-portal`\ links\ to\ its\ own\ `obsidian\ platform`.\n\nmakes\ every\ EnderPortal\ generate\ its\ own\ Obsidian\ Platform\ (Up\ to\ 128\ in\ survival-mode.\nYou\ can\ even\ use\ creative-mode\ to\ build\ more\ Ender\ Portal\ and\ more\ ObsidianPlatform.\n\nPlease\ note\ that:\ all\ the\ obsidian-platform\ are\ vanilla-respect,\ which\ means\ they\ have\ the\ same\ chunk-layout\ and\ the\ same\ behaviour\ as\ vanilla\ obsidian-platform\ which\ locates\ in\ (100,50,0))\n\nUse-case:\ you\ want\ more\ `obsidian\ platform`\ for\ your\ redstone-struture.\n"}$
+>>> $\color{Aquamarine}{"In\ vanilla\ minecraft,\ each\ \`ender-portal\`\ links\ to\ \`the\ only\ one\ obsidian\ platform\`.\nThis\ module\ makes\ each\ \`ender-portal\`\ links\ to\ its\ own\ \`obsidian\ platform\`.\n\nmakes\ every\ EnderPortal\ generate\ its\ own\ Obsidian\ Platform\ (Up\ to\ 128\ in\ survival-mode.\nYou\ can\ even\ use\ creative-mode\ to\ build\ more\ Ender\ Portal\ and\ more\ ObsidianPlatform.\n\nPlease\ note\ that:\ all\ the\ obsidian-platform\ are\ vanilla-respect,\ which\ means\ they\ have\ the\ same\ chunk-layout\ and\ the\ same\ behaviour\ as\ vanilla\ obsidian-platform\ which\ locates\ in\ (100,50,0))\n\nUse-case:\ you\ want\ more\ \`obsidian\ platform\`\ for\ your\ redstone-struture.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -394,7 +394,7 @@
 >>> 
 >> **pvp**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ `/pvp`\ command.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ \`/pvp\`\ command.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -418,7 +418,7 @@
 >>> 
 >> **head**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ `/head`\ command,\ so\ that\ players\ can\ buy\ custom-head.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ \`/head\`\ command,\ so\ that\ players\ can\ buy\ custom-head.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -426,7 +426,7 @@
 >>> 
 >> **profiler**
 >> 
->>> $\color{Aquamarine}{"Enable\ this\ module\ requires\ `spark`\ mod\ installed.\n\nThis\ module\ provides\ `/profiler`\ command\ to\ show\ server\ health\ status\ (including\ os,\ vm,\ cpu,\ ram,\ tps,\ mspt\ and\ gc)\n"}$
+>>> $\color{Aquamarine}{"Enable\ this\ module\ requires\ \`spark\`\ mod\ installed.\n\nThis\ module\ provides\ \`/profiler\`\ command\ to\ show\ server\ health\ status\ (including\ os,\ vm,\ cpu,\ ram,\ tps,\ mspt\ and\ gc)\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -442,7 +442,7 @@
 >>> 
 >> **scheduler**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ scheduler\ for\ auto-run\ jobs,\ and\ `/schudler_trigger`\ command.\n\nYou\ can\ add\ schedule\ jobs\ by\ cron\ expression,\ set\ the\ random\ command-list\ to\ be\ executed.\n\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ scheduler\ for\ auto-run\ jobs,\ and\ \`/schudler_trigger\`\ command.\n\nYou\ can\ add\ schedule\ jobs\ by\ cron\ expression,\ set\ the\ random\ command-list\ to\ be\ executed.\n\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -450,7 +450,7 @@
 >>> 
 >> **config**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ `/fuji\ reload`\ command,\ so\ that\ you\ can\ reload\ modules\ in\ game."}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ \`/fuji\ reload\`\ command,\ so\ that\ you\ can\ reload\ modules\ in\ game."}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -466,7 +466,7 @@
 >>> 
 >> **language**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ multi-language\ support\ for\ your\ players.\n\nDisable\ this\ module:\ all\ the\ players\ use\ the\ `default_language`\n\nEnable\ this\ module:\ will\ try\ to\ respect\ the\ player's\ client-side\ language,\ if\ the\ server-side\ supports\ its\nlanguage\n\n\nFeature:\n-\ Respect\ the\ player's\ client-side\ language-setting.\n-\ If\ the\ player's\ client-side\ language-setting\ is\ not\ supported,\ then\ use\ the\ default\ language.\n-\ Lazy-load\ support,\ which\ means\ if\ a\ language\ is\ not\ required,\ then\ it\ will\ not\ be\ loaded.\n-\ Dynamic-reload\ support,\ you\ need\ to\ enable\ `ConfigModule`\ to\ use\ reload\ command.\n\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ multi-language\ support\ for\ your\ players.\n\nDisable\ this\ module:\ all\ the\ players\ use\ the\ \`default_language\`\n\nEnable\ this\ module:\ will\ try\ to\ respect\ the\ player's\ client-side\ language,\ if\ the\ server-side\ supports\ its\nlanguage\n\n\nFeature:\n-\ Respect\ the\ player's\ client-side\ language-setting.\n-\ If\ the\ player's\ client-side\ language-setting\ is\ not\ supported,\ then\ use\ the\ default\ language.\n-\ Lazy-load\ support,\ which\ means\ if\ a\ language\ is\ not\ required,\ then\ it\ will\ not\ be\ loaded.\n-\ Dynamic-reload\ support,\ you\ need\ to\ enable\ \`ConfigModule\`\ to\ use\ reload\ command.\n\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -474,7 +474,7 @@
 >>> 
 >> **afk**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ afk\ detection.\n\nIf\ a\ player\ is\ idle\ long\ enough,\ he\ will\ be\ marked\ as\ afk\ state.\nA\ afk\ player\ will\ display\ in\ `tab\ list`.\n\nA\ player\ can\ issue\ `/afk`\ command\ to\ afk\ manually.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ afk\ detection.\n\nIf\ a\ player\ is\ idle\ long\ enough,\ he\ will\ be\ marked\ as\ afk\ state.\nA\ afk\ player\ will\ display\ in\ \`tab\ list\`.\n\nA\ player\ can\ issue\ \`/afk\`\ command\ to\ afk\ manually.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -504,7 +504,7 @@
 >>>> 
 >> **command_interactive**
 >> 
->>> $\color{Aquamarine}{"This\ module\ allows\ you\ to\ write\ commands\ in\ `sign\ block`.\n\nExample\ 1\n\n```\n/say\ hi\ %player:name%\nline\ 2\ empty\nline\ 3\ empty\nline\ 4\ epmty\n```\n\nExample\ 2\n\n```\nprefix\ /say\ first\n/say\ the\ second\n/say\ hi\ %player:name%\n/say\ the\ last\ command\n```\n\nExample\ 3\n```\nprefix\ /say\ this\ is\nthe\ first\ /say\ and\ the\nsecond\nline\ 4\ empty\n```\n\nNote:\n\n-\ You\ need\ to\ press\ `shift\ +\ right\ click`\ to\ edit\ an\ `interactive\ sign`\n-\ The\ command\ is\ executed\ as\ `the\ player\ in\ the\ console`.\ (Not\ executed\ as\ the\ console)\n"}$
+>>> $\color{Aquamarine}{"This\ module\ allows\ you\ to\ write\ commands\ in\ \`sign\ block\`.\n\nExample\ 1\n\n\`\`\`\n/say\ hi\ %player:name%\nline\ 2\ empty\nline\ 3\ empty\nline\ 4\ epmty\n\`\`\`\n\nExample\ 2\n\n\`\`\`\nprefix\ /say\ first\n/say\ the\ second\n/say\ hi\ %player:name%\n/say\ the\ last\ command\n\`\`\`\n\nExample\ 3\n\`\`\`\nprefix\ /say\ this\ is\nthe\ first\ /say\ and\ the\nsecond\nline\ 4\ empty\n\`\`\`\n\nNote:\n\n-\ You\ need\ to\ press\ \`shift\ +\ right\ click\`\ to\ edit\ an\ \`interactive\ sign\`\n-\ The\ command\ is\ executed\ as\ \`the\ player\ in\ the\ console\`.\ (Not\ executed\ as\ the\ console)\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -512,7 +512,7 @@
 >>> 
 >> **home**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ `/home`\ command.\n\nMeta:\n-\ Integer\ `fuji.home.home_limit`\ #\ The\ home\ number\ per\ player\ limit.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ \`/home\`\ command.\n\nMeta:\n-\ Integer\ \`fuji.home.home_limit\`\ #\ The\ home\ number\ per\ player\ limit.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -520,7 +520,7 @@
 >>> 
 >> **system_message**
 >> 
->>> $\color{Aquamarine}{"This\ module\ allows\ you\ to\ custom\ every\ system-message\ defined\ by\ mojang\ in\ `./assets/minecraft/lang/en_us.json`\n\nThe\ mojang\ offical\ en_us.json\ file\ may\ looks\ like:\ [en_us.json\ for\ minecraft\ 1.21](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json)\n\nThe\ system\ messages\ including:\n-\ Player\ join\ and\ leave\ server\ message\n-\ Player\ advancement\ message\n-\ Player\ death\ message\n-\ Player\ command\ feedback\n-\ Player\ white-list\ message\n-\ ...\ (and\ 7000+\ other\ system\ messages)\n\n"}$
+>>> $\color{Aquamarine}{"This\ module\ allows\ you\ to\ custom\ every\ system-message\ defined\ by\ mojang\ in\ \`./assets/minecraft/lang/en_us.json\`\n\nThe\ mojang\ offical\ en_us.json\ file\ may\ looks\ like:\ [en_us.json\ for\ minecraft\ 1.21](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json)\n\nThe\ system\ messages\ including:\n-\ Player\ join\ and\ leave\ server\ message\n-\ Player\ advancement\ message\n-\ Player\ death\ message\n-\ Player\ command\ feedback\n-\ Player\ white-list\ message\n-\ ...\ (and\ 7000+\ other\ system\ messages)\n\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -536,7 +536,7 @@
 >>> 
 >> **sit**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ `/sit`\ command,\ and\ the\ ability\ to\ sit\ by\ right-click\ any\ chair.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ \`/sit\`\ command,\ and\ the\ ability\ to\ sit\ by\ right-click\ any\ chair.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -580,7 +580,7 @@
 >>> 
 >> **command_rewrite**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ command\ rewrite,\ so\ that\ you\ can\ use\ `regex\ language`\ to\ rewrite\ the\ `command\ line`\ a\ player\ issued.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ command\ rewrite,\ so\ that\ you\ can\ use\ \`regex\ language\`\ to\ rewrite\ the\ \`command\ line\`\ a\ player\ issued.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -592,7 +592,7 @@
 >>> 
 >> **world**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ `/world`\ command,\ which\ teleport\ the\ player\ to\ target\ dimension."}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ \`/world\`\ command,\ which\ teleport\ the\ player\ to\ target\ dimension."}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -600,7 +600,7 @@
 >>> 
 >> **multiplier**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ some\ `numeric\ multiplier`.\n\nSupported\ `numeric\ types`:\n-\ `damage`:\ damage\ to\ plaer\n-\ `experience`:\ experience\ a\ player\ gained\n\nExample\ 1\n\nIf\ you\ want\ to\ `doubled`\ the\ damage\ from\ zombie\ to\ a\ player.\nYou\ can\ set\ a\ meta\ by:\ `/lp\ group\ default\ meta\ set\ fuji.multiplier.damage.minecraft:zombie\ 2`\n\nExample\ 2\n\nIf\ you\ want\ to\ cancel\ fall\ damage\ for\ all\ players.\ You\ can\ use\ `damage\ multiplier`.\nYou\ can\ set\ a\ meta\ by:\ `/lp\ group\ default\ meta\ set\ fuji.multiplier.damage.minecraft:fall\ 0`\n\nExample\ 3\n\nIf\ you\ want\ to\ `doubled`\ all\ the\ damages\ to\ a\ player.\nYou\ can\ set\ a\ meta\ by:\ `/lp\ group\ default\ meta\ set\ fuji.multiplier.damage.all\ 2`\n\nExample\ 4\n\nIf\ you\ want\ to\ `doubled`\ all\ the\ experience\ a\ player\ gained.\nYou\ can\ set\ a\ meta\ by:\ `/lp\ group\ default\ meta\ set\ fuji.multiplier.experience.all\ 2`\n\nExample\ 5\n\nIf\ you\ want\ to\ `half`\ all\ the\ damages\ to\ a\ player.\nYou\ can\ set\ a\ meta\ by:\ `/lp\ group\ default\ meta\ set\ fuji.multiplier.damage.all\ 0.5`\n\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ some\ \`numeric\ multiplier\`.\n\nSupported\ \`numeric\ types\`:\n-\ \`damage\`:\ damage\ to\ plaer\n-\ \`experience\`:\ experience\ a\ player\ gained\n\nExample\ 1\n\nIf\ you\ want\ to\ \`doubled\`\ the\ damage\ from\ zombie\ to\ a\ player.\nYou\ can\ set\ a\ meta\ by:\ \`/lp\ group\ default\ meta\ set\ fuji.multiplier.damage.minecraft:zombie\ 2\`\n\nExample\ 2\n\nIf\ you\ want\ to\ cancel\ fall\ damage\ for\ all\ players.\ You\ can\ use\ \`damage\ multiplier\`.\nYou\ can\ set\ a\ meta\ by:\ \`/lp\ group\ default\ meta\ set\ fuji.multiplier.damage.minecraft:fall\ 0\`\n\nExample\ 3\n\nIf\ you\ want\ to\ \`doubled\`\ all\ the\ damages\ to\ a\ player.\nYou\ can\ set\ a\ meta\ by:\ \`/lp\ group\ default\ meta\ set\ fuji.multiplier.damage.all\ 2\`\n\nExample\ 4\n\nIf\ you\ want\ to\ \`doubled\`\ all\ the\ experience\ a\ player\ gained.\nYou\ can\ set\ a\ meta\ by:\ \`/lp\ group\ default\ meta\ set\ fuji.multiplier.experience.all\ 2\`\n\nExample\ 5\n\nIf\ you\ want\ to\ \`half\`\ all\ the\ damages\ to\ a\ player.\nYou\ can\ set\ a\ meta\ by:\ \`/lp\ group\ default\ meta\ set\ fuji.multiplier.damage.all\ 0.5\`\n\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -620,7 +620,7 @@
 >>> 
 >> **disabler**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ `disabler`\ to\ disable\ checkers\ in\ `vaniila\ minecraft`.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ \`disabler\`\ to\ disable\ checkers\ in\ \`vaniila\ minecraft\`.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -636,7 +636,7 @@
 >>>> 
 >>> **move_speed_disabler**
 >>> 
->>>> $\color{Aquamarine}{"Disable\ `moved\ too\ quickly`\ and\ `vehicle\ too\ quickly`\ check"}$
+>>>> $\color{Aquamarine}{"Disable\ \`moved\ too\ quickly\`\ and\ \`vehicle\ too\ quickly\`\ check"}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -652,7 +652,7 @@
 >>>> 
 >> **anti_build**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ anti-build\ purpose.\n\nUse-case:\ ban\ some\ item/block/entity\n\nAnti\ types:\n-\ break_block\n-\ place_block\n-\ interact_item\n-\ interact_block\n-\ interact_entity\n\nFor\ example,\ let's\ say\ you\ want\ to\ ban\ TNT:\n1.\ add\ `minecraft:tnt`\ into\ `place_block`\ list\n\nAnd\ it's\ done.\n\nUse\ `/lp\ user\ <player>\ permission\ set\ fuji.anti_build.place_block.bypass.minecraft:tnt`\ to\nallow\ a\ player\ place\ the\ tnt.\n\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ anti-build\ purpose.\n\nUse-case:\ ban\ some\ item/block/entity\n\nAnti\ types:\n-\ break_block\n-\ place_block\n-\ interact_item\n-\ interact_block\n-\ interact_entity\n\nFor\ example,\ let's\ say\ you\ want\ to\ ban\ TNT:\n1.\ add\ \`minecraft:tnt\`\ into\ \`place_block\`\ list\n\nAnd\ it's\ done.\n\nUse\ \`/lp\ user\ <player>\ permission\ set\ fuji.anti_build.place_block.bypass.minecraft:tnt\`\ to\nallow\ a\ player\ place\ the\ tnt.\n\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -682,7 +682,7 @@
 >>>>> 
 >> **nickname**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ `/nickname`\ command.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ \`/nickname\`\ command.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -710,7 +710,7 @@
 >>>> 
 >> **functional**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ commands\ to\ open\ `remote\ functional\ blocks`\ (e.g.\ workbench,\ enderchest...)\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ commands\ to\ open\ \`remote\ functional\ blocks\`\ (e.g.\ workbench,\ enderchest...)\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -718,7 +718,7 @@
 >>> 
 >>> **workbench**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/workbench`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/workbench\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -726,7 +726,7 @@
 >>>> 
 >>> **enchantment**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/enchantment`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/enchantment\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -748,7 +748,7 @@
 >>>>> 
 >>> **grindstone**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/grindstone`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/grindstone\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -756,7 +756,7 @@
 >>>> 
 >>> **stonecutter**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/stonecutter`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/stonecutter\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -764,7 +764,7 @@
 >>>> 
 >>> **anvil**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/anvil`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/anvil\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -772,7 +772,7 @@
 >>>> 
 >>> **cartography**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/cartography`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/cartography\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -780,7 +780,7 @@
 >>>> 
 >>> **enderchest**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/enderchest`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/enderchest\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -788,7 +788,7 @@
 >>>> 
 >>> **smithing**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/smithing`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/smithing\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -796,7 +796,7 @@
 >>>> 
 >>> **loom**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/loom`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/loom\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -804,7 +804,7 @@
 >>>> 
 >> **carpet**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provides\ some\ purpose\ about\ `carpet-fabric`\ mod.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provides\ some\ purpose\ about\ \`carpet-fabric\`\ mod.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -812,19 +812,19 @@
 >>> 
 >>> **fake_player_manager**
 >>> 
->>>> $\color{Aquamarine}{"Enable\ this\ module\ requires\ `carpet-fabric`\ mod\ installed.\n\nThis\ module\ provides\ some\ management\ for\ `fake-player`\ and\ `/player`\ command.\n"}$
+>>>> $\color{Aquamarine}{"Enable\ this\ module\ requires\ \`carpet-fabric\`\ mod\ installed.\n\nThis\ module\ provides\ some\ management\ for\ \`fake-player\`\ and\ \`/player\`\ command.\n"}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
 >>>> ```
 >>>> 
->>>> $\color{Aquamarine}{"How\ many\ fake-player\ can\ each\ player\ spawn\ (in\ different\ time)?\n\nThe\ tuple\ means\ (day_of_week,\ minutes_of_the_day,\ max_fake_player_per_player).\nThe\ range\ of\ day_of_week\ is\ [1,7].\nThe\ range\ of\ minutes_of_the_day\ is\ [0,\ 1440].\n\nFor\ example:\ (1,\ 0,\ 2)\ means\ if\ the\ days_of_week\ >=\ 1,\ and\ minutes_of_the_day\ >=\ 0,\ then\ the\ max_fake_player_per_player\ now\ is\ 2.\n\nBesides,\ you\ can\ add\ multi\ rules,\ the\ rules\ are\ checked\ from\ up\ to\ down.\nThe\ first\ rule\ that\ matches\ current\ time\ will\ be\ used\ to\ decide\ the\ max_fake_player_per_player.\n\nYou\ can\ issue\ `/player\ who`\ to\ see\ the\ owner\ of\ the\ fake-player.\nOnly\ the\ owner\ can\ operates\ the\ fake-player.\ (Op\ can\ bypass\ this\ limit)\n\n"}$
+>>>> $\color{Aquamarine}{"How\ many\ fake-player\ can\ each\ player\ spawn\ (in\ different\ time)?\n\nThe\ tuple\ means\ (day_of_week,\ minutes_of_the_day,\ max_fake_player_per_player).\nThe\ range\ of\ day_of_week\ is\ [1,7].\nThe\ range\ of\ minutes_of_the_day\ is\ [0,\ 1440].\n\nFor\ example:\ (1,\ 0,\ 2)\ means\ if\ the\ days_of_week\ >=\ 1,\ and\ minutes_of_the_day\ >=\ 0,\ then\ the\ max_fake_player_per_player\ now\ is\ 2.\n\nBesides,\ you\ can\ add\ multi\ rules,\ the\ rules\ are\ checked\ from\ up\ to\ down.\nThe\ first\ rule\ that\ matches\ current\ time\ will\ be\ used\ to\ decide\ the\ max_fake_player_per_player.\n\nYou\ can\ issue\ \`/player\ who\`\ to\ see\ the\ owner\ of\ the\ fake-player.\nOnly\ the\ owner\ can\ operates\ the\ fake-player.\ (Op\ can\ bypass\ this\ limit)\n\n"}$
 >>>> 
 >>>> ```json
 >>>> caps_limit_rule = [[1,0,2]]
 >>>> ```
 >>>> 
->>>> $\color{Aquamarine}{"How\ long\ should\ we\ renew\ when\ a\ player\ issue\ command\ `/player\ renew`\n\nThe\ command\ `/player\ renew`\ allows\ the\ player\ to\ manually\ renew\ all\ of\ his\ `fake-player`.\n\nIf\ a\ fake-player\ don't\ gets\ renew,\ then\ it\ will\ expired\ and\ get\ killed.\n\nUse-case:\ to\ avoid\ some\ long-term\ alive\ fake-player.\n"}$
+>>>> $\color{Aquamarine}{"How\ long\ should\ we\ renew\ when\ a\ player\ issue\ command\ \`/player\ renew\`\n\nThe\ command\ \`/player\ renew\`\ allows\ the\ player\ to\ manually\ renew\ all\ of\ his\ \`fake-player\`.\n\nIf\ a\ fake-player\ don't\ gets\ renew,\ then\ it\ will\ expired\ and\ get\ killed.\n\nUse-case:\ to\ avoid\ some\ long-term\ alive\ fake-player.\n"}$
 >>>> 
 >>>> ```json
 >>>> renew_duration_ms = "43200000"
@@ -844,7 +844,7 @@
 >>>> 
 >>> **better_info**
 >>> 
->>>> $\color{Aquamarine}{"Adds\ nbt\ query\ and\ entity\ query\ for\ carpet\ command\ `/info`.\n"}$
+>>>> $\color{Aquamarine}{"Adds\ nbt\ query\ and\ entity\ query\ for\ carpet\ command\ \`/info\`.\n"}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -852,7 +852,7 @@
 >>>> 
 >> **command_toolbox**
 >> 
->>> $\color{Aquamarine}{"This\ module\ provies\ some\ `simple`\ commands.\nWe\ said\ a\ `command`\ is\ `simple`\ since\ its\ puporse\ is\ not\ big\ enough\ to\ be\ a\ standalone\ `facility`.\n"}$
+>>> $\color{Aquamarine}{"This\ module\ provies\ some\ \`simple\`\ commands.\nWe\ said\ a\ \`command\`\ is\ \`simple\`\ since\ its\ puporse\ is\ not\ big\ enough\ to\ be\ a\ standalone\ \`facility\`.\n"}$
 >>> 
 >>> ```json
 >>> enable = "false"
@@ -860,7 +860,7 @@
 >>> 
 >>> **bed**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/bed`\ command,\ which\ teleports\ the\ player\ to\ his\ bed."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/bed\`\ command,\ which\ teleports\ the\ player\ to\ his\ bed."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -868,7 +868,7 @@
 >>>> 
 >>> **extinguish**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/extinguish`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/extinguish\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -876,7 +876,7 @@
 >>>> 
 >>> **feed**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/feed`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/feed\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -884,7 +884,7 @@
 >>>> 
 >>> **fly**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/fly`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/fly\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -892,7 +892,7 @@
 >>>> 
 >>> **god**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/god`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/god\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -900,7 +900,7 @@
 >>>> 
 >>> **hat**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/hat`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/hat\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -908,7 +908,7 @@
 >>>> 
 >>> **heal**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/heal`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/heal\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -916,7 +916,7 @@
 >>>> 
 >>> **more**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/more`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/more\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -924,7 +924,7 @@
 >>>> 
 >>> **ping**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/ping`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/ping\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -932,7 +932,7 @@
 >>>> 
 >>> **realname**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/realname`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/realname\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -940,7 +940,7 @@
 >>>> 
 >>> **repair**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/repair`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/repair\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -948,7 +948,7 @@
 >>>> 
 >>> **reply**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/reply`\ command,\ which\ replys\ the\ recent\ player\ who\ `/msg`\ you"}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/reply\`\ command,\ which\ replys\ the\ recent\ player\ who\ \`/msg\`\ you"}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -956,7 +956,7 @@
 >>>> 
 >>> **seen**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/seen`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/seen\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -964,7 +964,7 @@
 >>>> 
 >>> **suicide**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/suicide`\ command."}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/suicide\`\ command."}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -972,7 +972,7 @@
 >>>> 
 >>> **top**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/top`\ command.\n"}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/top\`\ command.\n"}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -980,7 +980,7 @@
 >>>> 
 >>> **send_message**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/sendmessage`\ command.\n"}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/sendmessage\`\ command.\n"}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
@@ -988,7 +988,7 @@
 >>>> 
 >>> **send_broadcast**
 >>> 
->>>> $\color{Aquamarine}{"This\ module\ provides\ `/sendbroadcast`\ command.\n"}$
+>>>> $\color{Aquamarine}{"This\ module\ provides\ \`/sendbroadcast\`\ command.\n"}$
 >>>> 
 >>>> ```json
 >>>> enable = "true"
