@@ -2340,8 +2340,15 @@
 >> 
 >>> **kit**
 >>> 
+>>> <table><tr><td>
+>>> 
+>>> 
+>>> Command: /kit
+>>>
+>>> </td></tr></table>
+>>> 
 >>> ```json
->>> "enable": true
+>>> "enable": false
 >>> ```
 >>> 
 >>> 
