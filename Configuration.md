@@ -4,9 +4,8 @@
 
 This page explains files in `config/fuji/`.
 
+> ![TIP]
 > All the config files are generated in `config/fuji/` to avoid mass.
-> 
-> See [all configuration files](https://github.com/sakurawald/fuji-fabric/tree/dev/src/main/java/io/github/sakurawald/config/model)
 
 ## Explanation
 ### The Runtime-Control Configuration File
