@@ -4,7 +4,7 @@
 
 This page explains files in `config/fuji/`.
 
-> ![TIP]
+> [!TIP]
 > All the config files are generated in `config/fuji/` to avoid mass.
 
 ## Explanation
