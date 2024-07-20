@@ -1,6 +1,5 @@
 * [Home](./Home)
 * [Concept](./Concept)
-* [Module](./Module)
 * [Configuration](./Configuration)
 * [Permission](./Permission)
 * [Meta](./Meta)

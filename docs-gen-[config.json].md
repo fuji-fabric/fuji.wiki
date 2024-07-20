@@ -1,46 +1,54 @@
 > <table><tr><td>
 > Welcome to fuji-fabric 's official documentation.
 > 
-> This page is the `source code` used to generate the default `config.json` file.
 > 
 > 
+> Tips:
 > 
-> You can press `CTRL + F` keys in your keyboard, and search any `option key` that you want to konw.
+> - The `quote bar` on the left side of your browser = the strucutre nested level. You can see which level you are in.
 > 
+> - You can press `CTRL + F` keys in your keyboard, and search any `configuration key` that you want to konw.
 > 
-> 
-> All the text inside `@Documentation` are the documentation text, which describe the following field.
+> - If anything is unclear, please create an issue in github.
 >
 > </td></tr></table>
 > 
 >> **common**
 >> 
 >> <table><tr><td>
->> Common options for fuji, which influce all modules.
+>> Common options for this mod, which will influence `all modules`.
 >>
 >> </td></tr></table>
 >> 
 >>> **quartz**
 >>> 
 >>> <table><tr><td>
->>> Fuji use quartz library as scheduler, all the timer are managed by quartz.
+>>> Fuji use `quartz` library as scheduler, all the timer are managed by quartz.
 >>> 
->>> You can use quartz language to define when to trigger a job.
 >>> 
->>> See: https://www.freeformatter.com/cron-expression-generator-quartz.html
+>>> 
+>>> Quartz library use a language called `cron language` to define when to trigger a job.
+>>> 
+>>> See: [cron language generator](https://www.freeformatter.com/cron-expression-generator-quartz.html)
 >>>
 >>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
->>> The fuji logger level.
->>> 
->>> Options: OFF/FATAL/ERROR/WARN/INFO/DEBUG/TRACE/ALL
+>>> Logger level for quartz.
 >>> 
 >>> 
 >>> 
->>> Set to `OFF` to supress all the messages from fuji.
+>>> Logger levels: OFF > FATAL > ERROR > WARN > INFO > DEBUG > TRACE > ALL
 >>> 
->>> Set to `ALL` to display all the messages from fuji.
+>>> - Set to `OFF` to supress all the messages from fuji.
+>>> 
+>>> - Set to `ALL` to display all the messages from fuji.
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - It's recommended to set at least `WARN`, to avoid `console spam`
 >>>
 >>> 
 >>> 
@@ -54,7 +62,12 @@
 >>> **backup**
 >>> 
 >>> <table><tr><td>
->>> How many backup should we keep?
+>>> Fuji will backup the folder `config/fuji` automatically before it loads any module.
+>>>
+>>> </td></tr></table>
+>>> 
+>>> <table><tr><td>
+>>> How many `backup` should we keep?
 >>>
 >>> 
 >>> 
@@ -65,7 +78,11 @@
 >>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
->>> The list of `path resolver` to skip
+>>> The list of `path resolver` to skip in backup.
+>>> 
+>>> 
+>>> 
+>>> Insert `head` means skip the folder `config/fuji/head`.
 >>>
 >>> 
 >>> 
@@ -77,6 +94,19 @@
 >>> 
 >> 
 >>> **language**
+>>> 
+>>> <table><tr><td>
+>>> The default language to use.
+>>> 
+>>> 
+>>> 
+>>> Fuji also supports multi-language based on player's client-side language if the server is able to do so.
+>>> 
+>>> You need to enable `language module` to let fuji respect client-side's language settings.
+>>> 
+>>> Also, if the server can't support client-side's language, it will fallback to the `deafult_language`
+>>>
+>>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "default_language": "en_us"
@@ -92,19 +122,13 @@
 >> 
 >> 
 >> 
->> All the module can work standalone, you can enable or disable any modules if you like.
+>> All the module can work standalone, you can enable or disable `any module` if you like.
 >> 
 >> 
 >> 
->> Some modules can work together to achive more purpose.
+>> Some modules can work together to achieve more purpose.
 >> 
->> e.g. A module can provides some placeholders for other modules to use.
->> 
->> 
->> 
->> The following fields are used to define the structure of the configuration.
->> 
->> Go ahead, scroll the page down, and see more...
+>> e.t. the `placeholder module` can provides some placeholders for `chat module`, `motd module` and other modules to use.
 >>
 >> </td></tr></table>
 >> 
@@ -169,7 +193,7 @@
 >>> 
 >>> 
 >>> 
->>> You don't need to input this field, since the `seed` field will randomly generated and write every time resource worlds gets reset.
+>>> You don't need to input the seed, since the `seed` field will randomly generated and write every time resource worlds gets reset.
 >>>
 >>> 
 >>> 
@@ -279,7 +303,13 @@
 >>> 
 >>> 
 >>> <table><tr><td>
->>> Fuji will randomly pick a motd each time the player refresh server list.
+>>> Fuji will `randomly` pick a motd each time the player refresh server list.
+>>> 
+>>> 
+>>> 
+>>> Tips:
+>>> 
+>>> - You may need to enable `placeholder` to support some placeholders.
 >>>
 >>> 
 >>> 
@@ -293,11 +323,11 @@
 >>> **command_cooldown**
 >>> 
 >>> <table><tr><td>
->>> This module provides a cooldown before each command the player issued.
+>>> This module provides a cooldown for command usage.
 >>> 
 >>> 
 >>> 
->>> Use-case: use this module to avoid some heavy-command abuse
+>>> Use-case: use this module to avoid some heavy cost commands.
 >>>
 >>> </td></tr></table>
 >>> 
@@ -306,10 +336,10 @@
 >>> ```
 >>> 
 >>> 
->>>> **command_regex_2_cooldown_ms**
+>>>> **regex2ms**
 >>>> 
 >>> ```json
->>> "command_regex_2_cooldown_ms": {"download\\s*":120000,"rw tp (overworld|the_nether|the_end)":120000,"chunks\\s*":60000}
+>>> "regex2ms": {"download\\s*":120000,"rw tp (overworld|the_nether|the_end)":120000,"chunks\\s*":60000}
 >>> ```
 >>> 
 >> 
@@ -329,15 +359,23 @@
 >>> ```
 >>> 
 >>> 
->>> ```json
->>> "rows": 10
->>> ```
->>> 
->>> 
->>> ```json
->>> "columns": 10
->>> ```
->>> 
+>>>> **top**
+>>>> 
+>>>> <table><tr><td>
+>>>> The `top chunks` to show in `/chunks` command
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "rows": 10
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "columns": 10
+>>>> ```
+>>>> 
+>>>> 
 >>> 
 >>> <table><tr><td>
 >>> For a chunk, how much the radius used to search `the nearest player` around the chunk.
@@ -391,11 +429,11 @@
 >>> 
 >>> - You can insert player's prefix and suffix. Just insert `fuji:player_prefix` and `fuji:player_suffix`.
 >>> 
->>>  > Requires `luckperms` installed. See also: https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta
+>>>     Requires `luckperms` installed. See also: https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta
 >>> 
->>>  > After you installed `luckperms` mod, just issue `/lp group default meta setprefix <yellow>[awesome]` to assign prefix.
+>>>     After you installed `luckperms` mod, just issue `/lp group default meta setprefix <yellow>[awesome]` to assign prefix.
 >>> 
->>>  > Don't forget to change the format of `Chat module`, and issue `/fuji reload`
+>>>     Don't forget to change the format of `Chat module`, and issue `/fuji reload`
 >>> 
 >>> - You can insert `item`, `inv` and `ender` to display your `item in your hand`, `your inventory` and `your enderchest`
 >>> 
@@ -407,9 +445,13 @@
 >>> 
 >>> - You can use `mini-message language` to define complex format.
 >>> 
->>>  > See: https://docs.advntr.dev/minimessage/format.html
+>>>     See: https://docs.advntr.dev/minimessage/format.html
 >>> 
->>>  > See: https://placeholders.pb4.eu/user/quicktext
+>>>     See: https://placeholders.pb4.eu/user/quicktext
+>>> 
+>>> - Besides the `server chat format`, each player can use `/chat format set` command to set their `per-player chat format`
+>>> 
+>>> 
 >>> 
 >>> Placeholder:
 >>> 
@@ -452,10 +494,16 @@
 >>>>
 >>>> </td></tr></table>
 >>>> 
+>>>> <table><tr><td>
+>>>> You can query all the `sound identifier` using `/playsound ...` command.
+>>>>
+>>>> 
+>>>> 
 >>>> ```json
 >>>> "sound": "entity.experience_orb.pickup"
 >>>> ```
 >>>> 
+>>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "volume": 100.0
@@ -467,15 +515,27 @@
 >>>> ```
 >>>> 
 >>>> 
+>>>> <table><tr><td>
+>>>> The sound repeat count.
+>>>>
+>>>> 
+>>>> 
 >>>> ```json
 >>>> "repeat_count": 3
 >>>> ```
+>>>> 
+>>>> </td></tr></table>
+>>>> 
+>>>> <table><tr><td>
+>>>> The interval between each repeat.
+>>>>
 >>>> 
 >>>> 
 >>>> ```json
 >>>> "interval_ms": 1000
 >>>> ```
 >>>> 
+>>>> </td></tr></table>
 >>>> 
 >>> 
 >>>> **history**
@@ -500,7 +560,7 @@
 >>>> **display**
 >>>> 
 >>>> <table><tr><td>
->>>> You can insert `item`, `inv` and `ender` in message to display something with other players.
+>>>> You can insert `item`, `inv` and `ender` in message to `display` something with other players.
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -519,6 +579,15 @@
 >>>> 
 >>> 
 >>>> **pattern**
+>>>> 
+>>>> <table><tr><td>
+>>>> The `regex language` list used to `rewrite` the `player chat message`.
+>>>> 
+>>>> 
+>>>> 
+>>>> You can use `regex language` to transform player's chat input (only chat message, no command usage).
+>>>>
+>>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "list": [{"regex":"^BV(\\w{10})","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'https://www.bilibili.com/video/BV$1'>bilibili $1</click></hover></blue></underline>"},{"regex":"(?<=^|\\s)item(?=\\s|$)","replacement":"%fuji:item%"},{"regex":"(?<=^|\\s)inv(?=\\s|$)","replacement":"%fuji:inv%"},{"regex":"(?<=^|\\s)ender(?=\\s|$)","replacement":"%fuji:ender%"},{"regex":"(?<=^|\\s)pos(?=\\s|$)","replacement":"%fuji:pos%"},{"regex":"((https?)://[^\\s/$.?#].\\S*)","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'$1'>$1</click></hover></blue></underline>"}]
@@ -613,13 +682,23 @@
 >>> 
 >>> 
 >>> 
->>> All `work` types:
+>>> `work` types:
 >>> 
->>> 1. Non-production work: the project don't produce any resource (e.g. bone, string, coal).
+>>> - `Non-production work`: the project don't produce any resource (e.g. bone, string, coal).
 >>> 
->>> 2. Production work: the project produce some resource.
+>>> - `Production work`: the project produce some resource.
 >>> 
->>>    For a production-work, fuji provides the `production sample` to count the `hopper` and `minecart-hopper`
+>>>      For a production-work, fuji provides the `production sample` to count the `hopper` and `minecart-hopper`
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - You can use the `production counter` provided by `production work` to sample the output.
+>>> 
+>>> - This module works with `carpet-fabric`'s `hopper counter`. You can use both of them at the same time.
+>>> 
+>>> - The hopper counter provided by this module will not `destroy the item`.
 >>>
 >>> </td></tr></table>
 >>> 
@@ -731,6 +810,14 @@
 >>> 
 >>> 
 >>> Log player's inventory when he die, so that we can restore his inventory later.
+>>> 
+>>> 
+>>> 
+>>> Usage:
+>>> 
+>>> - If you want to query the death logs for player `Steve`: `/deathlog view Steve`
+>>> 
+>>> - If you want to restore **the death log indexed 0 from `Steve`** for player `Steve`: `/deathlog restore Steve 0 Steve`
 >>>
 >>> </td></tr></table>
 >>> 
@@ -744,6 +831,8 @@
 >>> 
 >>> <table><tr><td>
 >>> This module provides some extra `placeholder`.
+>>> 
+>>> 
 >>> 
 >>> Extra placeholder:
 >>> 
@@ -769,9 +858,11 @@
 >>> 
 >>> 
 >>> 
->>> You can also use [the default available placeholders](https://placeholders.pb4.eu/user/default-placeholders/)
+>>> Tips:
 >>> 
->>> in anywhere. (Yeah, you can use `placeholder` in the `en_us.json` language file, it works)
+>>> - You can also use [the default available placeholders](https://placeholders.pb4.eu/user/default-placeholders/)
+>>> 
+>>>   in anywhere. (Yeah, you can use `placeholder` in the `en_us.json` language file, it works)
 >>>
 >>> </td></tr></table>
 >>> 
@@ -852,7 +943,7 @@
 >>> **whitelist**
 >>> 
 >>> <table><tr><td>
->>> for offline whitelist, this makes whitelist ONLY compare the username and ignore UUID!
+>>> for `offline-mode` whitelist, this makes whitelist `only` compare the username and `ignore` UUID!
 >>>
 >>> </td></tr></table>
 >>> 
@@ -925,7 +1016,7 @@
 >>> 
 >>> 
 >>> 
->>> You can add schedule jobs by cron expression, set the random command-list to be executed.
+>>> You can add schedule jobs by `cron expression`, set the random command-list to be executed.
 >>>
 >>> </td></tr></table>
 >>> 
@@ -939,6 +1030,14 @@
 >>> 
 >>> <table><tr><td>
 >>> This module provides `/fuji reload` command, so that you can reload modules in game.
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - After you `enable` or `disable` a `module`, you must `restart` the server.
+>>> 
+>>>   The command `/fuji reload` only works for `module options`.
 >>>
 >>> </td></tr></table>
 >>> 
@@ -972,15 +1071,11 @@
 >>> 
 >>> 
 >>> 
->>> Disable this module: all the players use the `default_language`
+>>> Difference:
 >>> 
+>>> - Disable this module: all the players use the `default_language`
 >>> 
->>> 
->>> Enable this module: will try to respect the player's client-side language, if the server-side supports its
->>> 
->>> language
->>> 
->>> 
+>>> - Enable this module: will try to respect the player's client-side language, if the server-side supports its language
 >>> 
 >>> 
 >>> 
@@ -1016,6 +1111,12 @@
 >>> 
 >>> 
 >>> A player can issue `/afk` command to afk manually.
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - There is no protect for a `afk player`
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1070,8 +1171,6 @@
 >>> 
 >>> Example 1
 >>> 
->>> 
->>> 
 >>> ```
 >>> 
 >>> /say hi %player:name%
@@ -1087,8 +1186,6 @@
 >>> 
 >>> 
 >>> Example 2
->>> 
->>> 
 >>> 
 >>> ```
 >>> 
@@ -1121,8 +1218,6 @@
 >>> 
 >>> 
 >>> Note:
->>> 
->>> 
 >>> 
 >>> - You need to press `shift + right click` to edit an `interactive sign`
 >>> 
@@ -1178,7 +1273,7 @@
 >>> 
 >>> - Player white-list message
 >>> 
->>> - ... (and 7000+ other system messages)
+>>> - ... (and more other system messages)
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1247,6 +1342,10 @@
 >>> An alias means we redirect a command-node into another command-node.
 >>> 
 >>> The requirement of comamnd-node is extended.
+>>> 
+>>> 
+>>> 
+>>> The format is: `source command node path` and `destination command node path`
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1274,7 +1373,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "rules": [{"from":"home","to":"home tp default"}]
+>>> "regex": [{"from":"home","to":"home tp default"}]
 >>> ```
 >>> 
 >>> 
@@ -1309,8 +1408,6 @@
 >>> 
 >>> Example 1
 >>> 
->>> 
->>> 
 >>> If you want to `doubled` the damage from zombie to a player.
 >>> 
 >>> You can set a meta by: `/lp group default meta set fuji.multiplier.damage.minecraft:zombie 2`
@@ -1318,8 +1415,6 @@
 >>> 
 >>> 
 >>> Example 2
->>> 
->>> 
 >>> 
 >>> If you want to cancel fall damage for all players. You can use `damage multiplier`.
 >>> 
@@ -1329,8 +1424,6 @@
 >>> 
 >>> Example 3
 >>> 
->>> 
->>> 
 >>> If you want to `doubled` all the damages to a player.
 >>> 
 >>> You can set a meta by: `/lp group default meta set fuji.multiplier.damage.all 2`
@@ -1339,8 +1432,6 @@
 >>> 
 >>> Example 4
 >>> 
->>> 
->>> 
 >>> If you want to `doubled` all the experience a player gained.
 >>> 
 >>> You can set a meta by: `/lp group default meta set fuji.multiplier.experience.all 2`
@@ -1348,8 +1439,6 @@
 >>> 
 >>> 
 >>> Example 5
->>> 
->>> 
 >>> 
 >>> If you want to `half` all the damages to a player.
 >>> 
@@ -1364,6 +1453,17 @@
 >>> 
 >> 
 >>> **command_warmup**
+>>> 
+>>> <table><tr><td>
+>>> This module provides `warmup` for `command usage`.
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - `command warmup` is before `command usage`, while `command cooldown` is after `command usage`.
+>>>
+>>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -1392,7 +1492,7 @@
 >>>> **chat_speed_disabler**
 >>>> 
 >>>> <table><tr><td>
->>>> This module bypass "Kicked for spamming"
+>>>> Disable `Kicked for spamming`
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1418,7 +1518,7 @@
 >>>> **max_player_disabler**
 >>>> 
 >>>> <table><tr><td>
->>>> Bypass the max players limit of the server.
+>>>> Disable the max players limit of the server.
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1467,6 +1567,16 @@
 >>> Use `/lp user <player> permission set fuji.anti_build.place_block.bypass.minecraft:tnt` to
 >>> 
 >>> allow a player place the tnt.
+>>> 
+>>> 
+>>> 
+>>> Tips:
+>>> 
+>>> - To query `blcok identifier`, use `/setblock ~ ~ ~ ...` command.
+>>> 
+>>> - To query `entity identifier`, use `/summon ...` command.
+>>> 
+>>> - To query `item identifier`, use `/give ...` command.
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1523,6 +1633,14 @@
 >>> 
 >>> <table><tr><td>
 >>> This module provides `/nickname` command.
+>>> 
+>>> 
+>>> 
+>>> Tips:
+>>> 
+>>> - You can query real name using `realname module`
+>>> 
+>>> - To show the `nickname`, you need to use `%player:displayname%` or `%player:displayname_visual%` placeholders.
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1536,6 +1654,12 @@
 >>> 
 >>> <table><tr><td>
 >>> This module provides colorize for: sign, anvil
+>>> 
+>>> 
+>>> 
+>>> Tips:
+>>> 
+>>> - You can use `mini-message language` to define complex message format. (See more in `chat module`)
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1546,6 +1670,11 @@
 >>> 
 >>>> **sign**
 >>>> 
+>>>> <table><tr><td>
+>>>> Enable `color` for all sign blocks.
+>>>>
+>>>> </td></tr></table>
+>>>> 
 >>>> ```json
 >>>> "enable": true
 >>>> ```
@@ -1553,6 +1682,11 @@
 >>>> 
 >>> 
 >>>> **anvil**
+>>>> 
+>>>> <table><tr><td>
+>>>> Enable `color` for anvil.
+>>>>
+>>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1564,7 +1698,29 @@
 >>> **functional**
 >>> 
 >>> <table><tr><td>
->>> This module provides commands to open `remote functional blocks` (e.g. workbench, enderchest...)
+>>> This module provides commands to open `remote functional blocks`.
+>>> 
+>>> 
+>>> 
+>>> Functional blocks:
+>>> 
+>>> - /workbench
+>>> 
+>>> - /enchantment
+>>> 
+>>> - /grindstone
+>>> 
+>>> - /stonecutter
+>>> 
+>>> - /anvil
+>>> 
+>>> - /cartography
+>>> 
+>>> - /enderchest
+>>> 
+>>> - /smithing
+>>> 
+>>> - /loom
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1731,7 +1887,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> This module provides some management for `fake-player` and `/player` command.
+>>>> This module provides some management for `fake-player` and `/player who` command.
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1834,7 +1990,9 @@
 >>>> **better_info**
 >>>> 
 >>>> <table><tr><td>
->>>> Adds nbt query and entity query for carpet command `/info`.
+>>>> - Add `nbt query` for `/info block` command.
+>>>> 
+>>>> - Add the command `/info entity`.
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2082,6 +2240,11 @@
 >>> 
 >>>> **send_actionbar**
 >>>> 
+>>>> <table><tr><td>
+>>>> This module provides `/sendactionbar` command.
+>>>>
+>>>> </td></tr></table>
+>>>> 
 >>>> ```json
 >>>> "enable": true
 >>>> ```
@@ -2090,6 +2253,19 @@
 >>> 
 >>>> **for_each**
 >>>> 
+>>>> <table><tr><td>
+>>>> This module provides `/foreach` command.
+>>>> 
+>>>> 
+>>>> 
+>>>> If a command is only targeted for `single player`, you can use `foreach` to apply it for `all players`
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 1: `/foreach say hello %player:name%`
+>>>>
+>>>> </td></tr></table>
+>>>> 
 >>>> ```json
 >>>> "enable": true
 >>>> ```
@@ -2097,6 +2273,27 @@
 >>>> 
 >>> 
 >>>> **shell**
+>>>> 
+>>>> <table><tr><td>
+>>>> This module provides `/shell` command, which executes `command line` in your `host shell`.
+>>>> 
+>>>> 
+>>>> 
+>>>> This module is a powerful and **`dangerous`** module, **not recommended to enable it**.
+>>>> 
+>>>> 
+>>>> 
+>>>> Exmaple 1: `/shell touch %player:name%.dangerous` (Create a file using placeholder)
+>>>> 
+>>>> 
+>>>> 
+>>>> Exmaple 2: `/shell emacs` (Execute a program in the host os)
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 3: `/shell ...` (Possible to download a virus from Internet and execute it!)
+>>>>
+>>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable_warning": "ENABLE THIS MODULE IS POTENTIAL TO HARM YOUR COMPUTER! YOU NEED TO CHANGE THIS FIELD INTO `CONFIRM` TO ENABLE THIS MODULE"
