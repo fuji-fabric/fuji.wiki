@@ -45,7 +45,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "logger_level": WARN
+>>> "logger_level": "WARN"
 >>> ```
 >>> 
 >> **backup**
@@ -54,7 +54,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "max_slots": 15
+>>> "max_slots": "15"
 >>> ```
 >>> 
 >>> <table><tr><td>The list of `path resolver` to skip
@@ -69,7 +69,7 @@
 >> **language**
 >> 
 >>> ```json
->>> "default_language": en_us
+>>> "default_language": "en_us"
 >>> ```
 >>> 
 > **modules**
@@ -113,7 +113,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> **resource_worlds**
@@ -124,22 +124,22 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable_overworld": true
+>>>> "enable_overworld": "true"
 >>>> ```
 >>>> 
 >>>> ```json
->>>> "enable_the_nether": true
+>>>> "enable_the_nether": "true"
 >>>> ```
 >>>> 
 >>>> ```json
->>>> "enable_the_end": true
+>>>> "enable_the_end": "true"
 >>>> ```
 >>>> 
 >>> <table><tr><td>When to auto reset resource worlds
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "auto_reset_cron": 0 0 20 * * ?
+>>> "auto_reset_cron": "0 0 20 * * ?"
 >>> ```
 >>> 
 >>> <table><tr><td>The seed for resource worlds: overworld, the_nether and the_end.
@@ -152,7 +152,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "seed": 0
+>>> "seed": "0"
 >>> ```
 >>> 
 >> **newbie_welcome**
@@ -163,7 +163,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> **random_teleport**
@@ -172,15 +172,15 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "max_try_times": 32
+>>>> "max_try_times": "32"
 >>>> ```
 >>>> 
 >>>> ```json
->>>> "min_distance": 5000
+>>>> "min_distance": "5000"
 >>>> ```
 >>>> 
 >>>> ```json
->>>> "max_distance": 40000
+>>>> "max_distance": "40000"
 >>>> ```
 >>>> 
 >> **teleport_warmup**
@@ -203,21 +203,21 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> <table><tr><td>The second to wait before the teleportation.
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "warmup_second": 3
+>>> "warmup_second": "3"
 >>> ```
 >>> 
 >>> <table><tr><td>How far should we cancel the teleportation.
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "interrupt_distance": 1.0
+>>> "interrupt_distance": "1.0"
 >>> ```
 >>> 
 >> **motd**
@@ -228,11 +228,11 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> ```json
->>> "enable_custom_server_icon": true
+>>> "enable_custom_server_icon": "true"
 >>> ```
 >>> 
 >>> <table><tr><td>Fuji will randomly pick a motd each time the player refresh server list.
@@ -256,7 +256,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> <table><tr><td>Use `regex language` to define issued command cooldown.
@@ -286,22 +286,22 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> ```json
->>> "rows": 10
+>>> "rows": "10"
 >>> ```
 >>> 
 >>> ```json
->>> "columns": 10
+>>> "columns": "10"
 >>> ```
 >>> 
 >>> <table><tr><td>For a chunk, how much the radius used to search `the nearest player` around the chunk.
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "nearest_distance": 128
+>>> "nearest_distance": "128"
 >>> ```
 >>> 
 >>> <table><tr><td>Should we hide the chunk-position for a laggy-chunk?
@@ -314,7 +314,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "hide_location": true
+>>> "hide_location": "true"
 >>> ```
 >>> 
 >>> <table><tr><td>The dict to define how laggy a type(entity/entity_block) should be.
@@ -400,7 +400,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> <table><tr><td>The server chat format for all players.
@@ -409,7 +409,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "format": <#B1B2FF>[%fuji:player_playtime%🔥 %fuji:player_mined%⛏ %fuji:player_placed%🔳 %fuji:player_killed%🗡 %fuji:player_moved%🌍]<reset> <<dark_green><click:suggest_command:'/msg %player:name% '><hover:show_text:'Time: %fuji:date%<newline><italic>Click to Message'>%player:displayname_visual%</hover></click></dark_green>> %message%
+>>> "format": "<#B1B2FF>[%fuji:player_playtime%🔥 %fuji:player_mined%⛏ %fuji:player_placed%🔳 %fuji:player_killed%🗡 %fuji:player_moved%🌍]<reset> <<dark_green><click:suggest_command:'/msg %player:name% '><hover:show_text:'Time: %fuji:date%<newline><italic>Click to Message'>%player:displayname_visual%</hover></click></dark_green>> %message%"
 >>> ```
 >>> 
 >>> **mention_player**
@@ -420,23 +420,23 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "sound": entity.experience_orb.pickup
+>>>> "sound": "entity.experience_orb.pickup"
 >>>> ```
 >>>> 
 >>>> ```json
->>>> "volume": 100.0
+>>>> "volume": "100.0"
 >>>> ```
 >>>> 
 >>>> ```json
->>>> "pitch": 1.0
+>>>> "pitch": "1.0"
 >>>> ```
 >>>> 
 >>>> ```json
->>>> "repeat_count": 3
+>>>> "repeat_count": "3"
 >>>> ```
 >>>> 
 >>>> ```json
->>>> "interval_ms": 1000
+>>>> "interval_ms": "1000"
 >>>> ```
 >>>> 
 >>> **history**
@@ -450,7 +450,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "cache_size": 50
+>>>> "cache_size": "50"
 >>>> ```
 >>>> 
 >>> **display**
@@ -468,7 +468,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "expiration_duration_s": 3600
+>>>> "expiration_duration_s": "3600"
 >>>> ```
 >>>> 
 >>> **pattern**
@@ -485,7 +485,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> <table><tr><td>The `default skin` used for player who has no skin set.
@@ -508,14 +508,14 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> <table><tr><td>If the player's teleportation destination is close enough, we ignore this telepotation.
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "ignore_distance": 32.0
+>>> "ignore_distance": "32.0"
 >>> ```
 >>> 
 >> **tpa**
@@ -526,14 +526,14 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> <table><tr><td>Tpa request expiration duration. unit is second
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "timeout": 300
+>>> "timeout": "300"
 >>> ```
 >>> 
 >> **works**
@@ -560,28 +560,28 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> <table><tr><td>For a production-work, how long should we sample it ?
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "sample_time_ms": 3600000
+>>> "sample_time_ms": "3600000"
 >>> ```
 >>> 
 >>> <table><tr><td>For a production-work, how large the radius should we considered as the work's production
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "sample_distance_limit": 512
+>>> "sample_distance_limit": "512"
 >>> ```
 >>> 
 >>> <table><tr><td>For a production-work, we only display the topN output items
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "sample_counter_top_n": 20
+>>> "sample_counter_top_n": "20"
 >>> ```
 >>> 
 >> **world_downloader**
@@ -602,32 +602,32 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> <table><tr><td>The url format used to broadcast
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "url_format": http://example.com:%port%%path%
+>>> "url_format": "http://example.com:%port%%path%"
 >>> ```
 >>> 
 >>> ```json
->>> "port": 22222
+>>> "port": "22222"
 >>> ```
 >>> 
 >>> <table><tr><td>Max download speed limit for each connection.
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "bytes_per_second_limit": 128000
+>>> "bytes_per_second_limit": "128000"
 >>> ```
 >>> 
 >>> <table><tr><td>Max download request allowed in the memory at the same time.
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "context_cache_size": 5
+>>> "context_cache_size": "5"
 >>> ```
 >>> 
 >> **deathlog**
@@ -644,7 +644,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **placeholder**
@@ -683,7 +683,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **multi_obsidian_platform**
@@ -710,7 +710,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> <table><tr><td>The coordination-convertion factor between overworld and the_end.
@@ -719,7 +719,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "factor": 4.0
+>>> "factor": "4.0"
 >>> ```
 >>> 
 >> **op_protect**
@@ -728,7 +728,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **pvp**
@@ -739,7 +739,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **whitelist**
@@ -750,7 +750,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **command_permission**
@@ -761,7 +761,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **head**
@@ -772,7 +772,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **profiler**
@@ -787,7 +787,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **command_spy**
@@ -796,7 +796,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **scheduler**
@@ -813,7 +813,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **config**
@@ -822,7 +822,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **test**
@@ -837,7 +837,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **language**
@@ -874,7 +874,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **afk**
@@ -895,14 +895,14 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> <table><tr><td>The tab-name format when a player is afk
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "format": <gray>[AFK] <reset>%player:name_visual%
+>>> "format": "<gray>[AFK] <reset>%player:name_visual%"
 >>> ```
 >>> 
 >>> <table><tr><td>The afk checker is a timer to check and mark the player's recently active time.
@@ -914,14 +914,14 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "cron": 0 0/5 * ? * *
+>>>> "cron": "0 0/5 * ? * *"
 >>>> ```
 >>>> 
 >>>> <table><tr><td>Should we kick a player if he is afk ?
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "kick_player": false
+>>>> "kick_player": "false"
 >>>> ```
 >>>> 
 >> **command_interactive**
@@ -994,7 +994,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **home**
@@ -1011,7 +1011,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **system_message**
@@ -1044,7 +1044,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> <table><tr><td>The language keys to hijack.
@@ -1064,31 +1064,31 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> ```json
->>> "allow_right_click_sit": true
+>>> "allow_right_click_sit": "true"
 >>> ```
 >>> 
 >>> ```json
->>> "max_distance_to_sit": -1
+>>> "max_distance_to_sit": "-1"
 >>> ```
 >>> 
 >>> ```json
->>> "must_be_stairs": true
+>>> "must_be_stairs": "true"
 >>> ```
 >>> 
 >>> ```json
->>> "required_empty_hand": false
+>>> "required_empty_hand": "false"
 >>> ```
 >>> 
 >>> ```json
->>> "allow_sneaking": false
+>>> "allow_sneaking": "false"
 >>> ```
 >>> 
 >>> ```json
->>> "no_opaque_block_above": false
+>>> "no_opaque_block_above": "false"
 >>> ```
 >>> 
 >> **command_alias**
@@ -1105,7 +1105,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> ```json
@@ -1120,7 +1120,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> ```json
@@ -1133,7 +1133,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **multiplier**
@@ -1204,13 +1204,13 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **command_warmup**
 >> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> **regex2ms**
@@ -1227,7 +1227,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> **chat_speed_disabler**
@@ -1238,7 +1238,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **move_speed_disabler**
@@ -1247,7 +1247,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **max_player_disabler**
@@ -1258,7 +1258,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >> **anti_build**
@@ -1305,7 +1305,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> **anti**
@@ -1338,7 +1338,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >> **color**
@@ -1349,19 +1349,19 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> **sign**
 >>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **anvil**
 >>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >> **functional**
@@ -1372,7 +1372,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> **workbench**
@@ -1381,7 +1381,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **enchantment**
@@ -1390,7 +1390,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>>> <table><tr><td>Should we override the power of proviers for the opened enchant table?
@@ -1399,7 +1399,7 @@
 >>>> **override_power**
 >>>> 
 >>>>> ```json
->>>>> "enable": true
+>>>>> "enable": "true"
 >>>>> ```
 >>>>> 
 >>>>> <table><tr><td>How many power providers for the opened enchant table.
@@ -1408,7 +1408,7 @@
 >>>>> </td></tr></table>
 >>>>> 
 >>>>> ```json
->>>>> "power_provider_amount": 15
+>>>>> "power_provider_amount": "15"
 >>>>> ```
 >>>>> 
 >>> **grindstone**
@@ -1417,7 +1417,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **stonecutter**
@@ -1426,7 +1426,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **anvil**
@@ -1435,7 +1435,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **cartography**
@@ -1444,7 +1444,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **enderchest**
@@ -1453,7 +1453,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **smithing**
@@ -1462,7 +1462,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **loom**
@@ -1471,7 +1471,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >> **carpet**
@@ -1482,7 +1482,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> **fake_player_manager**
@@ -1497,7 +1497,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>>> <table><tr><td>How many fake-player can each player spawn (in different time)?
@@ -1553,7 +1553,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "renew_duration_ms": 43200000
+>>>> "renew_duration_ms": "43200000"
 >>>> ```
 >>>> 
 >>>> <table><tr><td>The rule to transform the name of fake-player.
@@ -1566,7 +1566,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "transform_name": _fake_%name%
+>>>> "transform_name": "_fake_%name%"
 >>>> ```
 >>>> 
 >>>> <table><tr><td>Should we use local skin for fake-player?
@@ -1581,7 +1581,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "use_local_random_skins_for_fake_player": true
+>>>> "use_local_random_skins_for_fake_player": "true"
 >>>> ```
 >>>> 
 >>> **better_info**
@@ -1592,7 +1592,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >> **command_toolbox**
@@ -1605,7 +1605,7 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> **bed**
@@ -1614,7 +1614,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **extinguish**
@@ -1623,7 +1623,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **feed**
@@ -1632,7 +1632,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **fly**
@@ -1641,7 +1641,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **god**
@@ -1650,7 +1650,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **hat**
@@ -1659,7 +1659,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **heal**
@@ -1668,7 +1668,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **more**
@@ -1677,7 +1677,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **ping**
@@ -1686,7 +1686,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **realname**
@@ -1695,7 +1695,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **repair**
@@ -1704,7 +1704,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **reply**
@@ -1713,7 +1713,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **seen**
@@ -1722,7 +1722,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **suicide**
@@ -1731,7 +1731,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **top**
@@ -1742,7 +1742,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **send_message**
@@ -1753,7 +1753,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **send_broadcast**
@@ -1764,29 +1764,29 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **send_actionbar**
 >>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **for_each**
 >>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": "true"
 >>>> ```
 >>>> 
 >>> **shell**
 >>> 
 >>>> ```json
->>>> "enable_warning": ENABLE THIS MODULE IS POTENTIAL TO HARM YOUR COMPUTER! YOU NEED TO CHANGE THIS FIELD INTO `CONFIRM` TO ENABLE THIS MODULE
+>>>> "enable_warning": "ENABLE THIS MODULE IS POTENTIAL TO HARM YOUR COMPUTER! YOU NEED TO CHANGE THIS FIELD INTO `CONFIRM` TO ENABLE THIS MODULE"
 >>>> ```
 >>>> 
 >>>> ```json
->>>> "enable": false
+>>>> "enable": "false"
 >>>> ```
 >>>> 
 >> **tab_list**
@@ -1797,26 +1797,26 @@
 >>> </td></tr></table>
 >>> 
 >>> ```json
->>> "enable": false
+>>> "enable": "false"
 >>> ```
 >>> 
 >>> ```json
->>> "update_tick": 20
+>>> "update_tick": "20"
 >>> ```
 >>> 
 >>> **style**
 >>> 
 >>>> ```json
->>>> "header": <gold>TabList<newline><gold>------%server:online%/%server:max_players%------
+>>>> "header": "<gold>TabList<newline><gold>------%server:online%/%server:max_players%------"
 >>>> ```
 >>>> 
 >>>> ```json
->>>> "footer": <gold>-----------------<newline>TPS: %server:tps_colored% PING: %player:ping_colored%<newline>Memory: %server:used_ram%/%server:max_ram% MB
+>>>> "footer": "<gold>-----------------<newline>TPS: %server:tps_colored% PING: %player:ping_colored%<newline>Memory: %server:used_ram%/%server:max_ram% MB"
 >>>> ```
 >>>> 
 >> **kit**
 >> 
 >>> ```json
->>> "enable": true
+>>> "enable": "true"
 >>> ```
 >>> 
