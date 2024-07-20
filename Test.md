@@ -1,22 +1,10 @@
-> <table><tr><td>
-> Welcome to fuji-fabric 's offical documentation.\nThis page is the `source code` used to generate the default `config.json` file.\n\nYou can press `CTRL + F` keys in your keyboard, and search any `option key` that you want to konw.\n\nAll the text inside `@Documentation` are the documentation text, which describe the following field.\n
-> </td></tr></table>
 > 
 >> **common**
 >> 
->> <table><tr><td>
->> Common options for fuji, which influce all modules.\n
->> </td></tr></table>
 >> 
 >>> **quartz**
 >>> 
->>> <table><tr><td>
->>> Fuji use quartz library as scheduler, all the timer are managed by quartz.\nYou can use quartz language to define when to trigger a job.\nSee: https://www.freeformatter.com/cron-expression-generator-quartz.html\n
->>> </td></tr></table>
 >>> 
->>> <table><tr><td>
->>> The fuji logger level.\nOptions: OFF/FATAL/ERROR/WARN/INFO/DEBUG/TRACE/ALL\n\nSet to `OFF` to supress all the messages from fuji.\nSet to `ALL` to display all the messages from fuji.\n
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> The fuji logger level.
@@ -35,9 +23,6 @@
 >> 
 >>> **backup**
 >>> 
->>> <table><tr><td>
->>> How many backup should we keep?
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> How many backup should we keep?
@@ -49,9 +34,6 @@
 >>> 
 >>> </td></tr></table>
 >>> 
->>> <table><tr><td>
->>> The list of `path resolver` to skip\n
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> The list of `path resolver` to skip
@@ -75,15 +57,9 @@
 > 
 >> **modules**
 >> 
->> <table><tr><td>
->> A module means a standalone unit to provide a purpose.\n\nAll the module can work standalone, you can enable or disable any modules if you like.\n\nSome modules can work together to achive more purpose.\ne.g. A module can provides some placeholders for other modules to use.\n\nThe following fields are used to define the structure of the configuration.\nGo ahead, scroll the page down, and see more...\n
->> </td></tr></table>
 >> 
 >>> **resource_world**
 >>> 
->>> <table><tr><td>
->>> This module adds another 3 worlds called `resource world`: resource_overworld, resource_nether, resource_the_end .\n\nCommand: /rw\n\nUse-case: you have 3 permanent-world which is boundary-limited, and you want to provides infinite\nresource for the newbie players, then you can use `resource world` while keeping the permanent-world.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -92,9 +68,6 @@
 >>> 
 >>>> **resource_worlds**
 >>>> 
->>>> <table><tr><td>
->>>> What dimension type of resource worlds do you want to add?\n
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable_overworld": true
@@ -112,9 +85,6 @@
 >>>> 
 >>>> 
 >>> 
->>> <table><tr><td>
->>> When to auto reset resource worlds
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> When to auto reset resource worlds
@@ -126,9 +96,6 @@
 >>> 
 >>> </td></tr></table>
 >>> 
->>> <table><tr><td>
->>> The seed for resource worlds: overworld, the_nether and the_end.\n\nYou don't need to input this field, since the `seed` field will randomly generated and write every time resource worlds gets reset.\n
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> The seed for resource worlds: overworld, the_nether and the_end.
@@ -145,9 +112,6 @@
 >> 
 >>> **newbie_welcome**
 >>> 
->>> <table><tr><td>
->>> This module provides some jobs to trigger when a player is the first time to join the server.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -156,9 +120,6 @@
 >>> 
 >>>> **random_teleport**
 >>>> 
->>>> <table><tr><td>
->>>> Random teleport the newbie player, and set his bed location.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "max_try_times": 32
@@ -179,18 +140,12 @@
 >> 
 >>> **teleport_warmup**
 >>> 
->>> <table><tr><td>
->>> This module adds a warmup cooldown before player-teleporatation.\n\nThe teleportation will be cancelled if:\n1. the player runs too far.\n2. the player gets damage.\n3. the player is in combat.\n\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> The second to wait before the teleportation.
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> The second to wait before the teleportation.
@@ -202,9 +157,6 @@
 >>> 
 >>> </td></tr></table>
 >>> 
->>> <table><tr><td>
->>> How far should we cancel the teleportation.
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> How far should we cancel the teleportation.
@@ -219,9 +171,6 @@
 >> 
 >>> **motd**
 >>> 
->>> <table><tr><td>
->>> This module customs your MOTD in server-list.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -233,9 +182,6 @@
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> Fuji will randomly pick a motd each time the player refresh server list.\n
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> Fuji will randomly pick a motd each time the player refresh server list.
@@ -250,18 +196,12 @@
 >> 
 >>> **command_cooldown**
 >>> 
->>> <table><tr><td>
->>> This module provides a cooldown before each command the player issued.\n\nUse-case: use this module to avoid some heavy-command abuse\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> Use `regex language` to define issued command cooldown.\n\nFor each player, each command has its cooldown.\n
->>> </td></tr></table>
 >>> 
 >>>> **command_regex_2_cooldown_ms**
 >>>> 
@@ -272,9 +212,6 @@
 >> 
 >>> **top_chunks**
 >>> 
->>> <table><tr><td>
->>> This module provides the `/chunks` command, which shows the `top laggy chunks` in the server.\n\nThe output is a score list, each score means a chunk, and how laggy the chunk is. (Large score means more laggy)\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -291,9 +228,6 @@
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> For a chunk, how much the radius used to search `the nearest player` around the chunk.
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> For a chunk, how much the radius used to search `the nearest player` around the chunk.
@@ -305,9 +239,6 @@
 >>> 
 >>> </td></tr></table>
 >>> 
->>> <table><tr><td>
->>> Should we hide the chunk-position for a laggy-chunk?\n\nHide chunk location to avoid grief or privacy purpose.\n
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> Should we hide the chunk-position for a laggy-chunk?
@@ -321,9 +252,6 @@
 >>> 
 >>> </td></tr></table>
 >>> 
->>> <table><tr><td>
->>> The dict to define how laggy a type(entity/entity_block) should be.\n\nFor example,\n`this.put(\entity.minecraft.zombie\, 4);` means there are 15 zombies inside a chunk,\nthen the chunk gets score 15 * 4 = 60\n\nAny other types not inside the dict used the score defined for type `default`\n
->>> </td></tr></table>
 >>> 
 >>>> **type2score**
 >>>> 
@@ -334,18 +262,12 @@
 >> 
 >>> **chat**
 >>> 
->>> <table><tr><td>
->>> This module provides chat custom. (You might also want to enable `placeholder module`)\n\nCommand: /chat\n\nFeature:\n- You can create your own `regex transformaer` to repalce the input message.\n- You can insert any `placeholder` like `%world:name%` in the chat message. (See more placeholders in: https://placeholders.pb4.eu/user/default-placeholders/)\n- You can insert player's prefix and suffix. Just insert `fuji:player_prefix` and `fuji:player_suffix`.\n > Requires `luckperms` installed. See also: https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta\n > After you installed `luckperms` mod, just issue `/lp group default meta setprefix <yellow>[awesome]` to assign prefix.\n > Don't forget to change the format of `Chat module`, and issue `/fuji reload`\n- You can insert `item`, `inv` and `ender` to display your `item in your hand`, `your inventory` and `your enderchest`\n- You can insert `Steve` to mention another player named `Steve`.\n- You can insert `pos` to show the position.\n- You can use `markdown language` to define simple format.\n- You can use `mini-message language` to define complex format.\n > See: https://docs.advntr.dev/minimessage/format.html\n > See: https://placeholders.pb4.eu/user/quicktext\nPlaceholder:\n- %fuji:item%\n- %fuji:inv%\n- %fuji:ender%\n- %fuji:pos%\n- %fuji:date%\n- %fuji:player_prefix%\n- %fuji:player_suffix%\n\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> The server chat format for all players.\n
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> The server chat format for all players.
@@ -359,9 +281,6 @@
 >>> 
 >>>> **mention_player**
 >>>> 
->>>> <table><tr><td>
->>>> If you insert `Steve` in chat message, then the player named `Steve` will get audio mention.\n
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "sound": "entity.experience_orb.pickup"
@@ -391,13 +310,7 @@
 >>> 
 >>>> **history**
 >>>> 
->>>> <table><tr><td>
->>>> New joined players can see the historical chat messages.\n
->>>> </td></tr></table>
 >>>> 
->>>> <table><tr><td>
->>>> How many chat components should we save, so that we can send for a new-join player.
->>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
 >>>> How many chat components should we save, so that we can send for a new-join player.
@@ -412,13 +325,7 @@
 >>> 
 >>>> **display**
 >>>> 
->>>> <table><tr><td>
->>>> You can insert `item`, `inv` and `ender` in message to display something with other players.\n
->>>> </td></tr></table>
 >>>> 
->>>> <table><tr><td>
->>>> For each display data, how long should we save in the memory.\nNote that if a player shares its inventory items, then fuji will save a copy of his inventory data in the memory.\n
->>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
 >>>> For each display data, how long should we save in the memory.
@@ -443,25 +350,16 @@
 >> 
 >>> **skin**
 >>> 
->>> <table><tr><td>
->>> This module provides player skin management.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> The `default skin` used for player who has no skin set.
->>> </td></tr></table>
 >>> 
 >>>> **default_skin**
 >>>> 
 >>> 
->>> <table><tr><td>
->>> Random skin for fake-player, if you enable the local skin for fake-player. See: FakePlayerManagerModule
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> Random skin for fake-player, if you enable the local skin for fake-player. See: FakePlayerManagerModule
@@ -476,18 +374,12 @@
 >> 
 >>> **back**
 >>> 
->>> <table><tr><td>
->>> This module provides `/back` command.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> If the player's teleportation destination is close enough, we ignore this telepotation.
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> If the player's teleportation destination is close enough, we ignore this telepotation.
@@ -502,18 +394,12 @@
 >> 
 >>> **tpa**
 >>> 
->>> <table><tr><td>
->>> This module provides `/tpa`, `/tpahere`, `/tpaacept` and `/tpadeny` commands.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> Tpa request expiration duration. unit is second
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> Tpa request expiration duration. unit is second
@@ -528,18 +414,12 @@
 >> 
 >>> **works**
 >>> 
->>> <table><tr><td>
->>> This module provides `/works` command.\n\nA `work` means a project (a building, a red-stone device ...) that crafted by a player.\n\nAll `work` types:\n1. Non-production work: the project don't produce any resource (e.g. bone, string, coal).\n2. Production work: the project produce some resource.\n   For a production-work, fuji provides the `production sample` to count the `hopper` and `minecart-hopper`\n\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> For a production-work, how long should we sample it ?
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> For a production-work, how long should we sample it ?
@@ -551,9 +431,6 @@
 >>> 
 >>> </td></tr></table>
 >>> 
->>> <table><tr><td>
->>> For a production-work, how large the radius should we considered as the work's production
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> For a production-work, how large the radius should we considered as the work's production
@@ -565,9 +442,6 @@
 >>> 
 >>> </td></tr></table>
 >>> 
->>> <table><tr><td>
->>> For a production-work, we only display the topN output items
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> For a production-work, we only display the topN output items
@@ -582,18 +456,12 @@
 >> 
 >>> **world_downloader**
 >>> 
->>> <table><tr><td>
->>> This module provides `/download` command.\n\nThis command allows to downlaod nearby chunks around a player.\n\nUse-case: if a player wants to download his buildings, or just want to download the redstone-structure\nso that he can debug in his single-player world.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> The url format used to broadcast
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> The url format used to broadcast
@@ -610,9 +478,6 @@
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> Max download speed limit for each connection.
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> Max download speed limit for each connection.
@@ -624,9 +489,6 @@
 >>> 
 >>> </td></tr></table>
 >>> 
->>> <table><tr><td>
->>> Max download request allowed in the memory at the same time.
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> Max download request allowed in the memory at the same time.
@@ -641,9 +503,6 @@
 >> 
 >>> **deathlog**
 >>> 
->>> <table><tr><td>
->>> This module provides `/deathlog` command.\n\nLog player's inventory when he die, so that we can restore his inventory later.\n\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -653,9 +512,6 @@
 >> 
 >>> **placeholder**
 >>> 
->>> <table><tr><td>
->>> This module provides some extra `placeholder`.\nExtra placeholder:\n- %fuji:player_mined%\n- %fuji:server_mined%\n- %fuji:player_placed%\n- %fuji:server_placed%\n- %fuji:player_killed%\n- %fuji:server_killed%\n- %fuji:player_moved%\n- %fuji:server_moved%\n- %fuji:player_playtime%\n- %fuji:server_playtime%\n\nYou can also use [the default available placeholders](https://placeholders.pb4.eu/user/default-placeholders/)\nin anywhere. (Yeah, you can use `placeholder` in the `en_us.json` language file, it works)\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -665,18 +521,12 @@
 >> 
 >>> **multi_obsidian_platform**
 >>> 
->>> <table><tr><td>
->>> In vanilla minecraft, each `ender-portal` links to `the only one obsidian platform`.\nThis module makes each `ender-portal` links to its own `obsidian platform`.\n\nmakes every EnderPortal generate its own Obsidian Platform (Up to 128 in survival-mode.\nYou can even use creative-mode to build more Ender Portal and more ObsidianPlatform.\n\nPlease note that: all the obsidian-platform are vanilla-respect, which means they have the same chunk-layout and the same behaviour as vanilla obsidian-platform which locates in (100,50,0))\n\nUse-case: you want more `obsidian platform` for your redstone-struture.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> The coordination-convertion factor between overworld and the_end.\nIn vanilla minecraft, the factor between overworld and the_nether is 8.
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> The coordination-convertion factor between overworld and the_end.
@@ -692,9 +542,6 @@
 >> 
 >>> **op_protect**
 >>> 
->>> <table><tr><td>
->>> auto deop an op-player when he leaves the server.
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -704,9 +551,6 @@
 >> 
 >>> **pvp**
 >>> 
->>> <table><tr><td>
->>> This module provides `/pvp` command.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -716,9 +560,6 @@
 >> 
 >>> **whitelist**
 >>> 
->>> <table><tr><td>
->>> for offline whitelist, this makes whitelist ONLY compare the username and ignore UUID!\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -728,9 +569,6 @@
 >> 
 >>> **command_permission**
 >>> 
->>> <table><tr><td>
->>> See [permission](https://github.com/sakurawald/fuji-fabric/wiki/Permission)\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -740,9 +578,6 @@
 >> 
 >>> **head**
 >>> 
->>> <table><tr><td>
->>> This module provides `/head` command, so that players can buy custom-head.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -752,9 +587,6 @@
 >> 
 >>> **profiler**
 >>> 
->>> <table><tr><td>
->>> Enable this module requires `spark` mod installed.\n\nThis module provides `/profiler` command to show server health status (including os, vm, cpu, ram, tps, mspt and gc)\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -764,9 +596,6 @@
 >> 
 >>> **command_spy**
 >>> 
->>> <table><tr><td>
->>> log command issue into the console.
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -776,9 +605,6 @@
 >> 
 >>> **scheduler**
 >>> 
->>> <table><tr><td>
->>> This module provides scheduler for auto-run jobs, and `/schudler_trigger` command.\n\nYou can add schedule jobs by cron expression, set the random command-list to be executed.\n\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -788,9 +614,6 @@
 >> 
 >>> **config**
 >>> 
->>> <table><tr><td>
->>> This module provides `/fuji reload` command, so that you can reload modules in game.
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -800,9 +623,6 @@
 >> 
 >>> **test**
 >>> 
->>> <table><tr><td>
->>> This module provides some test commands for development.\nThis module only works in development-environment.\nIf you enable this module in a production-environment, then nothing will happen.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -812,9 +632,6 @@
 >> 
 >>> **language**
 >>> 
->>> <table><tr><td>
->>> This module provides multi-language support for your players.\n\nDisable this module: all the players use the `default_language`\n\nEnable this module: will try to respect the player's client-side language, if the server-side supports its\nlanguage\n\n\nFeature:\n- Respect the player's client-side language-setting.\n- If the player's client-side language-setting is not supported, then use the default language.\n- Lazy-load support, which means if a language is not required, then it will not be loaded.\n- Dynamic-reload support, you need to enable `ConfigModule` to use reload command.\n\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -824,18 +641,12 @@
 >> 
 >>> **afk**
 >>> 
->>> <table><tr><td>
->>> This module provides afk detection.\n\nIf a player is idle long enough, he will be marked as afk state.\nA afk player will display in `tab list`.\n\nA player can issue `/afk` command to afk manually.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> The tab-name format when a player is afk
->>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
 >>> The tab-name format when a player is afk
@@ -847,15 +658,9 @@
 >>> 
 >>> </td></tr></table>
 >>> 
->>> <table><tr><td>
->>> The afk checker is a timer to check and mark the player's recently active time.
->>> </td></tr></table>
 >>> 
 >>>> **afk_checker**
 >>>> 
->>>> <table><tr><td>
->>>> The cron to define how the afk_checker is triggered.
->>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
 >>>> The cron to define how the afk_checker is triggered.
@@ -867,9 +672,6 @@
 >>>> 
 >>>> </td></tr></table>
 >>>> 
->>>> <table><tr><td>
->>>> Should we kick a player if he is afk ?
->>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
 >>>> Should we kick a player if he is afk ?
@@ -885,9 +687,6 @@
 >> 
 >>> **command_interactive**
 >>> 
->>> <table><tr><td>
->>> This module allows you to write commands in `sign block`.\n\nExample 1\n\n```\n/say hi %player:name%\nline 2 empty\nline 3 empty\nline 4 epmty\n```\n\nExample 2\n\n```\nprefix /say first\n/say the second\n/say hi %player:name%\n/say the last command\n```\n\nExample 3\n```\nprefix /say this is\nthe first /say and the\nsecond\nline 4 empty\n```\n\nNote:\n\n- You need to press `shift + right click` to edit an `interactive sign`\n- The command is executed as `the player in the console`. (Not executed as the console)\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -897,9 +696,6 @@
 >> 
 >>> **home**
 >>> 
->>> <table><tr><td>
->>> This module provides `/home` command.\n\nMeta:\n- Integer `fuji.home.home_limit` # The home number per player limit.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -909,18 +705,12 @@
 >> 
 >>> **system_message**
 >>> 
->>> <table><tr><td>
->>> This module allows you to custom every system-message defined by mojang in `./assets/minecraft/lang/en_us.json`\n\nThe mojang offical en_us.json file may looks like: [en_us.json for minecraft 1.21](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json)\n\nThe system messages including:\n- Player join and leave server message\n- Player advancement message\n- Player death message\n- Player command feedback\n- Player white-list message\n- ... (and 7000+ other system messages)\n\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
 >>> ```
 >>> 
 >>> 
->>> <table><tr><td>
->>> The language keys to hijack.
->>> </td></tr></table>
 >>> 
 >>>> **key2value**
 >>>> 
@@ -931,9 +721,6 @@
 >> 
 >>> **sit**
 >>> 
->>> <table><tr><td>
->>> This module provides `/sit` command, and the ability to sit by right-click any chair.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -973,9 +760,6 @@
 >> 
 >>> **command_alias**
 >>> 
->>> <table><tr><td>
->>> This module provides command alias.\n\nAn alias means we redirect a command-node into another command-node.\nThe requirement of comamnd-node is extended.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -990,9 +774,6 @@
 >> 
 >>> **command_rewrite**
 >>> 
->>> <table><tr><td>
->>> This module provides command rewrite, so that you can use `regex language` to rewrite the `command line` a player issued.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -1007,9 +788,6 @@
 >> 
 >>> **world**
 >>> 
->>> <table><tr><td>
->>> This module provides `/world` command, which teleport the player to target dimension.
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -1019,9 +797,6 @@
 >> 
 >>> **multiplier**
 >>> 
->>> <table><tr><td>
->>> This module provides some `numeric multiplier`.\n\nSupported `numeric types`:\n- `damage`: damage to plaer\n- `experience`: experience a player gained\n\nExample 1\n\nIf you want to `doubled` the damage from zombie to a player.\nYou can set a meta by: `/lp group default meta set fuji.multiplier.damage.minecraft:zombie 2`\n\nExample 2\n\nIf you want to cancel fall damage for all players. You can use `damage multiplier`.\nYou can set a meta by: `/lp group default meta set fuji.multiplier.damage.minecraft:fall 0`\n\nExample 3\n\nIf you want to `doubled` all the damages to a player.\nYou can set a meta by: `/lp group default meta set fuji.multiplier.damage.all 2`\n\nExample 4\n\nIf you want to `doubled` all the experience a player gained.\nYou can set a meta by: `/lp group default meta set fuji.multiplier.experience.all 2`\n\nExample 5\n\nIf you want to `half` all the damages to a player.\nYou can set a meta by: `/lp group default meta set fuji.multiplier.damage.all 0.5`\n\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -1045,9 +820,6 @@
 >> 
 >>> **disabler**
 >>> 
->>> <table><tr><td>
->>> This module provides `disabler` to disable checkers in `vaniila minecraft`.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -1056,9 +828,6 @@
 >>> 
 >>>> **chat_speed_disabler**
 >>>> 
->>>> <table><tr><td>
->>>> This module bypass \Kicked for spamming\\n
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1068,9 +837,6 @@
 >>> 
 >>>> **move_speed_disabler**
 >>>> 
->>>> <table><tr><td>
->>>> Disable `moved too quickly` and `vehicle too quickly` check
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1080,9 +846,6 @@
 >>> 
 >>>> **max_player_disabler**
 >>>> 
->>>> <table><tr><td>
->>>> Bypass the max players limit of the server.\n
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1093,9 +856,6 @@
 >> 
 >>> **anti_build**
 >>> 
->>> <table><tr><td>
->>> This module provides anti-build purpose.\n\nUse-case: ban some item/block/entity\n\nAnti types:\n- break_block\n- place_block\n- interact_item\n- interact_block\n- interact_entity\n\nFor example, let's say you want to ban TNT:\n1. add `minecraft:tnt` into `place_block` list\n\nAnd it's done.\n\nUse `/lp user <player> permission set fuji.anti_build.place_block.bypass.minecraft:tnt` to\nallow a player place the tnt.\n\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -1148,9 +908,6 @@
 >> 
 >>> **nickname**
 >>> 
->>> <table><tr><td>
->>> This module provides `/nickname` command.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -1160,9 +917,6 @@
 >> 
 >>> **color**
 >>> 
->>> <table><tr><td>
->>> This module provides colorize for: sign, anvil\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -1188,9 +942,6 @@
 >> 
 >>> **functional**
 >>> 
->>> <table><tr><td>
->>> This module provides commands to open `remote functional blocks` (e.g. workbench, enderchest...)\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -1199,9 +950,6 @@
 >>> 
 >>>> **workbench**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/workbench` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1211,18 +959,12 @@
 >>> 
 >>>> **enchantment**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/enchantment` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
 >>>> ```
 >>>> 
 >>>> 
->>>> <table><tr><td>
->>>> Should we override the power of proviers for the opened enchant table?
->>>> </td></tr></table>
 >>>> 
 >>>>> **override_power**
 >>>>> 
@@ -1231,9 +973,6 @@
 >>>>> ```
 >>>>> 
 >>>>> 
->>>>> <table><tr><td>
->>>>> How many power providers for the opened enchant table.\nFor a max level of enchant table, it requires 15 power providers.
->>>>> </td></tr></table>
 >>>>> 
 >>>>> <table><tr><td>
 >>>>> How many power providers for the opened enchant table.
@@ -1250,9 +989,6 @@
 >>> 
 >>>> **grindstone**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/grindstone` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1262,9 +998,6 @@
 >>> 
 >>>> **stonecutter**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/stonecutter` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1274,9 +1007,6 @@
 >>> 
 >>>> **anvil**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/anvil` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1286,9 +1016,6 @@
 >>> 
 >>>> **cartography**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/cartography` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1298,9 +1025,6 @@
 >>> 
 >>>> **enderchest**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/enderchest` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1310,9 +1034,6 @@
 >>> 
 >>>> **smithing**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/smithing` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1322,9 +1043,6 @@
 >>> 
 >>>> **loom**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/loom` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1335,9 +1053,6 @@
 >> 
 >>> **carpet**
 >>> 
->>> <table><tr><td>
->>> This module provides some purpose about `carpet-fabric` mod.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -1346,18 +1061,12 @@
 >>> 
 >>>> **fake_player_manager**
 >>>> 
->>>> <table><tr><td>
->>>> Enable this module requires `carpet-fabric` mod installed.\n\nThis module provides some management for `fake-player` and `/player` command.\n
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
 >>>> ```
 >>>> 
 >>>> 
->>>> <table><tr><td>
->>>> How many fake-player can each player spawn (in different time)?\n\nThe tuple means (day_of_week, minutes_of_the_day, max_fake_player_per_player).\nThe range of day_of_week is [1,7].\nThe range of minutes_of_the_day is [0, 1440].\n\nFor example: (1, 0, 2) means if the days_of_week >= 1, and minutes_of_the_day >= 0, then the max_fake_player_per_player now is 2.\n\nBesides, you can add multi rules, the rules are checked from up to down.\nThe first rule that matches current time will be used to decide the max_fake_player_per_player.\n\nYou can issue `/player who` to see the owner of the fake-player.\nOnly the owner can operates the fake-player. (Op can bypass this limit)\n\n
->>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
 >>>> How many fake-player can each player spawn (in different time)?
@@ -1381,9 +1090,6 @@
 >>>> 
 >>>> </td></tr></table>
 >>>> 
->>>> <table><tr><td>
->>>> How long should we renew when a player issue command `/player renew`\n\nThe command `/player renew` allows the player to manually renew all of his `fake-player`.\n\nIf a fake-player don't gets renew, then it will expired and get killed.\n\nUse-case: to avoid some long-term alive fake-player.\n
->>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
 >>>> How long should we renew when a player issue command `/player renew`
@@ -1401,9 +1107,6 @@
 >>>> 
 >>>> </td></tr></table>
 >>>> 
->>>> <table><tr><td>
->>>> The rule to transform the name of fake-player.\n\nUse-case: add prefix or suffix for fake-player.\n
->>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
 >>>> The rule to transform the name of fake-player.
@@ -1417,9 +1120,6 @@
 >>>> 
 >>>> </td></tr></table>
 >>>> 
->>>> <table><tr><td>
->>>> Should we use local skin for fake-player?\n\nEnable this can prevent fetching skins from mojang official server each time the fake-player is spawned.\nThis is mainly used in some network siatuation if your network to mojang official server is bad.\n
->>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
 >>>> Should we use local skin for fake-player?
@@ -1437,9 +1137,6 @@
 >>> 
 >>>> **better_info**
 >>>> 
->>>> <table><tr><td>
->>>> Adds nbt query and entity query for carpet command `/info`.\n
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1450,9 +1147,6 @@
 >> 
 >>> **command_toolbox**
 >>> 
->>> <table><tr><td>
->>> This module provies some `simple` commands.\nWe said a `command` is `simple` since its puporse is not big enough to be a standalone `facility`.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
@@ -1461,9 +1155,6 @@
 >>> 
 >>>> **bed**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/bed` command, which teleports the player to his bed.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1473,9 +1164,6 @@
 >>> 
 >>>> **extinguish**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/extinguish` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1485,9 +1173,6 @@
 >>> 
 >>>> **feed**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/feed` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1497,9 +1182,6 @@
 >>> 
 >>>> **fly**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/fly` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1509,9 +1191,6 @@
 >>> 
 >>>> **god**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/god` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1521,9 +1200,6 @@
 >>> 
 >>>> **hat**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/hat` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1533,9 +1209,6 @@
 >>> 
 >>>> **heal**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/heal` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1545,9 +1218,6 @@
 >>> 
 >>>> **more**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/more` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1557,9 +1227,6 @@
 >>> 
 >>>> **ping**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/ping` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1569,9 +1236,6 @@
 >>> 
 >>>> **realname**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/realname` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1581,9 +1245,6 @@
 >>> 
 >>>> **repair**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/repair` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1593,9 +1254,6 @@
 >>> 
 >>>> **reply**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/reply` command, which replys the recent player who `/msg` you
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1605,9 +1263,6 @@
 >>> 
 >>>> **seen**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/seen` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1617,9 +1272,6 @@
 >>> 
 >>>> **suicide**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/suicide` command.
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1629,9 +1281,6 @@
 >>> 
 >>>> **top**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/top` command.\n
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1641,9 +1290,6 @@
 >>> 
 >>>> **send_message**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/sendmessage` command.\n
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1653,9 +1299,6 @@
 >>> 
 >>>> **send_broadcast**
 >>>> 
->>>> <table><tr><td>
->>>> This module provides `/sendbroadcast` command.\n
->>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
@@ -1695,9 +1338,6 @@
 >> 
 >>> **tab_list**
 >>> 
->>> <table><tr><td>
->>> This module provides tab-list custom.\n
->>> </td></tr></table>
 >>> 
 >>> ```json
 >>> "enable": false
