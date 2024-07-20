@@ -1,4 +1,5 @@
 > <table><tr><td>
+> 
 > Welcome to fuji-fabric 's official documentation.
 > 
 > 
@@ -16,6 +17,7 @@
 >> **common**
 >> 
 >> <table><tr><td>
+>> 
 >> Common options for this mod, which will influence `all modules`.
 >>
 >> </td></tr></table>
@@ -23,6 +25,7 @@
 >>> **quartz**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> Fuji use `quartz` library as scheduler, all the timer are managed by quartz.
 >>> 
 >>> 
@@ -34,6 +37,7 @@
 >>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> Logger level for quartz.
 >>> 
 >>> 
@@ -62,11 +66,13 @@
 >>> **backup**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> Fuji will backup the folder `config/fuji` automatically before it loads any module.
 >>>
 >>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> How many `backup` should we keep?
 >>>
 >>> 
@@ -78,6 +84,7 @@
 >>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> The list of `path resolver` to skip in backup.
 >>> 
 >>> 
@@ -96,6 +103,7 @@
 >>> **language**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> The default language to use.
 >>> 
 >>> 
@@ -118,6 +126,7 @@
 >> **modules**
 >> 
 >> <table><tr><td>
+>> 
 >> A module means a standalone unit to provide a purpose.
 >> 
 >> 
@@ -135,6 +144,7 @@
 >>> **resource_world**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module adds another 3 worlds called `resource world`: resource_overworld, resource_nether, resource_the_end .
 >>> 
 >>> 
@@ -157,6 +167,7 @@
 >>>> **resource_worlds**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> What dimension type of resource worlds do you want to add?
 >>>>
 >>>> </td></tr></table>
@@ -178,6 +189,7 @@
 >>>> 
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> When to auto reset resource worlds
 >>>
 >>> 
@@ -189,6 +201,7 @@
 >>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> The seed for resource worlds: overworld, the_nether and the_end.
 >>> 
 >>> 
@@ -207,6 +220,7 @@
 >>> **newbie_welcome**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides some jobs to trigger when a player is the first time to join the server.
 >>>
 >>> </td></tr></table>
@@ -219,6 +233,7 @@
 >>>> **random_teleport**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> Random teleport the newbie player, and set his bed location.
 >>>>
 >>>> </td></tr></table>
@@ -243,6 +258,7 @@
 >>> **teleport_warmup**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module adds a warmup cooldown before player-teleporatation.
 >>> 
 >>> 
@@ -263,6 +279,7 @@
 >>> 
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> The second to wait before the teleportation.
 >>>
 >>> 
@@ -274,6 +291,7 @@
 >>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> How far should we cancel the teleportation.
 >>>
 >>> 
@@ -288,6 +306,7 @@
 >>> **motd**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module customs your MOTD in server-list.
 >>>
 >>> </td></tr></table>
@@ -303,6 +322,7 @@
 >>> 
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> Fuji will `randomly` pick a motd each time the player refresh server list.
 >>> 
 >>> 
@@ -323,6 +343,7 @@
 >>> **command_cooldown**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides a cooldown for command usage.
 >>> 
 >>> 
@@ -346,6 +367,7 @@
 >>> **top_chunks**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides the `/chunks` command, which shows the `top laggy chunks` in the server.
 >>> 
 >>> 
@@ -362,6 +384,7 @@
 >>>> **top**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> The `top chunks` to show in `/chunks` command
 >>>>
 >>>> </td></tr></table>
@@ -378,6 +401,7 @@
 >>>> 
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> For a chunk, how much the radius used to search `the nearest player` around the chunk.
 >>>
 >>> 
@@ -389,6 +413,7 @@
 >>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> Should we hide the chunk-position for a laggy-chunk?
 >>> 
 >>> 
@@ -413,6 +438,7 @@
 >>> **chat**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides chat custom. (You might also want to enable `placeholder module`)
 >>> 
 >>> 
@@ -477,6 +503,7 @@
 >>> 
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> The server chat format for all players.
 >>>
 >>> 
@@ -490,11 +517,13 @@
 >>>> **mention_player**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> If you insert `Steve` in chat message, then the player named `Steve` will get audio mention.
 >>>>
 >>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> You can query all the `sound identifier` using `/playsound ...` command.
 >>>>
 >>>> 
@@ -516,6 +545,7 @@
 >>>> 
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> The sound repeat count.
 >>>>
 >>>> 
@@ -527,6 +557,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> The interval between each repeat.
 >>>>
 >>>> 
@@ -541,11 +572,13 @@
 >>>> **history**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> New joined players can see the historical chat messages.
 >>>>
 >>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> How many chat components should we save, so that we can send for a new-join player.
 >>>>
 >>>> 
@@ -560,11 +593,13 @@
 >>>> **display**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> You can insert `item`, `inv` and `ender` in message to `display` something with other players.
 >>>>
 >>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> For each display data, how long should we save in the memory.
 >>>> 
 >>>> Note that if a player shares its inventory items, then fuji will save a copy of his inventory data in the memory.
@@ -581,6 +616,7 @@
 >>>> **pattern**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> The `regex language` list used to `rewrite` the `player chat message`.
 >>>> 
 >>>> 
@@ -599,6 +635,7 @@
 >>> **skin**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides player skin management.
 >>>
 >>> </td></tr></table>
@@ -612,6 +649,7 @@
 >>>> 
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> Random skin for fake-player, if you enable the local skin for fake-player. See: FakePlayerManagerModule
 >>>
 >>> 
@@ -626,6 +664,7 @@
 >>> **back**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `/back` command.
 >>>
 >>> </td></tr></table>
@@ -636,6 +675,7 @@
 >>> 
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> If the player's teleportation destination is close enough, we ignore this telepotation.
 >>>
 >>> 
@@ -650,6 +690,7 @@
 >>> **tpa**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `/tpa`, `/tpahere`, `/tpaacept` and `/tpadeny` commands.
 >>>
 >>> </td></tr></table>
@@ -660,6 +701,7 @@
 >>> 
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> Tpa request expiration duration. unit is second
 >>>
 >>> 
@@ -674,6 +716,7 @@
 >>> **works**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `/works` command.
 >>> 
 >>> 
@@ -708,6 +751,7 @@
 >>> 
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> For a production-work, how long should we sample it ?
 >>>
 >>> 
@@ -719,6 +763,7 @@
 >>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> For a production-work, how large the radius should we considered as the work's production
 >>>
 >>> 
@@ -730,6 +775,7 @@
 >>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> For a production-work, we only display the topN output items
 >>>
 >>> 
@@ -744,6 +790,7 @@
 >>> **world_downloader**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `/download` command.
 >>> 
 >>> 
@@ -764,6 +811,7 @@
 >>> 
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> The url format used to broadcast
 >>>
 >>> 
@@ -780,6 +828,7 @@
 >>> 
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> Max download speed limit for each connection.
 >>>
 >>> 
@@ -791,6 +840,7 @@
 >>> </td></tr></table>
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> Max download request allowed in the memory at the same time.
 >>>
 >>> 
@@ -805,6 +855,7 @@
 >>> **deathlog**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `/deathlog` command.
 >>> 
 >>> 
@@ -830,6 +881,7 @@
 >>> **placeholder**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides some extra `placeholder`.
 >>> 
 >>> 
@@ -875,6 +927,7 @@
 >>> **multi_obsidian_platform**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> In vanilla minecraft, each `ender-portal` links to `the only one obsidian platform`.
 >>> 
 >>> This module makes each `ender-portal` links to its own `obsidian platform`.
@@ -901,6 +954,7 @@
 >>> 
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> The coordination-convertion factor between overworld and the_end.
 >>> 
 >>> In vanilla minecraft, the factor between overworld and the_nether is 8.
@@ -917,6 +971,7 @@
 >>> **op_protect**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> auto deop an op-player when he leaves the server.
 >>>
 >>> </td></tr></table>
@@ -930,6 +985,7 @@
 >>> **pvp**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `/pvp` command.
 >>>
 >>> </td></tr></table>
@@ -943,6 +999,7 @@
 >>> **whitelist**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> for `offline-mode` whitelist, this makes whitelist `only` compare the username and `ignore` UUID!
 >>>
 >>> </td></tr></table>
@@ -956,6 +1013,7 @@
 >>> **command_permission**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> See [permission](https://github.com/sakurawald/fuji-fabric/wiki/Permission)
 >>>
 >>> </td></tr></table>
@@ -969,6 +1027,7 @@
 >>> **head**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `/head` command, so that players can buy custom-head.
 >>>
 >>> </td></tr></table>
@@ -982,6 +1041,7 @@
 >>> **profiler**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> Enable this module requires `spark` mod installed.
 >>> 
 >>> 
@@ -999,6 +1059,7 @@
 >>> **command_spy**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> log command issue into the console.
 >>>
 >>> </td></tr></table>
@@ -1012,6 +1073,7 @@
 >>> **scheduler**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides scheduler for auto-run jobs, and `/schudler_trigger` command.
 >>> 
 >>> 
@@ -1029,6 +1091,7 @@
 >>> **config**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `/fuji reload` command, so that you can reload modules in game.
 >>> 
 >>> 
@@ -1050,6 +1113,7 @@
 >>> **test**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides some test commands for development.
 >>> 
 >>> This module only works in development-environment.
@@ -1067,6 +1131,7 @@
 >>> **language**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides multi-language support for your players.
 >>> 
 >>> 
@@ -1100,6 +1165,7 @@
 >>> **afk**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides afk detection.
 >>> 
 >>> 
@@ -1126,6 +1192,7 @@
 >>> 
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> The tab-name format when a player is afk
 >>>
 >>> 
@@ -1139,6 +1206,7 @@
 >>>> **afk_checker**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> The cron to define how the afk_checker is triggered.
 >>>>
 >>>> 
@@ -1150,6 +1218,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> Should we kick a player if he is afk ?
 >>>>
 >>>> 
@@ -1165,6 +1234,7 @@
 >>> **command_interactive**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module allows you to write commands in `sign block`.
 >>> 
 >>> 
@@ -1234,6 +1304,7 @@
 >>> **home**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `/home` command.
 >>> 
 >>> 
@@ -1253,6 +1324,7 @@
 >>> **system_message**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module allows you to custom every system-message defined by mojang in `./assets/minecraft/lang/en_us.json`
 >>> 
 >>> 
@@ -1292,6 +1364,7 @@
 >>> **sit**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `/sit` command, and the ability to sit by right-click any chair.
 >>>
 >>> </td></tr></table>
@@ -1335,6 +1408,7 @@
 >>> **command_alias**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides command alias.
 >>> 
 >>> 
@@ -1363,6 +1437,7 @@
 >>> **command_rewrite**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides command rewrite, so that you can use `regex language` to rewrite the `command line` a player issued.
 >>>
 >>> </td></tr></table>
@@ -1381,6 +1456,7 @@
 >>> **world**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `/world` command, which teleport the player to target dimension.
 >>>
 >>> </td></tr></table>
@@ -1394,6 +1470,7 @@
 >>> **multiplier**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides some `numeric multiplier`.
 >>> 
 >>> 
@@ -1455,6 +1532,7 @@
 >>> **command_warmup**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `warmup` for `command usage`.
 >>> 
 >>> 
@@ -1480,6 +1558,7 @@
 >>> **disabler**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `disabler` to disable checkers in `vaniila minecraft`.
 >>>
 >>> </td></tr></table>
@@ -1492,6 +1571,7 @@
 >>>> **chat_speed_disabler**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> Disable `Kicked for spamming`
 >>>>
 >>>> </td></tr></table>
@@ -1505,6 +1585,7 @@
 >>>> **move_speed_disabler**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> Disable `moved too quickly` and `vehicle too quickly` check
 >>>>
 >>>> </td></tr></table>
@@ -1518,6 +1599,7 @@
 >>>> **max_player_disabler**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> Disable the max players limit of the server.
 >>>>
 >>>> </td></tr></table>
@@ -1532,6 +1614,7 @@
 >>> **anti_build**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides anti-build purpose.
 >>> 
 >>> 
@@ -1632,6 +1715,7 @@
 >>> **nickname**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides `/nickname` command.
 >>> 
 >>> 
@@ -1653,6 +1737,7 @@
 >>> **color**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides colorize for: sign, anvil
 >>> 
 >>> 
@@ -1671,6 +1756,7 @@
 >>>> **sign**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> Enable `color` for all sign blocks.
 >>>>
 >>>> </td></tr></table>
@@ -1684,6 +1770,7 @@
 >>>> **anvil**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> Enable `color` for anvil.
 >>>>
 >>>> </td></tr></table>
@@ -1698,6 +1785,7 @@
 >>> **functional**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides commands to open `remote functional blocks`.
 >>> 
 >>> 
@@ -1732,6 +1820,7 @@
 >>>> **workbench**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/workbench` command.
 >>>>
 >>>> </td></tr></table>
@@ -1745,6 +1834,7 @@
 >>>> **enchantment**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/enchantment` command.
 >>>>
 >>>> </td></tr></table>
@@ -1762,6 +1852,7 @@
 >>>>> 
 >>>>> 
 >>>>> <table><tr><td>
+>>>>> 
 >>>>> How many power providers for the opened enchant table.
 >>>>> 
 >>>>> For a max level of enchant table, it requires 15 power providers.
@@ -1779,6 +1870,7 @@
 >>>> **grindstone**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/grindstone` command.
 >>>>
 >>>> </td></tr></table>
@@ -1792,6 +1884,7 @@
 >>>> **stonecutter**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/stonecutter` command.
 >>>>
 >>>> </td></tr></table>
@@ -1805,6 +1898,7 @@
 >>>> **anvil**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/anvil` command.
 >>>>
 >>>> </td></tr></table>
@@ -1818,6 +1912,7 @@
 >>>> **cartography**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/cartography` command.
 >>>>
 >>>> </td></tr></table>
@@ -1831,6 +1926,7 @@
 >>>> **enderchest**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/enderchest` command.
 >>>>
 >>>> </td></tr></table>
@@ -1844,6 +1940,7 @@
 >>>> **smithing**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/smithing` command.
 >>>>
 >>>> </td></tr></table>
@@ -1857,6 +1954,7 @@
 >>>> **loom**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/loom` command.
 >>>>
 >>>> </td></tr></table>
@@ -1871,6 +1969,7 @@
 >>> **carpet**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides some purpose about `carpet-fabric` mod.
 >>>
 >>> </td></tr></table>
@@ -1883,6 +1982,7 @@
 >>>> **fake_player_manager**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> Enable this module requires `carpet-fabric` mod installed.
 >>>> 
 >>>> 
@@ -1897,6 +1997,7 @@
 >>>> 
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> How many fake-player can each player spawn (in different time)?
 >>>> 
 >>>> 
@@ -1932,6 +2033,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> How long should we renew when a player issue command `/player renew`
 >>>> 
 >>>> 
@@ -1955,6 +2057,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> The rule to transform the name of fake-player.
 >>>> 
 >>>> 
@@ -1970,6 +2073,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> Should we use local skin for fake-player?
 >>>> 
 >>>> 
@@ -1990,6 +2094,7 @@
 >>>> **better_info**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> - Add `nbt query` for `/info block` command.
 >>>> 
 >>>> - Add the command `/info entity`.
@@ -2006,6 +2111,7 @@
 >>> **command_toolbox**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provies some `simple` commands.
 >>> 
 >>> We said a `command` is `simple` since its puporse is not big enough to be a standalone `facility`.
@@ -2020,6 +2126,7 @@
 >>>> **bed**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/bed` command, which teleports the player to his bed.
 >>>>
 >>>> </td></tr></table>
@@ -2033,6 +2140,7 @@
 >>>> **extinguish**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/extinguish` command.
 >>>>
 >>>> </td></tr></table>
@@ -2046,6 +2154,7 @@
 >>>> **feed**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/feed` command.
 >>>>
 >>>> </td></tr></table>
@@ -2059,6 +2168,7 @@
 >>>> **fly**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/fly` command.
 >>>>
 >>>> </td></tr></table>
@@ -2072,6 +2182,7 @@
 >>>> **god**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/god` command.
 >>>>
 >>>> </td></tr></table>
@@ -2085,6 +2196,7 @@
 >>>> **hat**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/hat` command.
 >>>>
 >>>> </td></tr></table>
@@ -2098,6 +2210,7 @@
 >>>> **heal**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/heal` command.
 >>>>
 >>>> </td></tr></table>
@@ -2111,6 +2224,7 @@
 >>>> **more**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/more` command.
 >>>>
 >>>> </td></tr></table>
@@ -2124,6 +2238,7 @@
 >>>> **ping**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/ping` command.
 >>>>
 >>>> </td></tr></table>
@@ -2137,6 +2252,7 @@
 >>>> **realname**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/realname` command.
 >>>>
 >>>> </td></tr></table>
@@ -2150,6 +2266,7 @@
 >>>> **repair**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/repair` command.
 >>>>
 >>>> </td></tr></table>
@@ -2163,6 +2280,7 @@
 >>>> **reply**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/reply` command, which replys the recent player who `/msg` you
 >>>>
 >>>> </td></tr></table>
@@ -2176,6 +2294,7 @@
 >>>> **seen**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/seen` command.
 >>>>
 >>>> </td></tr></table>
@@ -2189,6 +2308,7 @@
 >>>> **suicide**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/suicide` command.
 >>>>
 >>>> </td></tr></table>
@@ -2202,6 +2322,7 @@
 >>>> **top**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/top` command.
 >>>>
 >>>> </td></tr></table>
@@ -2215,6 +2336,7 @@
 >>>> **send_message**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/sendmessage` command.
 >>>>
 >>>> </td></tr></table>
@@ -2228,6 +2350,7 @@
 >>>> **send_broadcast**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/sendbroadcast` command.
 >>>>
 >>>> </td></tr></table>
@@ -2241,6 +2364,7 @@
 >>>> **send_actionbar**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/sendactionbar` command.
 >>>>
 >>>> </td></tr></table>
@@ -2254,6 +2378,7 @@
 >>>> **for_each**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/foreach` command.
 >>>> 
 >>>> 
@@ -2275,6 +2400,7 @@
 >>>> **shell**
 >>>> 
 >>>> <table><tr><td>
+>>>> 
 >>>> This module provides `/shell` command, which executes `command line` in your `host shell`.
 >>>> 
 >>>> 
@@ -2310,6 +2436,7 @@
 >>> **tab_list**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> This module provides tab-list custom.
 >>>
 >>> </td></tr></table>
@@ -2341,6 +2468,7 @@
 >>> **kit**
 >>> 
 >>> <table><tr><td>
+>>> 
 >>> 
 >>> 
 >>> Command: /kit

@@ -5,7 +5,7 @@
 This page explains files in `config/fuji/`.
 
 > [!TIP]
-> All the config files are generated in `config/fuji/` to avoid mass.
+> All the config files are generated in `config/fuji/` to avoid mess.
 
 ## Explanation
 ### The Runtime-Control Configuration File
