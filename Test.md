@@ -14,12 +14,14 @@
 > </td></tr></table>
 > 
 >> **common**
+>> 
 >> <table><tr><td>Common options for fuji, which influce all modules.
 >> 
 >> 
 >> </td></tr></table>
 >> 
 >>> **quartz**
+>>> 
 >>> <table><tr><td>Fuji use quartz library as scheduler, all the timer are managed by quartz.
 >>> 
 >>> You can use quartz language to define when to trigger a job.
@@ -47,6 +49,7 @@
 >>> ```
 >>> 
 >>> **backup**
+>>> 
 >>> <table><tr><td>How many backup should we keep?
 >>> </td></tr></table>
 >>> 
@@ -64,11 +67,13 @@
 >>> ```
 >>> 
 >>> **language**
+>>> 
 >>> ```json
 >>> "default_language": "en_us"
 >>> ```
 >>> 
 >> **modules**
+>> 
 >> <table><tr><td>A module means a standalone unit to provide a purpose.
 >> 
 >> 
@@ -91,6 +96,7 @@
 >> </td></tr></table>
 >> 
 >>> **resource_world**
+>>> 
 >>> <table><tr><td>This module adds another 3 worlds called `resource world`: resource_overworld, resource_nether, resource_the_end .
 >>> 
 >>> 
@@ -111,6 +117,7 @@
 >>> ```
 >>> 
 >>>> **resource_worlds**
+>>>> 
 >>>> <table><tr><td>What dimension type of resource worlds do you want to add?
 >>>> 
 >>>> 
@@ -149,6 +156,7 @@
 >>> ```
 >>> 
 >>> **newbie_welcome**
+>>> 
 >>> <table><tr><td>This module provides some jobs to trigger when a player is the first time to join the server.
 >>> 
 >>> 
@@ -159,6 +167,7 @@
 >>> ```
 >>> 
 >>>> **random_teleport**
+>>>> 
 >>>> <table><tr><td>Random teleport the newbie player, and set his bed location.
 >>>> </td></tr></table>
 >>>> 
@@ -175,6 +184,7 @@
 >>>> ```
 >>>> 
 >>> **teleport_warmup**
+>>> 
 >>> <table><tr><td>This module adds a warmup cooldown before player-teleporatation.
 >>> 
 >>> 
@@ -211,6 +221,7 @@
 >>> ```
 >>> 
 >>> **motd**
+>>> 
 >>> <table><tr><td>This module customs your MOTD in server-list.
 >>> 
 >>> 
@@ -234,6 +245,7 @@
 >>> ```
 >>> 
 >>> **command_cooldown**
+>>> 
 >>> <table><tr><td>This module provides a cooldown before each command the player issued.
 >>> 
 >>> 
@@ -257,11 +269,13 @@
 >>> </td></tr></table>
 >>> 
 >>>> **command_regex_2_cooldown_ms**
+>>>> 
 >>> ```json
 >>> "command_regex_2_cooldown_ms": {"download\\s*":120000,"rw tp (overworld|the_nether|the_end)":120000,"chunks\\s*":60000}
 >>> ```
 >>> 
 >>> **top_chunks**
+>>> 
 >>> <table><tr><td>This module provides the `/chunks` command, which shows the `top laggy chunks` in the server.
 >>> 
 >>> 
@@ -321,11 +335,13 @@
 >>> </td></tr></table>
 >>> 
 >>>> **type2score**
+>>>> 
 >>> ```json
 >>> "type2score": {"entity.minecraft.armor_stand":10,"block.minecraft.jukebox":35,"block.minecraft.beehive":15,"entity.minecraft.falling_block":10,"entity.minecraft.item":10,"block.minecraft.beacon":35,"entity.minecraft.zoglin":8,"entity.minecraft.vindicator":20,"entity.minecraft.villager":25,"entity.minecraft.bee":15,"block.minecraft.mob_spawner":100,"entity.minecraft.endermite":5,"entity.minecraft.chest_boat":5,"block.minecraft.conduit":40,"entity.minecraft.cow":3,"block.minecraft.piston":10,"block.minecraft.comparator":5,"entity.minecraft.creeper":3,"entity.minecraft.item_frame":3,"entity.minecraft.skeleton":2,"entity.minecraft.cat":8,"entity.minecraft.glow_item_frame":3,"entity.minecraft.player":15,"block.minecraft.trapped_chest":2,"entity.minecraft.zombie":4,"block.minecraft.chest":1,"block.minecraft.dispenser":10,"block.minecraft.furnace":3,"entity.minecraft.zombified_piglin":5,"entity.minecraft.ravager":80,"entity.minecraft.panda":5,"entity.minecraft.tnt":70,"entity.minecraft.chicken":3,"entity.minecraft.piglin":2,"entity.minecraft.spider":2,"default":1,"entity.minecraft.evoker":20,"entity.minecraft.enderman":4,"entity.minecraft.boat":5,"block.minecraft.smoker":3,"entity.minecraft.hopper_minecart":20,"block.minecraft.hopper":8,"entity.minecraft.pillager":20,"entity.minecraft.mooshroom":3,"entity.minecraft.zombie_villager":8,"entity.minecraft.wither":55,"block.minecraft.daylight_detector":25,"block.minecraft.blast_furnace":4,"entity.minecraft.guardian":6,"block.minecraft.dropper":10,"entity.minecraft.drowned":2,"entity.minecraft.sheep":5,"block.minecraft.barrel":1,"entity.minecraft.vex":20,"entity.minecraft.experience_orb":3,"entity.minecraft.wolf":8}
 >>> ```
 >>> 
 >>> **chat**
+>>> 
 >>> <table><tr><td>This module provides chat custom. (You might also want to enable `placeholder module`)
 >>> 
 >>> 
@@ -397,6 +413,7 @@
 >>> ```
 >>> 
 >>>> **mention_player**
+>>>> 
 >>>> <table><tr><td>If you insert `Steve` in chat message, then the player named `Steve` will get audio mention.
 >>>> 
 >>>> 
@@ -423,6 +440,7 @@
 >>>> ```
 >>>> 
 >>>> **history**
+>>>> 
 >>>> <table><tr><td>New joined players can see the historical chat messages.
 >>>> 
 >>>> 
@@ -436,6 +454,7 @@
 >>>> ```
 >>>> 
 >>>> **display**
+>>>> 
 >>>> <table><tr><td>You can insert `item`, `inv` and `ender` in message to display something with other players.
 >>>> 
 >>>> 
@@ -453,11 +472,13 @@
 >>>> ```
 >>>> 
 >>>> **pattern**
+>>>> 
 >>>> ```json
 >>>> "list": [{"regex":"^BV(\\w{10})","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'https://www.bilibili.com/video/BV$1'>bilibili $1</click></hover></blue></underline>"},{"regex":"(?<=^|\\s)item(?=\\s|$)","replacement":"%fuji:item%"},{"regex":"(?<=^|\\s)inv(?=\\s|$)","replacement":"%fuji:inv%"},{"regex":"(?<=^|\\s)ender(?=\\s|$)","replacement":"%fuji:ender%"},{"regex":"(?<=^|\\s)pos(?=\\s|$)","replacement":"%fuji:pos%"},{"regex":"((https?)://[^\\s/$.?#].\\S*)","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'$1'>$1</click></hover></blue></underline>"}]
 >>>> ```
 >>>> 
 >>> **skin**
+>>> 
 >>> <table><tr><td>This module provides player skin management.
 >>> 
 >>> 
@@ -471,6 +492,7 @@
 >>> </td></tr></table>
 >>> 
 >>>> **default_skin**
+>>>> 
 >>> <table><tr><td>Random skin for fake-player, if you enable the local skin for fake-player. See: FakePlayerManagerModule
 >>> </td></tr></table>
 >>> 
@@ -479,6 +501,7 @@
 >>> ```
 >>> 
 >>> **back**
+>>> 
 >>> <table><tr><td>This module provides `/back` command.
 >>> 
 >>> 
@@ -496,6 +519,7 @@
 >>> ```
 >>> 
 >>> **tpa**
+>>> 
 >>> <table><tr><td>This module provides `/tpa`, `/tpahere`, `/tpaacept` and `/tpadeny` commands.
 >>> 
 >>> 
@@ -513,6 +537,7 @@
 >>> ```
 >>> 
 >>> **works**
+>>> 
 >>> <table><tr><td>This module provides `/works` command.
 >>> 
 >>> 
@@ -560,6 +585,7 @@
 >>> ```
 >>> 
 >>> **world_downloader**
+>>> 
 >>> <table><tr><td>This module provides `/download` command.
 >>> 
 >>> 
@@ -605,6 +631,7 @@
 >>> ```
 >>> 
 >>> **deathlog**
+>>> 
 >>> <table><tr><td>This module provides `/deathlog` command.
 >>> 
 >>> 
@@ -621,6 +648,7 @@
 >>> ```
 >>> 
 >>> **placeholder**
+>>> 
 >>> <table><tr><td>This module provides some extra `placeholder`.
 >>> 
 >>> Extra placeholder:
@@ -659,6 +687,7 @@
 >>> ```
 >>> 
 >>> **multi_obsidian_platform**
+>>> 
 >>> <table><tr><td>In vanilla minecraft, each `ender-portal` links to `the only one obsidian platform`.
 >>> 
 >>> This module makes each `ender-portal` links to its own `obsidian platform`.
@@ -694,6 +723,7 @@
 >>> ```
 >>> 
 >>> **op_protect**
+>>> 
 >>> <table><tr><td>auto deop an op-player when he leaves the server.
 >>> </td></tr></table>
 >>> 
@@ -702,6 +732,7 @@
 >>> ```
 >>> 
 >>> **pvp**
+>>> 
 >>> <table><tr><td>This module provides `/pvp` command.
 >>> 
 >>> 
@@ -712,6 +743,7 @@
 >>> ```
 >>> 
 >>> **whitelist**
+>>> 
 >>> <table><tr><td>for offline whitelist, this makes whitelist ONLY compare the username and ignore UUID!
 >>> 
 >>> 
@@ -722,6 +754,7 @@
 >>> ```
 >>> 
 >>> **command_permission**
+>>> 
 >>> <table><tr><td>See [permission](https://github.com/sakurawald/fuji-fabric/wiki/Permission)
 >>> 
 >>> 
@@ -732,6 +765,7 @@
 >>> ```
 >>> 
 >>> **head**
+>>> 
 >>> <table><tr><td>This module provides `/head` command, so that players can buy custom-head.
 >>> 
 >>> 
@@ -742,6 +776,7 @@
 >>> ```
 >>> 
 >>> **profiler**
+>>> 
 >>> <table><tr><td>Enable this module requires `spark` mod installed.
 >>> 
 >>> 
@@ -756,6 +791,7 @@
 >>> ```
 >>> 
 >>> **command_spy**
+>>> 
 >>> <table><tr><td>log command issue into the console.
 >>> </td></tr></table>
 >>> 
@@ -764,6 +800,7 @@
 >>> ```
 >>> 
 >>> **scheduler**
+>>> 
 >>> <table><tr><td>This module provides scheduler for auto-run jobs, and `/schudler_trigger` command.
 >>> 
 >>> 
@@ -780,6 +817,7 @@
 >>> ```
 >>> 
 >>> **config**
+>>> 
 >>> <table><tr><td>This module provides `/fuji reload` command, so that you can reload modules in game.
 >>> </td></tr></table>
 >>> 
@@ -788,6 +826,7 @@
 >>> ```
 >>> 
 >>> **test**
+>>> 
 >>> <table><tr><td>This module provides some test commands for development.
 >>> 
 >>> This module only works in development-environment.
@@ -802,6 +841,7 @@
 >>> ```
 >>> 
 >>> **language**
+>>> 
 >>> <table><tr><td>This module provides multi-language support for your players.
 >>> 
 >>> 
@@ -838,6 +878,7 @@
 >>> ```
 >>> 
 >>> **afk**
+>>> 
 >>> <table><tr><td>This module provides afk detection.
 >>> 
 >>> 
@@ -868,6 +909,7 @@
 >>> </td></tr></table>
 >>> 
 >>>> **afk_checker**
+>>>> 
 >>>> <table><tr><td>The cron to define how the afk_checker is triggered.
 >>>> </td></tr></table>
 >>>> 
@@ -883,6 +925,7 @@
 >>>> ```
 >>>> 
 >>> **command_interactive**
+>>> 
 >>> <table><tr><td>This module allows you to write commands in `sign block`.
 >>> 
 >>> 
@@ -955,6 +998,7 @@
 >>> ```
 >>> 
 >>> **home**
+>>> 
 >>> <table><tr><td>This module provides `/home` command.
 >>> 
 >>> 
@@ -971,6 +1015,7 @@
 >>> ```
 >>> 
 >>> **system_message**
+>>> 
 >>> <table><tr><td>This module allows you to custom every system-message defined by mojang in `./assets/minecraft/lang/en_us.json`
 >>> 
 >>> 
@@ -1006,11 +1051,13 @@
 >>> </td></tr></table>
 >>> 
 >>>> **key2value**
+>>>> 
 >>> ```json
 >>> "key2value": {"multiplayer.player.joined":"<rainbow>+ %s","multiplayer.disconnect.not_whitelisted":"<rainbow>Please apply a whitelist first!","death.attack.explosion.player":"<rainbow>%1$s booooooom because of %2$s","commands.seed.success":"<rainbow> Seeeeeeeeeeed: %s"}
 >>> ```
 >>> 
 >>> **sit**
+>>> 
 >>> <table><tr><td>This module provides `/sit` command, and the ability to sit by right-click any chair.
 >>> 
 >>> 
@@ -1045,6 +1092,7 @@
 >>> ```
 >>> 
 >>> **command_alias**
+>>> 
 >>> <table><tr><td>This module provides command alias.
 >>> 
 >>> 
@@ -1065,6 +1113,7 @@
 >>> ```
 >>> 
 >>> **command_rewrite**
+>>> 
 >>> <table><tr><td>This module provides command rewrite, so that you can use `regex language` to rewrite the `command line` a player issued.
 >>> 
 >>> 
@@ -1079,6 +1128,7 @@
 >>> ```
 >>> 
 >>> **world**
+>>> 
 >>> <table><tr><td>This module provides `/world` command, which teleport the player to target dimension.
 >>> </td></tr></table>
 >>> 
@@ -1087,6 +1137,7 @@
 >>> ```
 >>> 
 >>> **multiplier**
+>>> 
 >>> <table><tr><td>This module provides some `numeric multiplier`.
 >>> 
 >>> 
@@ -1157,16 +1208,19 @@
 >>> ```
 >>> 
 >>> **command_warmup**
+>>> 
 >>> ```json
 >>> "enable": false
 >>> ```
 >>> 
 >>>> **regex2ms**
+>>>> 
 >>> ```json
 >>> "regex2ms": {"back":3000}
 >>> ```
 >>> 
 >>> **disabler**
+>>> 
 >>> <table><tr><td>This module provides `disabler` to disable checkers in `vaniila minecraft`.
 >>> 
 >>> 
@@ -1177,6 +1231,7 @@
 >>> ```
 >>> 
 >>>> **chat_speed_disabler**
+>>>> 
 >>>> <table><tr><td>This module bypass \Kicked for spamming\
 >>>> 
 >>>> 
@@ -1187,6 +1242,7 @@
 >>>> ```
 >>>> 
 >>>> **move_speed_disabler**
+>>>> 
 >>>> <table><tr><td>Disable `moved too quickly` and `vehicle too quickly` check
 >>>> </td></tr></table>
 >>>> 
@@ -1195,6 +1251,7 @@
 >>>> ```
 >>>> 
 >>>> **max_player_disabler**
+>>>> 
 >>>> <table><tr><td>Bypass the max players limit of the server.
 >>>> 
 >>>> 
@@ -1205,6 +1262,7 @@
 >>>> ```
 >>>> 
 >>> **anti_build**
+>>> 
 >>> <table><tr><td>This module provides anti-build purpose.
 >>> 
 >>> 
@@ -1251,32 +1309,39 @@
 >>> ```
 >>> 
 >>>> **anti**
+>>>> 
 >>>>> **break_block**
+>>>>> 
 >>>>> ```json
 >>>>> "id": ["minecraft:gold_block"]
 >>>>> ```
 >>>>> 
 >>>>> **place_block**
+>>>>> 
 >>>>> ```json
 >>>>> "id": ["minecraft:tnt"]
 >>>>> ```
 >>>>> 
 >>>>> **interact_item**
+>>>>> 
 >>>>> ```json
 >>>>> "id": ["minecraft:lava_bucket"]
 >>>>> ```
 >>>>> 
 >>>>> **interact_block**
+>>>>> 
 >>>>> ```json
 >>>>> "id": ["minecraft:lever"]
 >>>>> ```
 >>>>> 
 >>>>> **interact_entity**
+>>>>> 
 >>>>> ```json
 >>>>> "id": ["minecraft:villager"]
 >>>>> ```
 >>>>> 
 >>> **nickname**
+>>> 
 >>> <table><tr><td>This module provides `/nickname` command.
 >>> 
 >>> 
@@ -1287,6 +1352,7 @@
 >>> ```
 >>> 
 >>> **color**
+>>> 
 >>> <table><tr><td>This module provides colorize for: sign, anvil
 >>> 
 >>> 
@@ -1297,16 +1363,19 @@
 >>> ```
 >>> 
 >>>> **sign**
+>>>> 
 >>>> ```json
 >>>> "enable": true
 >>>> ```
 >>>> 
 >>>> **anvil**
+>>>> 
 >>>> ```json
 >>>> "enable": true
 >>>> ```
 >>>> 
 >>> **functional**
+>>> 
 >>> <table><tr><td>This module provides commands to open `remote functional blocks` (e.g. workbench, enderchest...)
 >>> 
 >>> 
@@ -1317,6 +1386,7 @@
 >>> ```
 >>> 
 >>>> **workbench**
+>>>> 
 >>>> <table><tr><td>This module provides `/workbench` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1325,6 +1395,7 @@
 >>>> ```
 >>>> 
 >>>> **enchantment**
+>>>> 
 >>>> <table><tr><td>This module provides `/enchantment` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1336,6 +1407,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>>> **override_power**
+>>>>> 
 >>>>> ```json
 >>>>> "enable": true
 >>>>> ```
@@ -1350,6 +1422,7 @@
 >>>>> ```
 >>>>> 
 >>>> **grindstone**
+>>>> 
 >>>> <table><tr><td>This module provides `/grindstone` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1358,6 +1431,7 @@
 >>>> ```
 >>>> 
 >>>> **stonecutter**
+>>>> 
 >>>> <table><tr><td>This module provides `/stonecutter` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1366,6 +1440,7 @@
 >>>> ```
 >>>> 
 >>>> **anvil**
+>>>> 
 >>>> <table><tr><td>This module provides `/anvil` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1374,6 +1449,7 @@
 >>>> ```
 >>>> 
 >>>> **cartography**
+>>>> 
 >>>> <table><tr><td>This module provides `/cartography` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1382,6 +1458,7 @@
 >>>> ```
 >>>> 
 >>>> **enderchest**
+>>>> 
 >>>> <table><tr><td>This module provides `/enderchest` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1390,6 +1467,7 @@
 >>>> ```
 >>>> 
 >>>> **smithing**
+>>>> 
 >>>> <table><tr><td>This module provides `/smithing` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1398,6 +1476,7 @@
 >>>> ```
 >>>> 
 >>>> **loom**
+>>>> 
 >>>> <table><tr><td>This module provides `/loom` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1406,6 +1485,7 @@
 >>>> ```
 >>>> 
 >>> **carpet**
+>>> 
 >>> <table><tr><td>This module provides some purpose about `carpet-fabric` mod.
 >>> 
 >>> 
@@ -1416,6 +1496,7 @@
 >>> ```
 >>> 
 >>>> **fake_player_manager**
+>>>> 
 >>>> <table><tr><td>Enable this module requires `carpet-fabric` mod installed.
 >>>> 
 >>>> 
@@ -1514,6 +1595,7 @@
 >>>> ```
 >>>> 
 >>>> **better_info**
+>>>> 
 >>>> <table><tr><td>Adds nbt query and entity query for carpet command `/info`.
 >>>> 
 >>>> 
@@ -1524,6 +1606,7 @@
 >>>> ```
 >>>> 
 >>> **command_toolbox**
+>>> 
 >>> <table><tr><td>This module provies some `simple` commands.
 >>> 
 >>> We said a `command` is `simple` since its puporse is not big enough to be a standalone `facility`.
@@ -1536,6 +1619,7 @@
 >>> ```
 >>> 
 >>>> **bed**
+>>>> 
 >>>> <table><tr><td>This module provides `/bed` command, which teleports the player to his bed.
 >>>> </td></tr></table>
 >>>> 
@@ -1544,6 +1628,7 @@
 >>>> ```
 >>>> 
 >>>> **extinguish**
+>>>> 
 >>>> <table><tr><td>This module provides `/extinguish` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1552,6 +1637,7 @@
 >>>> ```
 >>>> 
 >>>> **feed**
+>>>> 
 >>>> <table><tr><td>This module provides `/feed` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1560,6 +1646,7 @@
 >>>> ```
 >>>> 
 >>>> **fly**
+>>>> 
 >>>> <table><tr><td>This module provides `/fly` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1568,6 +1655,7 @@
 >>>> ```
 >>>> 
 >>>> **god**
+>>>> 
 >>>> <table><tr><td>This module provides `/god` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1576,6 +1664,7 @@
 >>>> ```
 >>>> 
 >>>> **hat**
+>>>> 
 >>>> <table><tr><td>This module provides `/hat` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1584,6 +1673,7 @@
 >>>> ```
 >>>> 
 >>>> **heal**
+>>>> 
 >>>> <table><tr><td>This module provides `/heal` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1592,6 +1682,7 @@
 >>>> ```
 >>>> 
 >>>> **more**
+>>>> 
 >>>> <table><tr><td>This module provides `/more` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1600,6 +1691,7 @@
 >>>> ```
 >>>> 
 >>>> **ping**
+>>>> 
 >>>> <table><tr><td>This module provides `/ping` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1608,6 +1700,7 @@
 >>>> ```
 >>>> 
 >>>> **realname**
+>>>> 
 >>>> <table><tr><td>This module provides `/realname` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1616,6 +1709,7 @@
 >>>> ```
 >>>> 
 >>>> **repair**
+>>>> 
 >>>> <table><tr><td>This module provides `/repair` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1624,6 +1718,7 @@
 >>>> ```
 >>>> 
 >>>> **reply**
+>>>> 
 >>>> <table><tr><td>This module provides `/reply` command, which replys the recent player who `/msg` you
 >>>> </td></tr></table>
 >>>> 
@@ -1632,6 +1727,7 @@
 >>>> ```
 >>>> 
 >>>> **seen**
+>>>> 
 >>>> <table><tr><td>This module provides `/seen` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1640,6 +1736,7 @@
 >>>> ```
 >>>> 
 >>>> **suicide**
+>>>> 
 >>>> <table><tr><td>This module provides `/suicide` command.
 >>>> </td></tr></table>
 >>>> 
@@ -1648,6 +1745,7 @@
 >>>> ```
 >>>> 
 >>>> **top**
+>>>> 
 >>>> <table><tr><td>This module provides `/top` command.
 >>>> 
 >>>> 
@@ -1658,6 +1756,7 @@
 >>>> ```
 >>>> 
 >>>> **send_message**
+>>>> 
 >>>> <table><tr><td>This module provides `/sendmessage` command.
 >>>> 
 >>>> 
@@ -1668,6 +1767,7 @@
 >>>> ```
 >>>> 
 >>>> **send_broadcast**
+>>>> 
 >>>> <table><tr><td>This module provides `/sendbroadcast` command.
 >>>> 
 >>>> 
@@ -1678,16 +1778,19 @@
 >>>> ```
 >>>> 
 >>>> **send_actionbar**
+>>>> 
 >>>> ```json
 >>>> "enable": true
 >>>> ```
 >>>> 
 >>>> **for_each**
+>>>> 
 >>>> ```json
 >>>> "enable": true
 >>>> ```
 >>>> 
 >>>> **shell**
+>>>> 
 >>>> ```json
 >>>> "enable_warning": "ENABLE THIS MODULE IS POTENTIAL TO HARM YOUR COMPUTER! YOU NEED TO CHANGE THIS FIELD INTO `CONFIRM` TO ENABLE THIS MODULE"
 >>>> ```
@@ -1697,6 +1800,7 @@
 >>>> ```
 >>>> 
 >>> **tab_list**
+>>> 
 >>> <table><tr><td>This module provides tab-list custom.
 >>> 
 >>> 
@@ -1711,6 +1815,7 @@
 >>> ```
 >>> 
 >>>> **style**
+>>>> 
 >>>> ```json
 >>>> "header": "<gold>TabList<newline><gold>------%server:online%/%server:max_players%------"
 >>>> ```
@@ -1720,6 +1825,7 @@
 >>>> ```
 >>>> 
 >>> **kit**
+>>> 
 >>> ```json
 >>> "enable": true
 >>> ```
