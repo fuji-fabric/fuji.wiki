@@ -2438,6 +2438,20 @@
 >>>> 
 >>>> 
 >>> 
+>>>> **trashcan**
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Command: /trashcan
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": false
+>>>> ```
+>>>> 
+>>>> 
+>>> 
 >> 
 >>> **tab_list**
 >>> 
