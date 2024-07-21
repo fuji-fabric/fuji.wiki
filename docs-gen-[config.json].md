@@ -477,6 +477,8 @@
 >>> 
 >>> - Besides the `server chat format`, each player can use `/chat format set` command to set their `per-player chat format`
 >>> 
+>>> - This module doesn't `cancel` the vanilla chat events, so it can work with `other chat realvent mods`.
+>>> 
 >>> 
 >>> 
 >>> Placeholder:
@@ -2324,6 +2326,10 @@
 >>>> <table><tr><td>
 >>>> 
 >>>> This module provides `/top` command.
+>>>> 
+>>>> 
+>>>> 
+>>>> Go up to the ground conveniently !
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2454,12 +2460,12 @@
 >>>> **style**
 >>>> 
 >>>> ```json
->>>> "header": "<gold>TabList<newline><gold>------%server:online%/%server:max_players%------"
+>>>> "header": "<#FFA1F5>PlayerList<newline>------%server:online%/%server:max_players%------"
 >>>> ```
 >>>> 
 >>>> 
 >>>> ```json
->>>> "footer": "<gold>-----------------<newline>TPS: %server:tps_colored% PING: %player:ping_colored%<newline>Memory: %server:used_ram%/%server:max_ram% MB"
+>>>> "footer": "<#FFA1F5>-----------------<newline>TPS: %server:tps_colored% PING: %player:ping_colored%<newline><rainbow>Memory: %server:used_ram%/%server:max_ram% MB"
 >>>> ```
 >>>> 
 >>>> 
