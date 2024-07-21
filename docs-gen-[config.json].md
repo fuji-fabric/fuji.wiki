@@ -364,10 +364,29 @@
 >>> 
 >>>> **regex2ms**
 >>>> 
+>>> <table><tr><td>
+>>> 
+>>> Use `regex language` to define issued command cooldown.
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - For each player, each command has its cooldown.
+>>> 
+>>> - You may want to use some editor for `regex language`.
+>>> 
+>>>     See regex editor https://regexr.com/
+>>> 
+>>>     See regex editor https://regex101.com/
+>>>
+>>> 
+>>> 
 >>> ```json
 >>> "regex2ms": {"download\\s*":120000,"rw tp (overworld|the_nether|the_end)":120000,"chunks\\s*":60000}
 >>> ```
 >>> 
+>>> </td></tr></table>
 >> 
 >>> **top_chunks**
 >>>  `module`
@@ -436,10 +455,29 @@
 >>> 
 >>>> **type2score**
 >>>> 
+>>> <table><tr><td>
+>>> 
+>>> The dict to define how laggy a type(entity/entity_block) should be.
+>>> 
+>>> 
+>>> 
+>>> For example:
+>>> 
+>>> `this.put("entity.minecraft.zombie", 4);` means there are 15 zombies inside a chunk,
+>>> 
+>>> then the chunk gets score 15 * 4 = 60
+>>> 
+>>> 
+>>> 
+>>> Any other types not inside the dict used the score defined for type `default`
+>>>
+>>> 
+>>> 
 >>> ```json
 >>> "type2score": {"entity.minecraft.armor_stand":10,"block.minecraft.jukebox":35,"block.minecraft.beehive":15,"entity.minecraft.falling_block":10,"entity.minecraft.item":10,"block.minecraft.beacon":35,"entity.minecraft.zoglin":8,"entity.minecraft.vindicator":20,"entity.minecraft.villager":25,"entity.minecraft.bee":15,"block.minecraft.mob_spawner":100,"entity.minecraft.endermite":5,"entity.minecraft.chest_boat":5,"block.minecraft.conduit":40,"entity.minecraft.cow":3,"block.minecraft.piston":10,"block.minecraft.comparator":5,"entity.minecraft.creeper":3,"entity.minecraft.item_frame":3,"entity.minecraft.skeleton":2,"entity.minecraft.cat":8,"entity.minecraft.glow_item_frame":3,"entity.minecraft.player":15,"block.minecraft.trapped_chest":2,"entity.minecraft.zombie":4,"block.minecraft.chest":1,"block.minecraft.dispenser":10,"block.minecraft.furnace":3,"entity.minecraft.zombified_piglin":5,"entity.minecraft.ravager":80,"entity.minecraft.panda":5,"entity.minecraft.tnt":70,"entity.minecraft.chicken":3,"entity.minecraft.piglin":2,"entity.minecraft.spider":2,"default":1,"entity.minecraft.evoker":20,"entity.minecraft.enderman":4,"entity.minecraft.boat":5,"block.minecraft.smoker":3,"entity.minecraft.hopper_minecart":20,"block.minecraft.hopper":8,"entity.minecraft.pillager":20,"entity.minecraft.mooshroom":3,"entity.minecraft.zombie_villager":8,"entity.minecraft.wither":55,"block.minecraft.daylight_detector":25,"block.minecraft.blast_furnace":4,"entity.minecraft.guardian":6,"block.minecraft.dropper":10,"entity.minecraft.drowned":2,"entity.minecraft.sheep":5,"block.minecraft.barrel":1,"entity.minecraft.vex":20,"entity.minecraft.experience_orb":3,"entity.minecraft.wolf":8}
 >>> ```
 >>> 
+>>> </td></tr></table>
 >> 
 >>> **chat**
 >>>  `module`
@@ -1388,10 +1426,17 @@
 >>> 
 >>>> **key2value**
 >>>> 
+>>> <table><tr><td>
+>>> 
+>>> The language keys to modify.
+>>>
+>>> 
+>>> 
 >>> ```json
 >>> "key2value": {"multiplayer.player.joined":"<rainbow>+ %s","multiplayer.disconnect.not_whitelisted":"<rainbow>Please apply a whitelist first!","death.attack.explosion.player":"<rainbow>%1$s booooooom because of %2$s","commands.seed.success":"<rainbow> Seeeeeeeeeeed: %s"}
 >>> ```
 >>> 
+>>> </td></tr></table>
 >> 
 >>> **sit**
 >>>  `module`
@@ -1588,10 +1633,17 @@
 >>> 
 >>>> **regex2ms**
 >>>> 
+>>> <table><tr><td>
+>>> 
+>>> See `command_cooldown module`
+>>>
+>>> 
+>>> 
 >>> ```json
 >>> "regex2ms": {"back":3000}
 >>> ```
 >>> 
+>>> </td></tr></table>
 >> 
 >>> **disabler**
 >>>  `module`
