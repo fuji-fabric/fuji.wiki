@@ -142,7 +142,7 @@
 >> </td></tr></table>
 >> 
 >>> **resource_world**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -219,7 +219,7 @@
 >>> 
 >> 
 >>> **newbie_welcome**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -258,7 +258,7 @@
 >>> 
 >> 
 >>> **teleport_warmup**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -307,7 +307,7 @@
 >>> 
 >> 
 >>> **motd**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -345,7 +345,7 @@
 >>> 
 >> 
 >>> **command_cooldown**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -370,7 +370,7 @@
 >>> 
 >> 
 >>> **top_chunks**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -442,7 +442,7 @@
 >>> 
 >> 
 >>> **chat**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -642,7 +642,7 @@
 >>> 
 >> 
 >>> **skin**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -672,7 +672,7 @@
 >>> 
 >> 
 >>> **back**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -699,7 +699,7 @@
 >>> 
 >> 
 >>> **tpa**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -726,7 +726,7 @@
 >>> 
 >> 
 >>> **works**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -801,7 +801,7 @@
 >>> 
 >> 
 >>> **world_downloader**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -867,7 +867,7 @@
 >>> 
 >> 
 >>> **deathlog**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -894,7 +894,7 @@
 >>> 
 >> 
 >>> **placeholder**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -941,7 +941,7 @@
 >>> 
 >> 
 >>> **multi_obsidian_platform**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -986,7 +986,7 @@
 >>> 
 >> 
 >>> **op_protect**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1001,7 +1001,7 @@
 >>> 
 >> 
 >>> **pvp**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1016,7 +1016,7 @@
 >>> 
 >> 
 >>> **whitelist**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1031,7 +1031,7 @@
 >>> 
 >> 
 >>> **command_permission**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1046,7 +1046,7 @@
 >>> 
 >> 
 >>> **head**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1061,7 +1061,7 @@
 >>> 
 >> 
 >>> **profiler**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1080,7 +1080,7 @@
 >>> 
 >> 
 >>> **command_spy**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1095,7 +1095,7 @@
 >>> 
 >> 
 >>> **scheduler**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1114,7 +1114,7 @@
 >>> 
 >> 
 >>> **config**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1137,7 +1137,7 @@
 >>> 
 >> 
 >>> **test**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1156,7 +1156,7 @@
 >>> 
 >> 
 >>> **language**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1191,7 +1191,7 @@
 >>> 
 >> 
 >>> **afk**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1261,7 +1261,7 @@
 >>> 
 >> 
 >>> **command_interactive**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1332,7 +1332,7 @@
 >>> 
 >> 
 >>> **home**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1353,7 +1353,7 @@
 >>> 
 >> 
 >>> **system_message**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1394,7 +1394,7 @@
 >>> 
 >> 
 >>> **sit**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1439,7 +1439,7 @@
 >>> 
 >> 
 >>> **command_alias**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1469,7 +1469,7 @@
 >>> 
 >> 
 >>> **command_rewrite**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1489,7 +1489,7 @@
 >>> 
 >> 
 >>> **world**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1504,7 +1504,7 @@
 >>> 
 >> 
 >>> **multiplier**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1567,7 +1567,7 @@
 >>> 
 >> 
 >>> **command_warmup**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1594,7 +1594,7 @@
 >>> 
 >> 
 >>> **disabler**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1608,7 +1608,7 @@
 >>> 
 >>> 
 >>>> **chat_speed_disabler**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -1623,7 +1623,7 @@
 >>>> 
 >>> 
 >>>> **move_speed_disabler**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -1638,7 +1638,7 @@
 >>>> 
 >>> 
 >>>> **max_player_disabler**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -1654,7 +1654,7 @@
 >>> 
 >> 
 >>> **anti_build**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1756,7 +1756,7 @@
 >>> 
 >> 
 >>> **nickname**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1779,7 +1779,7 @@
 >>> 
 >> 
 >>> **color**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1799,7 +1799,7 @@
 >>> 
 >>> 
 >>>> **sign**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -1814,7 +1814,7 @@
 >>>> 
 >>> 
 >>>> **anvil**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -1830,7 +1830,7 @@
 >>> 
 >> 
 >>> **functional**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -1866,7 +1866,7 @@
 >>> 
 >>> 
 >>>> **workbench**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -1881,7 +1881,7 @@
 >>>> 
 >>> 
 >>>> **enchantment**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -1895,7 +1895,7 @@
 >>>> 
 >>>> 
 >>>>> **override_power**
->>>>>  <table><tr><td>module</td></tr></table>
+>>>>>  `module`
 >>>>> 
 >>>>> ```json
 >>>>> "enable": true
@@ -1919,7 +1919,7 @@
 >>>> 
 >>> 
 >>>> **grindstone**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -1934,7 +1934,7 @@
 >>>> 
 >>> 
 >>>> **stonecutter**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -1949,7 +1949,7 @@
 >>>> 
 >>> 
 >>>> **anvil**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -1964,7 +1964,7 @@
 >>>> 
 >>> 
 >>>> **cartography**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -1979,7 +1979,7 @@
 >>>> 
 >>> 
 >>>> **enderchest**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -1994,7 +1994,7 @@
 >>>> 
 >>> 
 >>>> **smithing**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2009,7 +2009,7 @@
 >>>> 
 >>> 
 >>>> **loom**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2025,7 +2025,7 @@
 >>> 
 >> 
 >>> **carpet**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -2039,7 +2039,7 @@
 >>> 
 >>> 
 >>>> **fake_player_manager**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2152,7 +2152,7 @@
 >>>> 
 >>> 
 >>>> **better_info**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2170,7 +2170,7 @@
 >>> 
 >> 
 >>> **command_toolbox**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -2186,7 +2186,7 @@
 >>> 
 >>> 
 >>>> **bed**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2201,7 +2201,7 @@
 >>>> 
 >>> 
 >>>> **extinguish**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2216,7 +2216,7 @@
 >>>> 
 >>> 
 >>>> **feed**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2231,7 +2231,7 @@
 >>>> 
 >>> 
 >>>> **fly**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2246,7 +2246,7 @@
 >>>> 
 >>> 
 >>>> **god**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2261,7 +2261,7 @@
 >>>> 
 >>> 
 >>>> **hat**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2276,7 +2276,7 @@
 >>>> 
 >>> 
 >>>> **heal**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2291,7 +2291,7 @@
 >>>> 
 >>> 
 >>>> **more**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2306,7 +2306,7 @@
 >>>> 
 >>> 
 >>>> **ping**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2321,7 +2321,7 @@
 >>>> 
 >>> 
 >>>> **realname**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2336,7 +2336,7 @@
 >>>> 
 >>> 
 >>>> **repair**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2351,7 +2351,7 @@
 >>>> 
 >>> 
 >>>> **reply**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2366,7 +2366,7 @@
 >>>> 
 >>> 
 >>>> **seen**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2381,7 +2381,7 @@
 >>>> 
 >>> 
 >>>> **suicide**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2396,7 +2396,7 @@
 >>>> 
 >>> 
 >>>> **top**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2415,7 +2415,7 @@
 >>>> 
 >>> 
 >>>> **send_message**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2430,7 +2430,7 @@
 >>>> 
 >>> 
 >>>> **send_broadcast**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2445,7 +2445,7 @@
 >>>> 
 >>> 
 >>>> **send_actionbar**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2460,7 +2460,7 @@
 >>>> 
 >>> 
 >>>> **for_each**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2483,7 +2483,7 @@
 >>>> 
 >>> 
 >>>> **shell**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2519,7 +2519,7 @@
 >>>> 
 >>> 
 >>>> **trashcan**
->>>>  <table><tr><td>module</td></tr></table>
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -2535,7 +2535,7 @@
 >>> 
 >> 
 >>> **tab_list**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -2568,7 +2568,7 @@
 >>> 
 >> 
 >>> **kit**
->>>  <table><tr><td>module</td></tr></table>
+>>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
