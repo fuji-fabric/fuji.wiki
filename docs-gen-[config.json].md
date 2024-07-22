@@ -1265,7 +1265,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "format": "<gray>[AFK] <reset>%player:name_visual%"
+>>> "format": "<gray>[AFK] %player:displayname_visual"
 >>> ```
 >>> 
 >>> </td></tr></table>
@@ -2609,6 +2609,11 @@
 >>>> 
 >>>> ```json
 >>>> "header": "<#FFA1F5>PlayerList<newline>------%server:online%/%server:max_players%------"
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "body": "<rainbow> %player:displayname_visual%"
 >>>> ```
 >>>> 
 >>>> 
