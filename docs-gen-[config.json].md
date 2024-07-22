@@ -597,6 +597,91 @@
 >>> 
 >>> 
 >> 
+>>> **pvp**
+>>>  `module`
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> This module provides `/pvp` command.
+>>>
+>>> </td></tr></table>
+>>> 
+>>> ```json
+>>> "enable": false
+>>> ```
+>>> 
+>>> 
+>> 
+>>> **afk**
+>>>  `module`
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> This module provides afk detection.
+>>> 
+>>> 
+>>> 
+>>> If a player is idle long enough, he will be marked as afk state.
+>>> 
+>>> A afk player will display in `tab list`.
+>>> 
+>>> 
+>>> 
+>>> A player can issue `/afk` command to afk manually.
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - There is no protect for a `afk player`
+>>>
+>>> </td></tr></table>
+>>> 
+>>> ```json
+>>> "enable": false
+>>> ```
+>>> 
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> The tab-name format when a player is afk
+>>>
+>>> 
+>>> 
+>>> ```json
+>>> "format": "<gray>[AFK] %player:displayname_visual"
+>>> ```
+>>> 
+>>> </td></tr></table>
+>>> 
+>>>> **afk_checker**
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> The cron to define how the afk_checker is triggered.
+>>>>
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "cron": "0 0/5 * ? * *"
+>>>> ```
+>>>> 
+>>>> </td></tr></table>
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Should we kick a player if he is afk ?
+>>>>
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "kick_player": false
+>>>> ```
+>>>> 
+>>>> </td></tr></table>
+>>>> 
+>>> 
+>> 
 >>> **works**
 >>>  `module`
 >>> 
@@ -670,6 +755,33 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
+>> 
+>>> **deathlog**
+>>>  `module`
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> This module provides `/deathlog` command.
+>>> 
+>>> 
+>>> 
+>>> Log player's inventory when he die, so that we can restore his inventory later.
+>>> 
+>>> 
+>>> 
+>>> Usage:
+>>> 
+>>> - If you want to query the death logs for player `Steve`: `/deathlog view Steve`
+>>> 
+>>> - If you want to restore **the death log indexed 0 from `Steve`** for player `Steve`: `/deathlog restore Steve 0 Steve`
+>>>
+>>> </td></tr></table>
+>>> 
+>>> ```json
+>>> "enable": false
+>>> ```
+>>> 
 >>> 
 >> 
 >>> **functional**
@@ -866,6 +978,54 @@
 >>>> 
 >>>> 
 >>> 
+>> 
+>>> **system_message**
+>>>  `module`
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> This module allows you to custom every system-message defined by mojang in `./assets/minecraft/lang/en_us.json`
+>>> 
+>>> 
+>>> 
+>>> The mojang offical en_us.json file may looks like: [en_us.json for minecraft 1.21](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json)
+>>> 
+>>> 
+>>> 
+>>> The system messages including:
+>>> 
+>>> - Player join and leave server message
+>>> 
+>>> - Player advancement message
+>>> 
+>>> - Player death message
+>>> 
+>>> - Player command feedback
+>>> 
+>>> - Player white-list message
+>>> 
+>>> - ... (and more other system messages)
+>>>
+>>> </td></tr></table>
+>>> 
+>>> ```json
+>>> "enable": false
+>>> ```
+>>> 
+>>> 
+>>>> **key2value**
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> The language keys to modify.
+>>>>
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "key2value": {"multiplayer.player.joined":"<rainbow>+ %s","multiplayer.disconnect.not_whitelisted":"<rainbow>Please apply a whitelist first!","death.attack.explosion.player":"<rainbow>%1$s booooooom because of %2$s","commands.seed.success":"<rainbow> Seeeeeeeeeeed: %s"}
+>>>> ```
+>>>> 
+>>>> </td></tr></table>
 >> 
 >>> **scheduler**
 >>>  `module`
@@ -1752,7 +1912,17 @@
 >>> 
 >>>> **default_skin**
 >>>> 
->>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> The `default skin` used for player who has no skin set.
+>>>>
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "default_skin": {"name":"textures","value":"eyJ0aW1lc3RhbXAiOjE1ODYzMjc4ODA1NjYsInByb2ZpbGVJZCI6ImI3MzY3YzA2MjYxYzRlYjBiN2Y3OGY3YzUxNzBiNzQ4IiwicHJvZmlsZU5hbWUiOiJFbXB0eUlyb255Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NWZmZjI1ZDY2NzIwNmYyZTQ2ZDQ0MmNmMzU4YjNmMWVjMzYxMzgzOTE3NTFiYTZlZGY5NjVmZmM4M2I4NjAzIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0=","signature":"PoUf4TsNx6SVHTWZJ6Iwk3acWyiDk84VeKBVcOeqimaSBAGYKfeuXRTFV8c9IBE9cjsRAVaTGC/mwRfHlcD/rmxeDDOkhsFVidr8UL+91afIO8d+EnyoBghmnbZonqpcjCv+nkxQ5SP93qTDelD3jd8xF1FAU97BBvrx0yK+QNn5rPg2RUGGoUZUg75KlEJds1dNftpHc8IyAHz/FQIywlkohu26ghOqFStjok4WPHD3ok0z7Kwcjk7u58PYf67TkEGnGbmxTUDlNbLmxUqjxCr4NshS+e3y3jRfJN0nP82dbYh/NP2Fx8m7pSMsQtm/Ta2MN7JC0Pm2yvZB/APNoNHVSZZ2SOITbPF/yAkIdHrk+ieCKqDbeuc8TFs2n+6FktYdwPXcqrK266CzlSTPycVZQeyrgrOI+fqU1HwCz+MgdlcsAdAoyuFlFPaVqDesI46YPsSJzA3C3CNhjvuebOn357U9Po82eSFAPYbtBPVNjiNgiqn5l+1x8ZVHImwpGv/toa5/fUyfMmlxijwG/C9gQ4mE+buutMn9nfE1y/AisU/2DWeFBESw3eRAICcmVVi875N8kT+Wja8WsbpDCw+pV2wZC3x3nEdOceAdXtDEb0oy3bQPW3TSZ+Wnp68qwSxjI/aDosqVuyyqqlm+w/irUmNHGL+t7g/kD932g0Q="}
+>>>> ```
+>>>> 
+>>>> </td></tr></table>
 >>> <table><tr><td>
 >>> 
 >>> Random skin for fake-player, if you enable the local skin for fake-player. See: FakePlayerManagerModule
@@ -1832,33 +2002,6 @@
 >>> </td></tr></table>
 >>> 
 >> 
->>> **deathlog**
->>>  `module`
->>> 
->>> <table><tr><td>
->>> 
->>> This module provides `/deathlog` command.
->>> 
->>> 
->>> 
->>> Log player's inventory when he die, so that we can restore his inventory later.
->>> 
->>> 
->>> 
->>> Usage:
->>> 
->>> - If you want to query the death logs for player `Steve`: `/deathlog view Steve`
->>> 
->>> - If you want to restore **the death log indexed 0 from `Steve`** for player `Steve`: `/deathlog restore Steve 0 Steve`
->>>
->>> </td></tr></table>
->>> 
->>> ```json
->>> "enable": false
->>> ```
->>> 
->>> 
->> 
 >>> **multi_obsidian_platform**
 >>>  `module`
 >>> 
@@ -1910,21 +2053,6 @@
 >>> <table><tr><td>
 >>> 
 >>> auto deop an op-player when he leaves the server.
->>>
->>> </td></tr></table>
->>> 
->>> ```json
->>> "enable": false
->>> ```
->>> 
->>> 
->> 
->>> **pvp**
->>>  `module`
->>> 
->>> <table><tr><td>
->>> 
->>> This module provides `/pvp` command.
 >>>
 >>> </td></tr></table>
 >>> 
@@ -2001,124 +2129,6 @@
 >>> ```
 >>> 
 >>> 
->> 
->>> **afk**
->>>  `module`
->>> 
->>> <table><tr><td>
->>> 
->>> This module provides afk detection.
->>> 
->>> 
->>> 
->>> If a player is idle long enough, he will be marked as afk state.
->>> 
->>> A afk player will display in `tab list`.
->>> 
->>> 
->>> 
->>> A player can issue `/afk` command to afk manually.
->>> 
->>> 
->>> 
->>> Note:
->>> 
->>> - There is no protect for a `afk player`
->>>
->>> </td></tr></table>
->>> 
->>> ```json
->>> "enable": false
->>> ```
->>> 
->>> 
->>> <table><tr><td>
->>> 
->>> The tab-name format when a player is afk
->>>
->>> 
->>> 
->>> ```json
->>> "format": "<gray>[AFK] %player:displayname_visual"
->>> ```
->>> 
->>> </td></tr></table>
->>> 
->>>> **afk_checker**
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> The cron to define how the afk_checker is triggered.
->>>>
->>>> 
->>>> 
->>>> ```json
->>>> "cron": "0 0/5 * ? * *"
->>>> ```
->>>> 
->>>> </td></tr></table>
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> Should we kick a player if he is afk ?
->>>>
->>>> 
->>>> 
->>>> ```json
->>>> "kick_player": false
->>>> ```
->>>> 
->>>> </td></tr></table>
->>>> 
->>> 
->> 
->>> **system_message**
->>>  `module`
->>> 
->>> <table><tr><td>
->>> 
->>> This module allows you to custom every system-message defined by mojang in `./assets/minecraft/lang/en_us.json`
->>> 
->>> 
->>> 
->>> The mojang offical en_us.json file may looks like: [en_us.json for minecraft 1.21](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json)
->>> 
->>> 
->>> 
->>> The system messages including:
->>> 
->>> - Player join and leave server message
->>> 
->>> - Player advancement message
->>> 
->>> - Player death message
->>> 
->>> - Player command feedback
->>> 
->>> - Player white-list message
->>> 
->>> - ... (and more other system messages)
->>>
->>> </td></tr></table>
->>> 
->>> ```json
->>> "enable": false
->>> ```
->>> 
->>> 
->>>> **key2value**
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> The language keys to modify.
->>>>
->>>> 
->>>> 
->>>> ```json
->>>> "key2value": {"multiplayer.player.joined":"<rainbow>+ %s","multiplayer.disconnect.not_whitelisted":"<rainbow>Please apply a whitelist first!","death.attack.explosion.player":"<rainbow>%1$s booooooom because of %2$s","commands.seed.success":"<rainbow> Seeeeeeeeeeed: %s"}
->>>> ```
->>>> 
->>>> </td></tr></table>
 >> 
 >>> **sit**
 >>>  `module`
