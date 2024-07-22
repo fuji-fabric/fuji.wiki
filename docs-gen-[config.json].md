@@ -1013,8 +1013,6 @@
 >>> ```
 >>> 
 >>> 
->>>> **key2value**
->>>> 
 >>> <table><tr><td>
 >>> 
 >>> The language keys to modify.
@@ -1202,8 +1200,6 @@
 >>> ```
 >>> 
 >>> 
->>>> **regex2ms**
->>>> 
 >>> <table><tr><td>
 >>> 
 >>> See `command_cooldown module`
@@ -1234,8 +1230,6 @@
 >>> ```
 >>> 
 >>> 
->>>> **regex2ms**
->>>> 
 >>> <table><tr><td>
 >>> 
 >>> Use `regex language` to define issued command cooldown.
@@ -1870,8 +1864,6 @@
 >>> 
 >>> </td></tr></table>
 >>> 
->>>> **type2score**
->>>> 
 >>> <table><tr><td>
 >>> 
 >>> The dict to define how laggy a type(entity/entity_block) should be.
@@ -1910,8 +1902,6 @@
 >>> ```
 >>> 
 >>> 
->>>> **default_skin**
->>>> 
 >>> <table><tr><td>
 >>> 
 >>> The `default skin` used for player who has no skin set.
