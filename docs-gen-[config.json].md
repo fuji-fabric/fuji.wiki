@@ -499,7 +499,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "update_tick": 20
+>>> "update_cron": "* * * ? * *"
 >>> ```
 >>> 
 >>> 
@@ -1799,6 +1799,88 @@
 >>> </td></tr></table>
 >>> 
 >> 
+>>> **command_event**
+>>>  `module`
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> This module allows the `server` to execute commands after an `event` occurs.
+>>>
+>>> </td></tr></table>
+>>> 
+>>> ```json
+>>> "enable": false
+>>> ```
+>>> 
+>>> 
+>>>> **event**
+>>>> 
+>>>>> **on_player_death**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendmessage %player:name% you just die."]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **after_player_break_block**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendmessage %player:name% you just break a block."]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **after_player_place_block**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendmessage %player:name% you just place a block."]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **after_player_respawn**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["give %player:name% minecraft:apple 8"]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **after_player_change_world**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendmessage %player:name% You are in %world:id% now!"]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **on_player_first_joined**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendbroadcast <rainbow>welcome new player %player:name% to join us!"]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **on_player_joined**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendmessage %player:name% welcome to the server."]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **on_player_left**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendbroadcast %player:name% left the server."]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>> 
+>> 
 >>> **top_chunks**
 >>>  `module`
 >>> 
@@ -2638,82 +2720,6 @@
 >>>> "enable": true
 >>>> ```
 >>>> 
->>>> 
->>> 
->> 
->>> **command_event**
->>>  `module`
->>> 
->>> ```json
->>> "enable": false
->>> ```
->>> 
->>> 
->>>> **event**
->>>> 
->>>>> **on_player_death**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% you just die."]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **after_player_break_block**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% you just break a block."]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **after_player_place_block**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% you just place a block."]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **after_player_respawn**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["give %player:name% minecraft:apple 8"]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **after_player_change_world**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% You are in %world:id% now!"]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **on_player_first_joined**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendbroadcast <rainbow>welcome new player %player:name% to join us!"]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **on_player_joined**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% welcome to the server."]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **on_player_left**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendbroadcast %player:name% left the server."]
->>>>> ```
->>>>> 
->>>>> 
 >>>> 
 >>> 
 >> 
