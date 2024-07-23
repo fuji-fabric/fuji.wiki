@@ -546,9 +546,7 @@
 >>>> 
 >>>> Issue:
 >>>> 
->>>> - The `tab list` sort method is client-side decided. So the workaround is to send dummy-player entry
->>>> 
->>>>   to the client-side, and hide the real entry in client-side's tablist.
+>>>> - The `tab list` sort method is client-side decided. So the workaround is to send dummy-player entry to the client-side, and hide the real entry in client-side's tablist.
 >>>> 
 >>>>   In this case, the client-side will find that, all `command target selector` will display the dummy-entry.
 >>>> 
