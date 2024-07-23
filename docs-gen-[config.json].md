@@ -554,6 +554,8 @@
 >>>> 
 >>>>   And you can see the dummy-entry in client-side's `Player Reporting` UI.
 >>>> 
+>>>> - After you set a new `weight` for a player, the `tab list` will temporary dupe the entry. (Re-connect the server to sovle this)
+>>>> 
 >>>> 
 >>>> 
 >>>> Note:
