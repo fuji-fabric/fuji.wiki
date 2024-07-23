@@ -218,7 +218,7 @@
 >>> 
 >>> - You can insert any `placeholder` like `%world:name%` in the chat message. (See more placeholders in: https://placeholders.pb4.eu/user/default-placeholders/)
 >>> 
->>> - You can insert player's prefix and suffix. Just insert `fuji:player_prefix` and `fuji:player_suffix`.
+>>> - You can insert player's prefix and suffix. Just insert `%fuji:player_prefix%` and `%fuji:player_suffix%`.
 >>> 
 >>>     Requires `luckperms` installed. See also: https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta
 >>> 
@@ -430,6 +430,10 @@
 >>> 
 >>> - %fuji:server_playtime%
 >>> 
+>>> - %fuji:health_bar% -> shows the health bar of the player
+>>> 
+>>> - %fuji:rotate hello% -> rotate the "hello" string each time.
+>>> 
 >>> 
 >>> 
 >>> Tips:
@@ -506,19 +510,91 @@
 >>>> **style**
 >>>> 
 >>>> ```json
->>>> "header": "<#FFA1F5>PlayerList<newline>------%server:online%/%server:max_players%------"
+>>>> "header": ["<#FFA1F5>PlayerList<newline>------%server:online%/%server:max_players%------"]
 >>>> ```
 >>>> 
 >>>> 
 >>>> ```json
->>>> "body": "<rainbow> %player:displayname_visual%"
+>>>> "body": ["<rainbow>%player:displayname_visual%"]
 >>>> ```
 >>>> 
 >>>> 
 >>>> ```json
->>>> "footer": "<#FFA1F5>-----------------<newline>TPS: %server:tps_colored% PING: %player:ping_colored%<newline><rainbow>Memory: %server:used_ram%/%server:max_ram% MB"
+>>>> "footer": ["<#FFA1F5>-----------------<newline>TPS: %server:tps_colored% PING: %player:ping_colored%<newline><rainbow>Memory: %server:used_ram%/%server:max_ram% MB<newline>%fuji:rotate Welcome to the server. %","<#FFA1F5>-----------------<newline><rainbow>This is another one"]
 >>>> ```
 >>>> 
+>>>> 
+>>> 
+>>>> **sort**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> If enable this moudle, the `player names` in `tab list` will be sorted by `weight`.
+>>>> 
+>>>> 
+>>>> 
+>>>> You can set sort `weight` for a group using `/lp group default meta set fuji.tab_list.sort.weight 1` to set weight to 1.
+>>>> 
+>>>> You can set sort `weight` for a player using `/lp user Steve meta set fuji.tab_list.sort.weight 2`
+>>>> 
+>>>> 
+>>>> 
+>>>> The default weight is 0, the range of weight is [0, 675], which means you can set at most 676 sort groups.
+>>>> 
+>>>> 
+>>>> 
+>>>> Issue:
+>>>> 
+>>>> - The `tab list` sort method is client-side decided. So the workaround is to send dummy-player entry
+>>>> 
+>>>>   to the client-side, and hide the real entry in client-side's tablist.
+>>>> 
+>>>>   In this case, the client-side will find that, all `command target selector` will display the dummy-entry.
+>>>> 
+>>>>   And you can see the dummy-entry in client-side's `Player Reporting` UI.
+>>>> 
+>>>> 
+>>>> 
+>>>> Note:
+>>>> 
+>>>> - The dummy-entry is just an entry listed in `tab list`, when the client ask the server tab list, the server lie with the dummy-entry list.
+>>>> 
+>>>>   There is not a real player entity in the server side, so no extra performance problem.
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": false
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "sync_cron": "* * * ? * *"
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **faker**
+>>>>  `module`
+>>>> 
+>>>> ```json
+>>>> "enable": false
+>>>> ```
+>>>> 
+>>>> 
+>>>>> **ping**
+>>>>> 
+>>>>> ```json
+>>>>> "min_ping": 15
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "max_ping": 35
+>>>>> ```
+>>>>> 
+>>>>> 
 >>>> 
 >>> 
 >> 
@@ -1005,6 +1081,12 @@
 >>> - Player white-list message
 >>> 
 >>> - ... (and more other system messages)
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - Some messages in `en_us.json` are only used in the client-side, so you may more interested in keys that start with `multiplayer.`
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1020,7 +1102,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "key2value": {"multiplayer.player.joined":"<rainbow>+ %s","multiplayer.disconnect.not_whitelisted":"<rainbow>Please apply a whitelist first!","death.attack.explosion.player":"<rainbow>%1$s booooooom because of %2$s","commands.seed.success":"<rainbow> Seeeeeeeeeeed: %s"}
+>>> "key2value": {"multiplayer.player.left":"<dark_gray>%s leeeeeeeeft the game","multiplayer.disconnect.server_shutdown":"Server closeeeeeeeed","multiplayer.player.joined":"<rainbow>+ %s","multiplayer.disconnect.not_whitelisted":"<rainbow>Please apply a whitelist first!","death.attack.explosion.player":"<rainbow>%1$s booooooom because of %2$s","commands.seed.success":"<rainbow> Seeeeeeeeeeed: %s"}
 >>> ```
 >>> 
 >>> </td></tr></table>
