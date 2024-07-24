@@ -11,6 +11,14 @@
 > - You can press `CTRL + F` keys in your keyboard, and search any `configuration key` that you want to konw.
 > 
 > - If anything is unclear, please create an issue in github.
+> 
+> 
+> 
+> Note:
+> 
+> - Most of the configuration files use `.json` file format, so you might want to use a better `text-editor` to highlight the file.
+> 
+>   A good editor for json edit is `visual studio code`: [Visual Studio Code - Web Online Editor](https://vscode.dev/)
 >
 > </td></tr></table>
 > 
@@ -725,7 +733,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "format": "<gray>[AFK] %player:displayname_visual"
+>>> "format": "<gray>[AFK] %player:displayname_visual%"
 >>> ```
 >>> 
 >>> </td></tr></table>
@@ -1107,16 +1115,22 @@
 >>> 
 >>> </td></tr></table>
 >> 
->>> **scheduler**
+>>> **command_scheduler**
 >>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
->>> This module provides scheduler for auto-run jobs, and `/schudler_trigger` command.
+>>> This module provides scheduler for auto-run jobs.
 >>> 
 >>> 
 >>> 
 >>> You can add schedule jobs by `cron expression`, set the random command-list to be executed.
+>>> 
+>>> 
+>>> 
+>>> Command:
+>>> 
+>>> - /scheduler
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1130,6 +1144,48 @@
 >>>  `module`
 >>> 
 >>> <table><tr><td>
+>>> 
+>>> Background:
+>>> 
+>>>     The vanilla minecraft use a command system called `brigadier`.
+>>> 
+>>>     All the commands are `registered`, `parsed` and `executed` by `brigadier`.
+>>> 
+>>> 
+>>> 
+>>>     In this system, all commands are build into a tree strucutre.
+>>> 
+>>> 
+>>> 
+>>>     For example, like the command `/gamemode creative Steve` is composed by 3 `command node`:
+>>> 
+>>>       - `literal command node` -> "gamemode"
+>>> 
+>>>       - `argument command node` -> a valid gamemode
+>>> 
+>>>       - `argument command node` -> a valid player
+>>> 
+>>> 
+>>> 
+>>>     And the `command node path` stands the `tree node path`.
+>>> 
+>>>     For `/gamemode creative Steve`, the path is ["gamemode", "gamemode", "target"].
+>>> 
+>>> 
+>>> 
+>>>     You can query a command path using `/lp group default permission set fuji.permission...` way.
+>>> 
+>>> 
+>>> 
+>>>     Also, each `command node` has its `requirement`, which is a condition to check if the `command user`
+>>> 
+>>>     can use the `command node`.
+>>> 
+>>> 
+>>> 
+>>> This module can `override` the `requirement` of a `command node` into a `permission` with prefix `fuji.permission.<command_node_path>`.
+>>> 
+>>> 
 >>> 
 >>> See [permission](https://github.com/sakurawald/fuji-fabric/wiki/Permission)
 >>>
@@ -1156,7 +1212,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "regex": [{"from":"home","to":"home tp default"}]
+>>> "regex": [{"regex":"home","replacement":"home tp default"}]
 >>> ```
 >>> 
 >>> 
@@ -1657,6 +1713,88 @@
 >>> 
 >>> 
 >> 
+>>> **command_event**
+>>>  `module`
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> This module allows the `server` to execute commands after an `event` occurs.
+>>>
+>>> </td></tr></table>
+>>> 
+>>> ```json
+>>> "enable": false
+>>> ```
+>>> 
+>>> 
+>>>> **event**
+>>>> 
+>>>>> **on_player_death**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendmessage %player:name% you just die."]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **after_player_break_block**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendmessage %player:name% you just break a block.","experience add %player:name% %fuji:random 2 8%"]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **after_player_place_block**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendmessage %player:name% you just place a block."]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **after_player_respawn**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["give %player:name% minecraft:apple 8"]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **after_player_change_world**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendmessage %player:name% You are in %world:id% now!"]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **on_player_first_joined**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendbroadcast <rainbow>welcome new player %player:name% to join us!"]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **on_player_joined**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendmessage %player:name% welcome to the server."]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **on_player_left**
+>>>>> 
+>>>>> ```json
+>>>>> "command_list": ["sendbroadcast %player:name% left the server."]
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>> 
+>> 
 >>> **resource_world**
 >>>  `module`
 >>> 
@@ -1820,88 +1958,6 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
->>> 
->> 
->>> **command_event**
->>>  `module`
->>> 
->>> <table><tr><td>
->>> 
->>> This module allows the `server` to execute commands after an `event` occurs.
->>>
->>> </td></tr></table>
->>> 
->>> ```json
->>> "enable": false
->>> ```
->>> 
->>> 
->>>> **event**
->>>> 
->>>>> **on_player_death**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% you just die."]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **after_player_break_block**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% you just break a block."]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **after_player_place_block**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% you just place a block."]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **after_player_respawn**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["give %player:name% minecraft:apple 8"]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **after_player_change_world**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% You are in %world:id% now!"]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **on_player_first_joined**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendbroadcast <rainbow>welcome new player %player:name% to join us!"]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **on_player_joined**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% welcome to the server."]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
->>>>> **on_player_left**
->>>>> 
->>>>> ```json
->>>>> "command_list": ["sendbroadcast %player:name% left the server."]
->>>>> ```
->>>>> 
->>>>> 
->>>> 
 >>> 
 >> 
 >>> **top_chunks**
@@ -2206,7 +2262,7 @@
 >>> 
 >>> 
 >> 
->>> **test**
+>>> **tester**
 >>>  `module`
 >>> 
 >>> <table><tr><td>
@@ -2624,7 +2680,15 @@
 >>>> 
 >>>> 
 >>>> 
->>>> This module provides some management for `fake-player` and `/player who` command.
+>>>> This module provides some management for `fake-player`.
+>>>> 
+>>>> 
+>>>> 
+>>>> Command:
+>>>> 
+>>>> - /player who -> query the owner of the fake-player.
+>>>> 
+>>>> - /player renew -> renew all of your fake-players.
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2760,6 +2824,39 @@
 >>> ```
 >>> 
 >>> 
+>>>> **run**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> This module provides `/run` command, which can run a `command` with `context`.
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 1
+>>>> 
+>>>> Give random diamonds to all online players: `/run as console give @a minecraft:diamond %fuji:random 8 32%`
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 3
+>>>> 
+>>>> Give all online players random diamonds: `/run as console foreach give %fuji:escape player:name% minecraft:diamond %fuji:escape fuji:random 8 32%`
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 2
+>>>> 
+>>>> Execute as a player, to run other commands. (Similar to `/execute as ...`): `/run as player Steve back`
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
 >>>> **for_each**
 >>>>  `module`
 >>>> 
@@ -2774,6 +2871,18 @@
 >>>> 
 >>>> 
 >>>> Example 1: `/foreach say hello %player:name%`
+>>>> 
+>>>> 
+>>>> 
+>>>> Note:
+>>>> 
+>>>> - If you use `foreach` in `scheduler module`, then you should `escape` (Write `%fuji:escape player:name%` insted of `%player:name%`) the `placeholder` by `double quote`.
+>>>> 
+>>>>     It's because the scheduler module will try to parse the placeholder, and you need to escape the placeholder,
+>>>> 
+>>>>     so that the placeholder can be parsed by foreach commnad.
+>>>> 
+>>>>     Here is an example about `escape` the `foreach command` in scheduler command list: `foreach give %fuji:escape player:name% minecraft:diamond 16`
 >>>>
 >>>> </td></tr></table>
 >>>> 
