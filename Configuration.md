@@ -32,4 +32,5 @@ All the config files are inside `config/fuji/` directory so
 that you don't need to find out where the config files are.
 
 ### How to update to a newer version?
-Normally, the newer version will generate missing configuration keys automatically, but if this doesn't work, you can delete the old config file and restart the server to let the newer version generate the default config file.
+Normally, the newer version will generate missing configuration keys automatically.
+If this doesn't work, you can `backup` your `config/fuji` folder, and let the new version generate the default configuration files.
