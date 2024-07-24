@@ -1626,65 +1626,6 @@
 >>>> 
 >>>> 
 >>> 
->>>> **for_each**
->>>>  `module`
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> This module provides `/foreach` command.
->>>> 
->>>> 
->>>> 
->>>> If a command is only targeted for `single player`, you can use `foreach` to apply it for `all players`
->>>> 
->>>> 
->>>> 
->>>> Example 1: `/foreach say hello %player:name%`
->>>>
->>>> </td></tr></table>
->>>> 
->>>> ```json
->>>> "enable": true
->>>> ```
->>>> 
->>>> 
->>> 
->>>> **shell**
->>>>  `module`
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> This module provides `/shell` command, which executes `command line` in your `host shell`.
->>>> 
->>>> 
->>>> 
->>>> This module is a powerful and **`dangerous`** module, **not recommended to enable it**.
->>>> 
->>>> 
->>>> 
->>>> Exmaple 1: `/shell touch %player:name%.dangerous` (Create a file using placeholder)
->>>> 
->>>> 
->>>> 
->>>> Exmaple 2: `/shell emacs` (Execute a program in the host os)
->>>> 
->>>> 
->>>> 
->>>> Example 3: `/shell ...` (Possible to download a virus from Internet and execute it!)
->>>>
->>>> </td></tr></table>
->>>> 
->>>> ```json
->>>> "enable_warning": "ENABLE THIS MODULE IS POTENTIAL TO HARM YOUR COMPUTER! YOU NEED TO CHANGE THIS FIELD INTO `CONFIRM` TO ENABLE THIS MODULE"
->>>> ```
->>>> 
->>>> 
->>>> ```json
->>>> "enable": false
->>>> ```
->>>> 
->>>> 
->>> 
 >>>> **trashcan**
 >>>>  `module`
 >>>> 
@@ -2800,6 +2741,80 @@
 >>>> 
 >>>> ```json
 >>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>> 
+>>> **command_meta**
+>>>  `module`
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> This module provides commands to run commands to run commands to run commands...
+>>>
+>>> </td></tr></table>
+>>> 
+>>> ```json
+>>> "enable": false
+>>> ```
+>>> 
+>>> 
+>>>> **for_each**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> This module provides `/foreach` command.
+>>>> 
+>>>> 
+>>>> 
+>>>> If a command is only targeted for `single player`, you can use `foreach` to apply it for `all players`
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 1: `/foreach say hello %player:name%`
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **shell**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> This module provides `/shell` command, which executes `command line` in your `host shell`.
+>>>> 
+>>>> 
+>>>> 
+>>>> This module is a powerful and **`dangerous`** module, **not recommended to enable it**.
+>>>> 
+>>>> 
+>>>> 
+>>>> Exmaple 1: `/shell touch %player:name%.dangerous` (Create a file using placeholder)
+>>>> 
+>>>> 
+>>>> 
+>>>> Exmaple 2: `/shell emacs` (Execute a program in the host os)
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 3: `/shell ...` (Possible to download a virus from Internet and execute it!)
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable_warning": "ENABLE THIS MODULE IS POTENTIAL TO HARM YOUR COMPUTER! YOU NEED TO CHANGE THIS FIELD INTO `CONFIRM` TO ENABLE THIS MODULE"
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
