@@ -145,7 +145,13 @@
 >> 
 >> Some modules can work together to achieve more purpose.
 >> 
->> e.t. the `placeholder module` can provides some placeholders for `chat module`, `motd module` and other modules to use.
+>> e.g. the `placeholder module` can provides some placeholders for `chat module`, `motd module` and other modules to use.
+>> 
+>> 
+>> 
+>> Q: How can I konw which is a `module` ?
+>> 
+>> A: All the modules will has an option called `enable`, or you can see a `module` tag right in the field.
 >>
 >> </td></tr></table>
 >> 
@@ -230,9 +236,9 @@
 >>> 
 >>>     Requires `luckperms` installed. See also: https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta
 >>> 
->>>     After you installed `luckperms` mod, just issue `/lp group default meta setprefix <yellow>[awesome]` to assign prefix.
+>>>       After you installed `luckperms` mod, just issue `/lp group default meta setprefix <yellow>[awesome]` to assign prefix.
 >>> 
->>>     Don't forget to change the format of `Chat module`, and issue `/fuji reload`
+>>>       Don't forget to change the format of `Chat module`, and issue `/fuji reload`
 >>> 
 >>> - You can insert `item`, `inv` and `ender` to display your `item in your hand`, `your inventory` and `your enderchest`
 >>> 
@@ -289,6 +295,24 @@
 >>> 
 >>> </td></tr></table>
 >>> 
+>>>> **rewrite**
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> The `regex language` list used to `rewrite` the `player chat message`.
+>>>> 
+>>>> 
+>>>> 
+>>>> You can use `regex language` to transform player's chat input (only chat message, no command usage).
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "regex": [{"regex":"^BV(\\w{10})","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'https://www.bilibili.com/video/BV$1'>bilibili $1</click></hover></blue></underline>"},{"regex":"(?<=^|\\s)item(?=\\s|$)","replacement":"%fuji:item%"},{"regex":"(?<=^|\\s)inv(?=\\s|$)","replacement":"%fuji:inv%"},{"regex":"(?<=^|\\s)ender(?=\\s|$)","replacement":"%fuji:ender%"},{"regex":"(?<=^|\\s)pos(?=\\s|$)","replacement":"%fuji:pos%"},{"regex":"((https?)://[^\\s/$.?#].\\S*)","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'$1'>$1</click></hover></blue></underline>"}]
+>>>> ```
+>>>> 
+>>>> 
+>>> 
 >>>> **mention_player**
 >>>> 
 >>>> <table><tr><td>
@@ -344,27 +368,6 @@
 >>>> </td></tr></table>
 >>>> 
 >>> 
->>>> **history**
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> New joined players can see the historical chat messages.
->>>>
->>>> </td></tr></table>
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> How many chat components should we save, so that we can send for a new-join player.
->>>>
->>>> 
->>>> 
->>>> ```json
->>>> "cache_size": 50
->>>> ```
->>>> 
->>>> </td></tr></table>
->>>> 
->>> 
 >>>> **display**
 >>>> 
 >>>> <table><tr><td>
@@ -388,22 +391,25 @@
 >>>> </td></tr></table>
 >>>> 
 >>> 
->>>> **rewrite**
+>>>> **history**
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> The `regex language` list used to `rewrite` the `player chat message`.
->>>> 
->>>> 
->>>> 
->>>> You can use `regex language` to transform player's chat input (only chat message, no command usage).
+>>>> New joined players can see the historical chat messages.
 >>>>
 >>>> </td></tr></table>
 >>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> How many chat messages should we save, so that we can send for a new-joined player.
+>>>>
+>>>> 
+>>>> 
 >>>> ```json
->>>> "regex": [{"regex":"^BV(\\w{10})","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'https://www.bilibili.com/video/BV$1'>bilibili $1</click></hover></blue></underline>"},{"regex":"(?<=^|\\s)item(?=\\s|$)","replacement":"%fuji:item%"},{"regex":"(?<=^|\\s)inv(?=\\s|$)","replacement":"%fuji:inv%"},{"regex":"(?<=^|\\s)ender(?=\\s|$)","replacement":"%fuji:ender%"},{"regex":"(?<=^|\\s)pos(?=\\s|$)","replacement":"%fuji:pos%"},{"regex":"((https?)://[^\\s/$.?#].\\S*)","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'$1'>$1</click></hover></blue></underline>"}]
+>>>> "buffer_size": 50
 >>>> ```
 >>>> 
+>>>> </td></tr></table>
 >>>> 
 >>> 
 >> 
@@ -442,6 +448,16 @@
 >>> 
 >>> - %fuji:rotate hello% -> rotate the "hello" string each time.
 >>> 
+>>> - %fuji:has_permission <permission>% -> check luckperms permission
+>>> 
+>>> - %fuji:get_meta <meta>% -> get luckperms meta
+>>> 
+>>> - %fuji:random_player% -> get a random player from online players
+>>> 
+>>> - %fuji:random <min> <max>% -> get a random number
+>>> 
+>>> - %fuji:escape <placeholer-name>% -> escape a placeholder
+>>> 
 >>> 
 >>> 
 >>> Tips:
@@ -449,6 +465,8 @@
 >>> - You can also use [the default available placeholders](https://placeholders.pb4.eu/user/default-placeholders/)
 >>> 
 >>>   in anywhere. (Yeah, you can use `placeholder` in the `en_us.json` language file, it works)
+>>> 
+>>> - There are some mods also provides extra placeholders, see: [other mods that provides extra placeholders](https://placeholders.pb4.eu/user/mod-placeholders/)
 >>>
 >>> </td></tr></table>
 >>> 
@@ -472,11 +490,6 @@
 >>> ```
 >>> 
 >>> 
->>> ```json
->>> "enable_custom_server_icon": true
->>> ```
->>> 
->>> 
 >>> <table><tr><td>
 >>> 
 >>> Fuji will `randomly` pick a motd each time the player refresh server list.
@@ -494,6 +507,15 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
+>>>> **icon**
+>>>>  `module`
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
 >>> 
 >> 
 >>> **tab_list**
@@ -763,6 +785,51 @@
 >>>> ```
 >>>> 
 >>>> </td></tr></table>
+>>>> 
+>>> 
+>> 
+>>> **rtp**
+>>>  `module`
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> Command: /rtp
+>>> 
+>>> 
+>>> 
+>>> Feature:
+>>> 
+>>> - Per dimension configurable.
+>>> 
+>>> - Ignore flulid blocks (water, lava...).
+>>> 
+>>> - Ignore powered snow
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - It's highly recommended to pre-gen the world chunks. To gen a new chunk during rtp rquires about 2~10 seconds.
+>>> 
+>>>   If a chunk is pre-gen, then it will be fast.
+>>> 
+>>> - If you are using rtp in the_end, and the chunks are not generated, then it will be very very slow.
+>>> 
+>>>   If it's so, you can adjust the range of the_end to a small number.
+>>>
+>>> </td></tr></table>
+>>> 
+>>> ```json
+>>> "enable": true
+>>> ```
+>>> 
+>>> 
+>>>> **setup**
+>>>> 
+>>>> ```json
+>>>> "dimension": [{"dimension":"minecraft:overworld","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"minecraft:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"minecraft:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":256,"maxTryTimes":16},{"dimension":"world:overworld","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"world:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"world:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":0,"maxRange":48,"minY":0,"maxY":256,"maxTryTimes":16}]
+>>>> ```
+>>>> 
 >>>> 
 >>> 
 >> 
@@ -1795,22 +1862,54 @@
 >>>> 
 >>> 
 >> 
->>> **resource_world**
+>>> **world**
 >>>  `module`
 >>> 
 >>> <table><tr><td>
 >>> 
->>> This module adds another 3 worlds called `resource world`: resource_overworld, resource_nether, resource_the_end .
+>>> This module allows you to create extra `dimension` of a specific `dimension type`.
 >>> 
 >>> 
 >>> 
->>> Command: /rw
+>>> Command: /world
 >>> 
 >>> 
 >>> 
->>> Use-case: you have 3 permanent-world which is boundary-limited, and you want to provides infinite
+>>> Example 1
 >>> 
->>> resource for the newbie players, then you can use `resource world` while keeping the permanent-world.
+>>> To create another the_nether world: `/world create my_nether minecraft:the_nether`
+>>> 
+>>>   - This will create anohter `dimension` named `fuji:my_nether`, whose `dimension type` is `minecraft:the_nether`
+>>> 
+>>> 
+>>> 
+>>> Example 2
+>>> 
+>>> Delete the extra dimension: `/world delete fuji:my_nether`
+>>> 
+>>> 
+>>> 
+>>> Example 3
+>>> 
+>>> Reset the extra dimension with random seed: `/world reset fuji:my_nether`
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - `dimension type` is used to create `dimension`, there are 4 `dimension type` in vanilla minecraft: `minecraft:overworld`, `minecraft:overworld_caves`, `minecraft:the_nether` and `minecraft:the_end`
+>>> 
+>>> - This module will ignore the vanilla minecraft worlds which prefix with `minecraft:`
+>>> 
+>>> - In order to create extra dimensions of a `dimension type`, you need to at least exist one dimension of that dimension type.
+>>> 
+>>> - In vanilla minecraft, 1 world contains 3 dimensions (minecraft:overworld, minecraft:the_nether, minecraft:the_end)
+>>> 
+>>>   You can see the `dimension` of a `world` in `world/level.dat` file.
+>>> 
+>>> - Instead of writ.suggests(CommandHelper.Suggestion.dimension());ing data into the file `world/level.dat`, fuji will load the extra dimensions in game dynamically.
+>>> 
+>>> - The file `server.properties` is used for the default `world properties` of extra dimensions
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1819,30 +1918,6 @@
 >>> ```
 >>> 
 >>> 
->>>> **resource_worlds**
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> What dimension type of resource worlds do you want to add?
->>>>
->>>> </td></tr></table>
->>>> 
->>>> ```json
->>>> "enable_overworld": true
->>>> ```
->>>> 
->>>> 
->>>> ```json
->>>> "enable_the_nether": true
->>>> ```
->>>> 
->>>> 
->>>> ```json
->>>> "enable_the_end": true
->>>> ```
->>>> 
->>>> 
->>> 
 >>> <table><tr><td>
 >>> 
 >>> When to auto reset resource worlds
@@ -1850,26 +1925,28 @@
 >>> 
 >>> 
 >>> ```json
->>> "auto_reset_cron": "0 0 20 * * ?"
+>>> "reset_cron": "0 0 20 * * ?"
 >>> ```
 >>> 
 >>> </td></tr></table>
 >>> 
->>> <table><tr><td>
->>> 
->>> The seed for resource worlds: overworld, the_nether and the_end.
->>> 
->>> 
->>> 
->>> You don't need to input the seed, since the `seed` field will randomly generated and write every time resource worlds gets reset.
->>>
->>> 
->>> 
->>> ```json
->>> "seed": "0"
->>> ```
->>> 
->>> </td></tr></table>
+>>>> **blacklist**
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> The dimensions in the `blacklist` will not be operated by this module.
+>>>> 
+>>>> 
+>>>> 
+>>>> Use `blacklist` to avoid mis-operation.
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "dimension_list": ["minecraft:overworld","minecraft:the_nether","minecraft:the_end"]
+>>>> ```
+>>>> 
+>>>> 
 >>> 
 >> 
 >>> **newbie_welcome**
@@ -1886,28 +1963,22 @@
 >>> ```
 >>> 
 >>> 
->>>> **random_teleport**
+>>>> **random_spawn_point**
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> Random teleport the newbie player, and set his bed location.
+>>>>     Random teleport the newbie player, and set his bed location.
 >>>>
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "max_try_times": 32
+>>>> "enable": true
 >>>> ```
 >>>> 
 >>>> 
->>>> ```json
->>>> "min_distance": 5000
->>>> ```
->>>> 
->>>> 
->>>> ```json
->>>> "max_distance": 40000
->>>> ```
->>>> 
+>>>>> **setup**
+>>>>> 
 >>>> 
 >>> 
 >> 
@@ -1958,6 +2029,30 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
+>>>> **dimension**
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Only allowed in the following dimensions.
+>>>> 
+>>>> 
+>>>> 
+>>>> Note:
+>>>> 
+>>>>   - Some other mods will add extra `dimension` (like, the mod `the-bumblezone-fabric`). Their dimension portal will work in a different way, so `teleport warmup module` may not compatibility with these mods.
+>>>> 
+>>>> 
+>>>> 
+>>>>     In the default options, we only allow teleport warmup works in the `vanilla miencraft` dimensions.
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "list": ["minecraft:overworld","minecraft:the_nether","minecraft:the_end"]
+>>>> ```
+>>>> 
+>>>> 
 >>> 
 >> 
 >>> **top_chunks**
@@ -2322,21 +2417,6 @@
 >>> 
 >>> ```json
 >>> "no_opaque_block_above": false
->>> ```
->>> 
->>> 
->> 
->>> **world**
->>>  `module`
->>> 
->>> <table><tr><td>
->>> 
->>> This module provides `/world` command, which teleport the player to target dimension.
->>>
->>> </td></tr></table>
->>> 
->>> ```json
->>> "enable": false
 >>> ```
 >>> 
 >>> 
@@ -2839,13 +2919,13 @@
 >>>> 
 >>>> 
 >>>> 
->>>> Example 3
+>>>> Example 2
 >>>> 
 >>>> Give all online players random diamonds: `/run as console foreach give %fuji:escape player:name% minecraft:diamond %fuji:escape fuji:random 8 32%`
 >>>> 
 >>>> 
 >>>> 
->>>> Example 2
+>>>> Example 3
 >>>> 
 >>>> Execute as a player, to run other commands. (Similar to `/execute as ...`): `/run as player Steve back`
 >>>>
@@ -2878,9 +2958,7 @@
 >>>> 
 >>>> - If you use `foreach` in `scheduler module`, then you should `escape` (Write `%fuji:escape player:name%` insted of `%player:name%`) the `placeholder` by `double quote`.
 >>>> 
->>>>     It's because the scheduler module will try to parse the placeholder, and you need to escape the placeholder,
->>>> 
->>>>     so that the placeholder can be parsed by foreach commnad.
+>>>>     It's because the scheduler module will try to parse the placeholder, and you need to escape the placeholder, so that the placeholder can be parsed by foreach commnad.
 >>>> 
 >>>>     Here is an example about `escape` the `foreach command` in scheduler command list: `foreach give %fuji:escape player:name% minecraft:diamond 16`
 >>>>
