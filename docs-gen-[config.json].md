@@ -1244,9 +1244,7 @@
 >>> 
 >>> 
 >>> 
->>>     Also, each `command node` has its `requirement`, which is a condition to check if the `command user`
->>> 
->>>     can use the `command node`.
+>>>     Also, each `command node` has its `requirement`, which is a condition to check if the `command user` can use the `command node`.
 >>> 
 >>> 
 >>> 
