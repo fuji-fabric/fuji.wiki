@@ -1216,37 +1216,37 @@
 >>> 
 >>> Background:
 >>> 
->>>     The vanilla minecraft use a command system called `brigadier`.
+>>>   The vanilla minecraft use a command system called `brigadier`.
 >>> 
->>>     All the commands are `registered`, `parsed` and `executed` by `brigadier`.
->>> 
->>> 
->>> 
->>>     In this system, all commands are build into a tree strucutre.
+>>>   All the commands are `registered`, `parsed` and `executed` by `brigadier`.
 >>> 
 >>> 
 >>> 
->>>     For example, like the command `/gamemode creative Steve` is composed by 3 `command node`:
->>> 
->>>       - `literal command node` -> "gamemode"
->>> 
->>>       - `argument command node` -> a valid gamemode
->>> 
->>>       - `argument command node` -> a valid player
+>>>   In this system, all commands are build into a tree strucutre.
 >>> 
 >>> 
 >>> 
->>>     And the `command node path` stands the `tree node path`.
+>>>   For example, like the command `/gamemode creative Steve` is composed by 3 `command node`:
 >>> 
->>>     For `/gamemode creative Steve`, the path is ["gamemode", "gamemode", "target"].
+>>>     - `literal command node` -> "gamemode"
+>>> 
+>>>     - `argument command node` -> a valid gamemode
+>>> 
+>>>     - `argument command node` -> a valid player
 >>> 
 >>> 
 >>> 
->>>     You can query a command path using `/lp group default permission set fuji.permission...` way.
+>>>   And the `command node path` stands the `tree node path`.
+>>> 
+>>>   For `/gamemode creative Steve`, the path is ["gamemode", "gamemode", "target"].
 >>> 
 >>> 
 >>> 
->>>     Also, each `command node` has its `requirement`, which is a condition to check if the `command user` can use the `command node`.
+>>>   You can query a command path using `/lp group default permission set fuji.permission...` way.
+>>> 
+>>> 
+>>> 
+>>>   Also, each `command node` has its `requirement`, which is a condition to check if the `command user` can use the `command node`.
 >>> 
 >>> 
 >>> 
