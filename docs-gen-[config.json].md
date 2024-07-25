@@ -1212,17 +1212,17 @@
 >>> 
 >>> <table><tr><td>
 >>> 
+>>> 
+>>> 
 >>> Background:
 >>> 
->>>     The vanilla minecraft use a command system called `brigadier`.
+>>>   The vanilla minecraft use a command system called `brigadier`.
 >>> 
->>>     All the commands are `registered`, `parsed` and `executed` by `brigadier`.
->>> 
->>> 
->>> 
->>>     In this system, all commands are build into a tree strucutre.
+>>>   All the commands are `registered`, `parsed` and `executed` by `brigadier`.
 >>> 
 >>> 
+>>> 
+>>>   In this system, all commands are build into a tree strucutre.
 >>> 
 >>> 
 >>> 
