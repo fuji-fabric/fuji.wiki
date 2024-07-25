@@ -1228,11 +1228,11 @@
 >>> 
 >>>   For example, like the command `/gamemode creative Steve` is composed by 3 `command node`:
 >>> 
->>>     - `literal command node` -> "gamemode"
+>>>   - `literal command node` -> "gamemode"
 >>> 
->>>     - `argument command node` -> a valid gamemode
+>>>   - `argument command node` -> a valid gamemode
 >>> 
->>>     - `argument command node` -> a valid player
+>>>   - `argument command node` -> a valid player
 >>> 
 >>> 
 >>> 
