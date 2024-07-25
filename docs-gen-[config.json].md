@@ -826,6 +826,12 @@
 >>> 
 >>>> **setup**
 >>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Teleport setup per dimension. Dimensions that are not in the list will be disabled to rtp.
+>>>>
+>>>> </td></tr></table>
+>>>> 
 >>>> ```json
 >>>> "dimension": [{"dimension":"minecraft:overworld","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"minecraft:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"minecraft:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":256,"maxTryTimes":16},{"dimension":"world:overworld","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"world:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"world:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":0,"maxRange":48,"minY":0,"maxY":256,"maxTryTimes":16}]
 >>>> ```
