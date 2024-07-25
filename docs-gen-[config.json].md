@@ -1974,7 +1974,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>>     Random teleport the newbie player, and set his bed location.
+>>>> Random teleport the newbie player, and set his bed location.
 >>>>
 >>>> </td></tr></table>
 >>>> 
