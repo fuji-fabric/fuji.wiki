@@ -1,0 +1,852 @@
+{
+  "ConfigModel@class-documentation": "Welcome to fuji-fabric \u0027s official documentation.\n\nTips:\n- The `quote bar` on the left side of your browser \u003d the strucutre nested level. You can see which level you are in.\n- You can press `CTRL + F` keys in your keyboard, and search any `configuration key` that you want to konw.\n- If anything is unclear, please create an issue in github.\n\nNote:\n- Most of the configuration files use `.json` file format, so you might want to use a better `text-editor` to highlight the file.\n  A good editor for json is `visual studio code`: [Visual Studio Code - Web Online Editor](https://vscode.dev/)\n\n",
+  "common": {
+    "Common@class-documentation": "Common options for this mod, which will influence `all modules`.\n",
+    "quartz": {
+      "Quartz@class-documentation": "Fuji use `quartz` library as scheduler, all the timer are managed by quartz.\n\nQuartz library use a language called `cron language` to define when to trigger a job.\nSee: [cron language generator](https://www.freeformatter.com/cron-expression-generator-quartz.html)\n",
+      "logger_level@field-documentation": "Logger level for quartz.\n\nLogger levels: OFF \u003e FATAL \u003e ERROR \u003e WARN \u003e INFO \u003e DEBUG \u003e TRACE \u003e ALL\n- Set to `OFF` to supress all the messages from fuji.\n- Set to `ALL` to display all the messages from fuji.\n\nNote:\n- It\u0027s recommended to set at least `WARN`, to avoid `console spam`\n",
+      "logger_level": "WARN"
+    },
+    "backup": {
+      "Backup@class-documentation": "Fuji will backup the folder `config/fuji` automatically before it loads any module.\n",
+      "max_slots@field-documentation": "How many `backup` should we keep?",
+      "max_slots": 15,
+      "skip@field-documentation": "The list of `path resolver` to skip in backup.\n\nInsert `head` means skip the folder `config/fuji/head`.\n",
+      "skip@skip-walk": "list type",
+      "skip": [
+        "head"
+      ]
+    },
+    "language": {
+      "Language@class-documentation": "The default language to use.\n\nFuji also supports multi-language based on player\u0027s client-side language if the server is able to do so.\nYou need to enable `language module` to let fuji respect client-side\u0027s language settings.\nAlso, if the server can\u0027t support client-side\u0027s language, it will fallback to the `deafult_language`\n",
+      "default_language": "en_us"
+    }
+  },
+  "modules": {
+    "Modules@class-documentation": "A module means a standalone unit to provide a purpose.\n\nAll the module can work standalone, you can enable or disable `any module` if you like.\n\nSome modules can work together to achieve more purpose.\ne.g. the `placeholder module` can provides some placeholders for `chat module`, `motd module` and other modules to use.\n\nQ: How can I konw which is a `module` ?\nA: All the modules will has an option called `enable`, or you can see a `module` tag right in the field.\n\n",
+    "config": {
+      "Config@class-documentation": "This module provides `/fuji reload` command, so that you can reload modules in game.\n\nNote:\n- After you `enable` or `disable` a `module`, you must `restart` the server.\n  The command `/fuji reload` only works for `module options`.\n\n",
+      "enable": false
+    },
+    "language": {
+      "Language@class-documentation": "This module provides multi-language support for your players.\n\nDifference:\n- Disable this module: all the players use the `default_language`\n- Enable this module: will try to respect the player\u0027s client-side language, if the server-side supports its language\n\nFeature:\n- Respect the player\u0027s client-side language-setting.\n- If the player\u0027s client-side language-setting is not supported, then use the default language.\n- Lazy-load support, which means if a language is not required, then it will not be loaded.\n- Dynamic-reload support, you need to enable `ConfigModule` to use reload command.\n\n",
+      "enable": false
+    },
+    "chat": {
+      "Chat@class-documentation": "This module provides chat custom. (You might also want to enable `placeholder module`)\n\nCommand: /chat\n\nFeature:\n- You can create your own `regex transformaer` to repalce the input message.\n- You can insert any `placeholder` like `%world:name%` in the chat message. (See more placeholders in: https://placeholders.pb4.eu/user/default-placeholders/)\n- You can insert player\u0027s prefix and suffix. Just insert `%fuji:player_prefix%` and `%fuji:player_suffix%`.\n    Requires `luckperms` installed. See also: https://luckperms.net/wiki/Prefixes,-Suffixes-\u0026-Meta\n      After you installed `luckperms` mod, just issue `/lp group default meta setprefix \u003cyellow\u003e[awesome]` to assign prefix.\n      Don\u0027t forget to change the format of `Chat module`, and issue `/fuji reload`\n- You can insert `item`, `inv` and `ender` to display your `item in your hand`, `your inventory` and `your enderchest`\n- You can insert `Steve` to mention another player named `Steve`.\n- You can insert `pos` to show the position.\n- You can use `markdown language` to define simple format.\n- You can use `mini-message language` to define complex format.\n    See: https://docs.advntr.dev/minimessage/format.html\n    See: https://placeholders.pb4.eu/user/quicktext\n- Besides the `server chat format`, each player can use `/chat format set` command to set their `per-player chat format`\n- This module doesn\u0027t `cancel` the vanilla chat events, so it can work with `other chat realvent mods`.\n\nPlaceholder:\n- %fuji:item%\n- %fuji:inv%\n- %fuji:ender%\n- %fuji:pos%\n- %fuji:date%\n- %fuji:player_prefix%\n- %fuji:player_suffix%\n\n",
+      "enable": false,
+      "format@field-documentation": "The server chat format for all players.\n",
+      "format": "\u003c#B1B2FF\u003e[%fuji:player_playtime%🔥 %fuji:player_mined%⛏ %fuji:player_placed%🔳 %fuji:player_killed%🗡 %fuji:player_moved%🌍]\u003creset\u003e \u003c\u003cdark_green\u003e\u003cclick:suggest_command:\u0027/msg %player:name% \u0027\u003e\u003chover:show_text:\u0027Time: %fuji:date%\u003cnewline\u003e\u003citalic\u003eClick to Message\u0027\u003e%player:displayname_visual%\u003c/hover\u003e\u003c/click\u003e\u003c/dark_green\u003e\u003e %message%",
+      "rewrite": {
+        "Rewrite@class-documentation": "The `regex language` list used to `rewrite` the `player chat message`.\n\nYou can use `regex language` to transform player\u0027s chat input (only chat message, no command usage).\n",
+        "regex@skip-walk": "list type",
+        "regex": [
+          {
+            "regex": "^BV(\\w{10})",
+            "replacement": "\u003cunderline\u003e\u003cblue\u003e\u003chover:show_text:\u0027$1\u0027\u003e\u003cclick:open_url:\u0027https://www.bilibili.com/video/BV$1\u0027\u003ebilibili $1\u003c/click\u003e\u003c/hover\u003e\u003c/blue\u003e\u003c/underline\u003e"
+          },
+          {
+            "regex": "(?\u003c\u003d^|\\s)item(?\u003d\\s|$)",
+            "replacement": "%fuji:item%"
+          },
+          {
+            "regex": "(?\u003c\u003d^|\\s)inv(?\u003d\\s|$)",
+            "replacement": "%fuji:inv%"
+          },
+          {
+            "regex": "(?\u003c\u003d^|\\s)ender(?\u003d\\s|$)",
+            "replacement": "%fuji:ender%"
+          },
+          {
+            "regex": "(?\u003c\u003d^|\\s)pos(?\u003d\\s|$)",
+            "replacement": "%fuji:pos%"
+          },
+          {
+            "regex": "((https?)://[^\\s/$.?#].\\S*)",
+            "replacement": "\u003cunderline\u003e\u003cblue\u003e\u003chover:show_text:\u0027$1\u0027\u003e\u003cclick:open_url:\u0027$1\u0027\u003e$1\u003c/click\u003e\u003c/hover\u003e\u003c/blue\u003e\u003c/underline\u003e"
+          }
+        ]
+      },
+      "mention_player": {
+        "MentionPlayer@class-documentation": "If you insert `Steve` in chat message, then the player named `Steve` will get audio mention.\n",
+        "sound@field-documentation": "You can query all the `sound identifier` using `/playsound ...` command.",
+        "sound": "entity.experience_orb.pickup",
+        "volume": 100.0,
+        "pitch": 1.0,
+        "repeat_count@field-documentation": "The sound repeat count.",
+        "repeat_count": 3,
+        "interval_ms@field-documentation": "The interval between each repeat.",
+        "interval_ms": 1000
+      },
+      "display": {
+        "Display@class-documentation": "You can insert `item`, `inv` and `ender` in message to `display` something with other players.\n",
+        "expiration_duration_s@field-documentation": "For each display data, how long should we save in the memory.\nNote that if a player shares its inventory items, then fuji will save a copy of his inventory data in the memory.\n",
+        "expiration_duration_s": 3600
+      },
+      "history": {
+        "History@class-documentation": "New joined players can see the historical chat messages.\n",
+        "buffer_size@field-documentation": "How many chat messages should we save, so that we can send for a new-joined player.",
+        "buffer_size": 50
+      }
+    },
+    "placeholder": {
+      "Placeholder@class-documentation": "This module provides some extra `placeholder`.\n\nExtra placeholder:\n- %fuji:player_mined%\n- %fuji:server_mined%\n- %fuji:player_placed%\n- %fuji:server_placed%\n- %fuji:player_killed%\n- %fuji:server_killed%\n- %fuji:player_moved%\n- %fuji:server_moved%\n- %fuji:player_playtime%\n- %fuji:server_playtime%\n- %fuji:health_bar% -\u003e shows the health bar of the player\n- %fuji:rotate hello% -\u003e rotate the \"hello\" string each time.\n- %fuji:has_permission \u003cpermission\u003e% -\u003e check luckperms permission\n- %fuji:get_meta \u003cmeta\u003e% -\u003e get luckperms meta\n- %fuji:random_player% -\u003e get a random player from online players\n- %fuji:random \u003cmin\u003e \u003cmax\u003e% -\u003e get a random number\n- %fuji:escape \u003cplaceholer-name\u003e% -\u003e escape a placeholder.\n  You can use multi-level escape in a convenient way: `%fuji:escape player:name%` \u003d `%fuji:escape player:name 1`\n\nTips:\n- You can also use [the default available placeholders](https://placeholders.pb4.eu/user/default-placeholders/)\n  in anywhere. (Yeah, you can use `placeholder` in the `en_us.json` language file, it works)\n- There are some mods also provides extra placeholders, see: [other mods that provides extra placeholders](https://placeholders.pb4.eu/user/mod-placeholders/)\n\n",
+      "enable": false
+    },
+    "motd": {
+      "MOTD@class-documentation": "This module customs your MOTD in server-list.\n",
+      "enable": false,
+      "list@field-documentation": "Fuji will `randomly` pick a motd each time the player refresh server list.\n\nTips:\n- You may need to enable `placeholder` to support some placeholders.\n",
+      "list@skip-walk": "list type",
+      "list": [
+        "\u003cgradient:#FF66B2:#FFB5CC\u003ePure Survival %server:version% / Up %server:uptime% ❤ Discord Group XXX\u003c/gradient\u003e\u003cnewline\u003e\u003cgradient:#99CCFF:#BBDFFF\u003e%fuji:server_playtime%🔥 %fuji:server_mined%⛏ %fuji:server_placed%🔳 %fuji:server_killed%🗡 %fuji:server_moved%🌍"
+      ],
+      "icon": {
+        "enable": true
+      }
+    },
+    "tab_list": {
+      "TabList@class-documentation": "This module provides tab-list custom.\n\n",
+      "enable": false,
+      "update_cron": "* * * ? * *",
+      "style": {
+        "header@skip-walk": "list type",
+        "header": [
+          "\u003c#FFA1F5\u003ePlayerList\u003cnewline\u003e------%server:online%/%server:max_players%------"
+        ],
+        "body@skip-walk": "list type",
+        "body": [
+          "\u003crainbow\u003e%player:displayname_visual%"
+        ],
+        "footer@skip-walk": "list type",
+        "footer": [
+          "\u003c#FFA1F5\u003e-----------------\u003cnewline\u003eTPS: %server:tps_colored% PING: %player:ping_colored%\u003cnewline\u003e\u003crainbow\u003eMemory: %server:used_ram%/%server:max_ram% MB\u003cnewline\u003e%fuji:rotate Welcome to the server. %",
+          "\u003c#FFA1F5\u003e-----------------\u003cnewline\u003e\u003crainbow\u003eThis is another one"
+        ]
+      },
+      "sort": {
+        "Sort@class-documentation": "If enable this moudle, the `player names` in `tab list` will be sorted by `weight`.\n\nYou can set sort `weight` for a group using `/lp group default meta set fuji.tab_list.sort.weight 1` to set weight to 1.\nYou can set sort `weight` for a player using `/lp user Steve meta set fuji.tab_list.sort.weight 2`\n\nThe default weight is 0, the range of weight is [0, 675], which means you can set at most 676 sort groups.\n\nIssue:\n- The `tab list` sort method is client-side decided. So the workaround is to send dummy-player entry to the client-side, and hide the real entry in client-side\u0027s tablist.\n  In this case, the client-side will find that, all `command target selector` will display the dummy-entry.\n  And you can see the dummy-entry in client-side\u0027s `Player Reporting` UI.\n- After you set a new `weight` for a player, the `tab list` will temporary dupe the entry. (Re-connect the server to sovle this)\n\nNote:\n- The dummy-entry is just an entry listed in `tab list`, when the client ask the server tab list, the server lie with the dummy-entry list.\n  There is not a real player entity in the server side, so no extra performance problem.\n\n",
+        "enable": false,
+        "sync_cron": "* * * ? * *"
+      },
+      "faker": {
+        "enable": false,
+        "ping": {
+          "min_ping": 15,
+          "max_ping": 35
+        }
+      }
+    },
+    "tpa": {
+      "Tpa@class-documentation": "This module provides `/tpa`, `/tpahere`, `/tpaacept` and `/tpadeny` commands.\n",
+      "enable": false,
+      "timeout@field-documentation": "Tpa request expiration duration. unit is second",
+      "timeout": 300
+    },
+    "back": {
+      "Back@class-documentation": "This module provides `/back` command.\n",
+      "enable": false,
+      "ignore_distance@field-documentation": "If the player\u0027s teleportation destination is close enough, we ignore this telepotation.",
+      "ignore_distance": 32.0
+    },
+    "home": {
+      "Home@class-documentation": "This module provides `/home` command.\n\nMeta:\n- Integer `fuji.home.home_limit` # The home number per player limit.\n",
+      "enable": false
+    },
+    "pvp": {
+      "Pvp@class-documentation": "This module provides `/pvp` command.\n",
+      "enable": false
+    },
+    "afk": {
+      "Afk@class-documentation": "This module provides afk detection.\n\nIf a player is idle long enough, he will be marked as afk state.\nA afk player will display in `tab list`.\n\nA player can issue `/afk` command to afk manually.\n\nNote:\n- There is no protect for a `afk player`\n\n",
+      "enable": false,
+      "format@field-documentation": "The tab-name format when a player is afk",
+      "format": "\u003cgray\u003e[AFK] %player:displayname_visual%",
+      "afk_checker@field-documentation": "The afk checker is a timer to check and mark the player\u0027s recently active time.",
+      "afk_checker": {
+        "cron@field-documentation": "The cron to define how the afk_checker is triggered.",
+        "cron": "0 0/5 * ? * *",
+        "kick_player@field-documentation": "Should we kick a player if he is afk ?",
+        "kick_player": false
+      }
+    },
+    "rtp": {
+      "Rtp@class-documentation": "Command: /rtp\n\nFeature:\n- Per dimension configurable.\n- Ignore flulid blocks (water, lava...).\n- Ignore powered snow\n\nNote:\n- It\u0027s highly recommended to pre-gen the world chunks. To gen a new chunk during rtp rquires about 2~10 seconds.\n  If a chunk is pre-gen, then it will be fast.\n- If you are using rtp in the_end, and the chunks are not generated, then it will be very very slow.\n  If it\u0027s so, you can adjust the range of the_end to a small number.\n\n",
+      "enable": false,
+      "setup": {
+        "Setup@class-documentation": "Teleport setup per dimension. Dimensions that are not in the list will be disabled to rtp.\n",
+        "dimension@skip-walk": "list type",
+        "dimension": [
+          {
+            "dimension": "minecraft:overworld",
+            "centerX": 0,
+            "centerZ": 0,
+            "circle": false,
+            "minRange": 1000,
+            "maxRange": 5000,
+            "minY": -64,
+            "maxY": 320,
+            "maxTryTimes": 16
+          },
+          {
+            "dimension": "minecraft:the_nether",
+            "centerX": 0,
+            "centerZ": 0,
+            "circle": false,
+            "minRange": 1000,
+            "maxRange": 5000,
+            "minY": 0,
+            "maxY": 128,
+            "maxTryTimes": 16
+          },
+          {
+            "dimension": "minecraft:the_end",
+            "centerX": 0,
+            "centerZ": 0,
+            "circle": false,
+            "minRange": 1000,
+            "maxRange": 5000,
+            "minY": 0,
+            "maxY": 256,
+            "maxTryTimes": 16
+          },
+          {
+            "dimension": "fuji:overworld",
+            "centerX": 0,
+            "centerZ": 0,
+            "circle": false,
+            "minRange": 1000,
+            "maxRange": 5000,
+            "minY": -64,
+            "maxY": 320,
+            "maxTryTimes": 16
+          },
+          {
+            "dimension": "fuji:the_nether",
+            "centerX": 0,
+            "centerZ": 0,
+            "circle": false,
+            "minRange": 1000,
+            "maxRange": 5000,
+            "minY": 0,
+            "maxY": 128,
+            "maxTryTimes": 16
+          },
+          {
+            "dimension": "fuji:the_end",
+            "centerX": 0,
+            "centerZ": 0,
+            "circle": false,
+            "minRange": 0,
+            "maxRange": 48,
+            "minY": 0,
+            "maxY": 256,
+            "maxTryTimes": 16
+          }
+        ]
+      }
+    },
+    "works": {
+      "Works@class-documentation": "This module provides `/works` command.\n\nA `work` means a project (a building, a red-stone device ...) that crafted by a player.\n\n`work` types:\n- `Non-production work`: the project don\u0027t produce any resource (e.g. bone, string, coal).\n- `Production work`: the project produce some resource.\n     For a production-work, fuji provides the `production sample` to count the `hopper` and `minecart-hopper`\n\nNote:\n- You can use the `production counter` provided by `production work` to sample the output.\n- This module works with `carpet-fabric`\u0027s `hopper counter`. You can use both of them at the same time.\n- The hopper counter provided by this module will not `destroy the item`.\n\n",
+      "enable": false,
+      "sample_time_ms@field-documentation": "For a production-work, how long should we sample it ?",
+      "sample_time_ms": 3600000,
+      "sample_distance_limit@field-documentation": "For a production-work, how large the radius should we considered as the work\u0027s production",
+      "sample_distance_limit": 512,
+      "sample_counter_top_n@field-documentation": "For a production-work, we only display the topN output items",
+      "sample_counter_top_n": 20
+    },
+    "deathlog": {
+      "DeathLog@class-documentation": "This module provides `/deathlog` command.\n\nLog player\u0027s inventory when he die, so that we can restore his inventory later.\n\nUsage:\n- If you want to query the death logs for player `Steve`: `/deathlog view Steve`\n- If you want to restore **the death log indexed 0 from `Steve`** for player `Steve`: `/deathlog restore Steve 0 Steve`\n\n",
+      "enable": false
+    },
+    "functional": {
+      "Functional@class-documentation": "This module provides commands to open `remote functional blocks`.\n\nFunctional blocks:\n- /workbench\n- /enchantment\n- /grindstone\n- /stonecutter\n- /anvil\n- /cartography\n- /enderchest\n- /smithing\n- /loom\n\n",
+      "enable": false,
+      "workbench": {
+        "Workbench@class-documentation": "This module provides `/workbench` command.",
+        "enable": true
+      },
+      "enchantment": {
+        "Enchantment@class-documentation": "This module provides `/enchantment` command.",
+        "enable": true,
+        "override_power@field-documentation": "Should we override the power of proviers for the opened enchant table?",
+        "override_power": {
+          "enable": true,
+          "power_provider_amount@field-documentation": "How many power providers for the opened enchant table.\nFor a max level of enchant table, it requires 15 power providers.",
+          "power_provider_amount": 15
+        }
+      },
+      "grindstone": {
+        "GrindStone@class-documentation": "This module provides `/grindstone` command.",
+        "enable": true
+      },
+      "stonecutter": {
+        "StoneCutter@class-documentation": "This module provides `/stonecutter` command.",
+        "enable": true
+      },
+      "anvil": {
+        "Anvil@class-documentation": "This module provides `/anvil` command.",
+        "enable": true
+      },
+      "cartography": {
+        "Cartography@class-documentation": "This module provides `/cartography` command.",
+        "enable": true
+      },
+      "enderchest": {
+        "EnderChest@class-documentation": "This module provides `/enderchest` command.",
+        "enable": true
+      },
+      "smithing": {
+        "Smithing@class-documentation": "This module provides `/smithing` command.",
+        "enable": true
+      },
+      "loom": {
+        "Loom@class-documentation": "This module provides `/loom` command.",
+        "enable": true
+      }
+    },
+    "system_message": {
+      "SystemMessage@class-documentation": "This module allows you to custom every system-message defined by mojang in `./assets/minecraft/lang/en_us.json`\n\nThe mojang offical en_us.json file may looks like: [en_us.json for minecraft 1.21](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json)\n\nThe system messages including:\n- Player join and leave server message\n- Player advancement message\n- Player death message\n- Player command feedback\n- Player white-list message\n- ... (and more other system messages)\n\nNote:\n- Some messages in `en_us.json` are only used in the client-side, so you may more interested in keys that start with `multiplayer.`\n\n",
+      "enable": false,
+      "key2value@field-documentation": "The language keys to modify.",
+      "key2value@skip-walk": "map type",
+      "key2value": {
+        "multiplayer.player.left": "\u003cdark_gray\u003e%s leeeeeeeeft the game",
+        "multiplayer.disconnect.server_shutdown": "Server closeeeeeeeed",
+        "multiplayer.player.joined": "\u003crainbow\u003e+ %s",
+        "multiplayer.disconnect.not_whitelisted": "\u003crainbow\u003ePlease apply a whitelist first!",
+        "death.attack.explosion.player": "\u003crainbow\u003e%1$s booooooom because of %2$s",
+        "commands.seed.success": "\u003crainbow\u003e Seeeeeeeeeeed: %s"
+      }
+    },
+    "command_scheduler": {
+      "CommandScheduler@class-documentation": "This module provides scheduler for auto-run jobs.\n\nYou can add schedule jobs by `cron expression`, set the random command-list to be executed.\n\nCommand:\n- /scheduler\n\n",
+      "enable": false
+    },
+    "command_permission": {
+      "CommandPermission@class-documentation": "\nBackground:\n  The vanilla minecraft use a command system called `brigadier`.\n  All the commands are `registered`, `parsed` and `executed` by `brigadier`.\n\n  In this system, all commands are build into a tree strucutre.\n\n  For example, like the command `/gamemode creative Steve` is composed by 3 `command node`:\n  - `literal command node` -\u003e \"gamemode\"\n  - `argument command node` -\u003e a valid gamemode\n  - `argument command node` -\u003e a valid player\n\n  And the `command node path` stands the `tree node path`.\n  For `/gamemode creative Steve`, the path is [\"gamemode\", \"gamemode\", \"target\"].\n\n  You can query a command path using `/lp group default permission set fuji.permission...` way.\n\n  Also, each `command node` has its `requirement`, which is a condition to check if the `command user` can use the `command node`.\n\nThis module can `override` the `requirement` of a `command node` into a `permission` with prefix `fuji.permission.\u003ccommand_node_path\u003e`.\n\nSee [permission](https://github.com/sakurawald/fuji-fabric/wiki/Permission)\n",
+      "enable": false
+    },
+    "command_rewrite": {
+      "CommandRewrite@class-documentation": "This module provides command rewrite, so that you can use `regex language` to rewrite the `command line` a player issued.\n",
+      "enable": false,
+      "regex@skip-walk": "list type",
+      "regex": [
+        {
+          "regex": "home",
+          "replacement": "home tp default"
+        }
+      ]
+    },
+    "command_alias": {
+      "CommandAlias@class-documentation": "This module provides command alias.\n\nAn alias means we redirect a command-node into another command-node.\nThe requirement of comamnd-node is extended.\n\nThe format is: `source command node path` and `destination command node path`\n\n",
+      "enable": false,
+      "alias@skip-walk": "list type",
+      "alias": [
+        {
+          "from": [
+            "r"
+          ],
+          "to": [
+            "reply"
+          ]
+        },
+        {
+          "from": [
+            "i",
+            "want",
+            "to",
+            "modify",
+            "chat"
+          ],
+          "to": [
+            "chat",
+            "format"
+          ]
+        }
+      ]
+    },
+    "command_interactive": {
+      "CommandInteractive@class-documentation": "This module allows you to write commands in `sign block`.\n\nExample 1\n```\n/say hi %player:name%\nline 2 empty\nline 3 empty\nline 4 epmty\n```\n\nExample 2\n```\nprefix /say first\n/say the second\n/say hi %player:name%\n/say the last command\n```\n\nExample 3\n```\nprefix /say this is\nthe first /say and the\nsecond\nline 4 empty\n```\n\nNote:\n- You need to press `shift + right click` to edit an `interactive sign`\n- The command is executed as `the player in the console`. (Not executed as the console)\n\n",
+      "enable": false
+    },
+    "command_warmup": {
+      "CommandWarmup@class-documentation": "This module provides `warmup` for `command usage`.\n\nNote:\n- `command warmup` is before `command usage`, while `command cooldown` is after `command usage`.\n",
+      "enable": false,
+      "regex2ms@field-documentation": "See `command_cooldown module`",
+      "regex2ms@skip-walk": "map type",
+      "regex2ms": {
+        "back": 3000
+      }
+    },
+    "command_cooldown": {
+      "CommandCooldown@class-documentation": "This module provides a cooldown for command usage.\n\nUse-case: use this module to avoid some heavy cost commands.\n",
+      "enable": false,
+      "regex2ms@field-documentation": "Use `regex language` to define issued command cooldown.\n\nNote:\n- For each player, each command has its cooldown.\n- You may want to use some editor for `regex language`.\n    See regex editor https://regexr.com/\n    See regex editor https://regex101.com/\n",
+      "regex2ms@skip-walk": "map type",
+      "regex2ms": {
+        "download\\s*": 120000,
+        "rw tp (overworld|the_nether|the_end)": 120000,
+        "chunks\\s*": 60000
+      }
+    },
+    "command_toolbox": {
+      "CommandToolbox@class-documentation": "This module provies some `simple` commands.\nWe said a `command` is `simple` since its puporse is not big enough to be a standalone `facility`.\n",
+      "enable": false,
+      "bed": {
+        "Bed@class-documentation": "This module provides `/bed` command, which teleports the player to his bed.",
+        "enable": true
+      },
+      "extinguish": {
+        "Extinguish@class-documentation": "This module provides `/extinguish` command.",
+        "enable": true
+      },
+      "feed": {
+        "Feed@class-documentation": "This module provides `/feed` command.",
+        "enable": true
+      },
+      "fly": {
+        "Fly@class-documentation": "This module provides `/fly` command.",
+        "enable": true
+      },
+      "god": {
+        "God@class-documentation": "This module provides `/god` command.",
+        "enable": true
+      },
+      "hat": {
+        "Hat@class-documentation": "This module provides `/hat` command.",
+        "enable": true
+      },
+      "sit": {
+        "Sit@class-documentation": "This module provides `/sit` command, and the ability to sit by right-click any chair.\n",
+        "enable": false,
+        "allow_right_click_sit": true,
+        "max_distance_to_sit": -1,
+        "must_be_stairs": true,
+        "required_empty_hand": false,
+        "allow_sneaking": false,
+        "no_opaque_block_above": false
+      },
+      "heal": {
+        "Heal@class-documentation": "This module provides `/heal` command.",
+        "enable": true
+      },
+      "lore": {
+        "Lore@class-documentation": "Allows you to custom lore in your hand.\n\nCommand: /lore\n\nExample 1: `/lore set \u003crainbow\u003ethe first line\u003cnewline\u003e\u003cbold\u003e\u003cgreen\u003ethe second`\n\n\n\n",
+        "enable": true
+      },
+      "more": {
+        "More@class-documentation": "This module provides `/more` command.",
+        "enable": true
+      },
+      "ping": {
+        "Ping@class-documentation": "This module provides `/ping` command.",
+        "enable": true
+      },
+      "realname": {
+        "Realname@class-documentation": "This module provides `/realname` command.",
+        "enable": true
+      },
+      "nickname": {
+        "Nickname@class-documentation": "This module provides `/nickname` command.\n\nTips:\n- You can query real name using `realname module`\n- To show the `nickname`, you need to use `%player:displayname%` or `%player:displayname_visual%` placeholders.\n\n",
+        "enable": false
+      },
+      "repair": {
+        "Repair@class-documentation": "This module provides `/repair` command.",
+        "enable": true
+      },
+      "reply": {
+        "Reply@class-documentation": "This module provides `/reply` command, which replys the recent player who `/msg` you",
+        "enable": true
+      },
+      "seen": {
+        "Seen@class-documentation": "This module provides `/seen` command.",
+        "enable": true
+      },
+      "suicide": {
+        "Suicide@class-documentation": "This module provides `/suicide` command.",
+        "enable": true
+      },
+      "top": {
+        "Top@class-documentation": "This module provides `/top` command.\n\nGo up to the ground conveniently !\n",
+        "enable": true
+      },
+      "send_message": {
+        "SendMessage@class-documentation": "This module provides `/sendmessage` command.\n",
+        "enable": true
+      },
+      "send_broadcast": {
+        "SendBroadcast@class-documentation": "This module provides `/sendbroadcast` command.\n",
+        "enable": true
+      },
+      "send_actionbar": {
+        "SendActionBar@class-documentation": "This module provides `/sendactionbar` command.\n",
+        "enable": true
+      },
+      "trashcan": {
+        "TrashCan@class-documentation": "Command: /trashcan",
+        "enable": false
+      }
+    },
+    "command_spy": {
+      "CommandSpy@class-documentation": "log command issue into the console.",
+      "enable": false
+    },
+    "command_event": {
+      "CommandEvent@class-documentation": "This module allows the `server` to execute commands after an `event` occurs.\n\nExample 1:\nLet\u0027s say you want to send broadcast and set random spawnpoint of a newbie player.\nYou can write the command list in player first join event\n```\n\"on_player_first_joined\": {\n  \"command_list\": [\n    \"sendbroadcast \u003clight_purple\u003eWelcome new player %player:name% to join us!\",\n    \"execute as %player:name% run rtp\",\n    \"delay 10 spawnpoint %player:name%\"\n  ]\n},\n```\n\nNote:\n- You can use placeholders provided by `placeholder module`.\n\n",
+      "enable": false,
+      "event": {
+        "on_player_death": {
+          "command_list@skip-walk": "list type",
+          "command_list": [
+            "sendmessage %player:name% you just die."
+          ]
+        },
+        "after_player_break_block": {
+          "command_list@skip-walk": "list type",
+          "command_list": [
+            "sendmessage %player:name% you just break a block.",
+            "experience add %player:name% %fuji:random 2 8%"
+          ]
+        },
+        "after_player_place_block": {
+          "command_list@skip-walk": "list type",
+          "command_list": [
+            "sendmessage %player:name% you just place a block."
+          ]
+        },
+        "after_player_respawn": {
+          "command_list@skip-walk": "list type",
+          "command_list": [
+            "give %player:name% minecraft:apple 8"
+          ]
+        },
+        "after_player_change_world": {
+          "command_list@skip-walk": "list type",
+          "command_list": [
+            "sendmessage %player:name% You are in %world:id% now!"
+          ]
+        },
+        "on_player_first_joined": {
+          "command_list@skip-walk": "list type",
+          "command_list": [
+            "sendbroadcast \u003crainbow\u003ewelcome new player %player:name% to join us!"
+          ]
+        },
+        "on_player_joined": {
+          "command_list@skip-walk": "list type",
+          "command_list": [
+            "sendmessage %player:name% welcome to the server."
+          ]
+        },
+        "on_player_left": {
+          "command_list@skip-walk": "list type",
+          "command_list": [
+            "sendbroadcast %player:name% left the server."
+          ]
+        }
+      }
+    },
+    "world": {
+      "World@class-documentation": "This module allows you to create extra `dimension` of a specific `dimension type`.\n\nCommand: /world\n\nExample 1\nTo create another the_nether world: `/world create my_nether minecraft:the_nether`\n  - This will create anohter `dimension` named `fuji:my_nether`, whose `dimension type` is `minecraft:the_nether`\n\nExample 2\nDelete the extra dimension: `/world delete fuji:my_nether`\n\nExample 3\nReset the extra dimension with random seed: `/world reset fuji:my_nether`\n\nTips:\n- The `/world tp` command use the `setup` list defined by `rtp module`.\n- If you want to run `/world reset ...` command automatically, just use `command scheduler module`\n\nNote:\n- In vanilla minecraft, 1 world contains 3 dimensions (minecraft:overworld, minecraft:the_nether, minecraft:the_end)\n  You can see the `dimension` of a `world` in `world/level.dat` file.\n- `dimension type` is used to create `dimension`, there are 4 `dimension type` in vanilla minecraft: `minecraft:overworld`, `minecraft:overworld_caves`, `minecraft:the_nether` and `minecraft:the_end`\n- In order to create extra dimensions of a `dimension type`, you need to at least exist one dimension of that dimension type.\n- Instead of writing data into the file `world/level.dat`, fuji will load the extra dimensions in game dynamically.\n- The file `server.properties` is used for the default `world properties` of extra dimensions\n\n",
+      "enable": false,
+      "blacklist": {
+        "Blacklist@class-documentation": "The dimensions in the `blacklist` will not be operated by this module.\n\nUse `blacklist` to avoid mis-operation.\n",
+        "dimension_list@skip-walk": "list type",
+        "dimension_list": [
+          "minecraft:overworld",
+          "minecraft:the_nether",
+          "minecraft:the_end"
+        ]
+      }
+    },
+    "teleport_warmup": {
+      "TeleportWarmup@class-documentation": "This module adds a warmup cooldown before player-teleporatation.\n\nThe teleportation will be cancelled if:\n1. the player runs too far.\n2. the player gets damage.\n3. the player is in combat.\n",
+      "enable": false,
+      "warmup_second@field-documentation": "The second to wait before the teleportation.",
+      "warmup_second": 3,
+      "interrupt_distance@field-documentation": "How far should we cancel the teleportation.",
+      "interrupt_distance": 1.0,
+      "dimension": {
+        "Dimension@class-documentation": "Only allowed in the following dimensions.\n\nNote:\n  - Some other mods will add extra `dimension` (like, the mod `the-bumblezone-fabric`). Their dimension portal will work in a different way, so `teleport warmup module` may not compatibility with these mods.\n\n    In the default options, we only allow teleport warmup works in the `vanilla miencraft` dimensions.\n\n",
+        "list@skip-walk": "set type",
+        "list": [
+          "minecraft:overworld",
+          "minecraft:the_nether",
+          "minecraft:the_end"
+        ]
+      }
+    },
+    "top_chunks": {
+      "TopChunks@class-documentation": "This module provides the `/chunks` command, which shows the `top laggy chunks` in the server.\n\nThe output is a score list, each score means a chunk, and how laggy the chunk is. (Large score means more laggy)\n",
+      "enable": false,
+      "top": {
+        "Top@class-documentation": "The `top chunks` to show in `/chunks` command",
+        "rows": 10,
+        "columns": 10
+      },
+      "nearest_distance@field-documentation": "For a chunk, how much the radius used to search `the nearest player` around the chunk.",
+      "nearest_distance": 128,
+      "hide_location@field-documentation": "Should we hide the chunk-position for a laggy-chunk?\n\nHide chunk location to avoid grief or privacy purpose.\n",
+      "hide_location": true,
+      "type2score@field-documentation": "The dict to define how laggy a type(entity/entity_block) should be.\n\nFor example:\n`this.put(\"entity.minecraft.zombie\", 4);` means there are 15 zombies inside a chunk,\nthen the chunk gets score 15 * 4 \u003d 60\n\nAny other types not inside the dict used the score defined for type `default`\n",
+      "type2score@skip-walk": "map type",
+      "type2score": {
+        "entity.minecraft.armor_stand": 10,
+        "block.minecraft.jukebox": 35,
+        "block.minecraft.beehive": 15,
+        "entity.minecraft.falling_block": 10,
+        "entity.minecraft.item": 10,
+        "block.minecraft.beacon": 35,
+        "entity.minecraft.zoglin": 8,
+        "entity.minecraft.vindicator": 20,
+        "entity.minecraft.villager": 25,
+        "entity.minecraft.bee": 15,
+        "block.minecraft.mob_spawner": 100,
+        "entity.minecraft.endermite": 5,
+        "entity.minecraft.chest_boat": 5,
+        "block.minecraft.conduit": 40,
+        "entity.minecraft.cow": 3,
+        "block.minecraft.piston": 10,
+        "block.minecraft.comparator": 5,
+        "entity.minecraft.creeper": 3,
+        "entity.minecraft.item_frame": 3,
+        "entity.minecraft.skeleton": 2,
+        "entity.minecraft.cat": 8,
+        "entity.minecraft.glow_item_frame": 3,
+        "entity.minecraft.player": 15,
+        "block.minecraft.trapped_chest": 2,
+        "entity.minecraft.zombie": 4,
+        "block.minecraft.chest": 1,
+        "block.minecraft.dispenser": 10,
+        "block.minecraft.furnace": 3,
+        "entity.minecraft.zombified_piglin": 5,
+        "entity.minecraft.ravager": 80,
+        "entity.minecraft.panda": 5,
+        "entity.minecraft.tnt": 70,
+        "entity.minecraft.chicken": 3,
+        "entity.minecraft.piglin": 2,
+        "entity.minecraft.spider": 2,
+        "default": 1,
+        "entity.minecraft.evoker": 20,
+        "entity.minecraft.enderman": 4,
+        "entity.minecraft.boat": 5,
+        "block.minecraft.smoker": 3,
+        "entity.minecraft.hopper_minecart": 20,
+        "block.minecraft.hopper": 8,
+        "entity.minecraft.pillager": 20,
+        "entity.minecraft.mooshroom": 3,
+        "entity.minecraft.zombie_villager": 8,
+        "entity.minecraft.wither": 55,
+        "block.minecraft.daylight_detector": 25,
+        "block.minecraft.blast_furnace": 4,
+        "entity.minecraft.guardian": 6,
+        "block.minecraft.dropper": 10,
+        "entity.minecraft.drowned": 2,
+        "entity.minecraft.sheep": 5,
+        "block.minecraft.barrel": 1,
+        "entity.minecraft.vex": 20,
+        "entity.minecraft.experience_orb": 3,
+        "entity.minecraft.wolf": 8
+      }
+    },
+    "skin": {
+      "Skin@class-documentation": "This module provides player skin management.\n",
+      "enable": false,
+      "default_skin@field-documentation": "The `default skin` used for player who has no skin set.",
+      "default_skin@skip-walk": "mojang type",
+      "default_skin": {
+        "name": "textures",
+        "value": "eyJ0aW1lc3RhbXAiOjE1ODYzMjc4ODA1NjYsInByb2ZpbGVJZCI6ImI3MzY3YzA2MjYxYzRlYjBiN2Y3OGY3YzUxNzBiNzQ4IiwicHJvZmlsZU5hbWUiOiJFbXB0eUlyb255Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NWZmZjI1ZDY2NzIwNmYyZTQ2ZDQ0MmNmMzU4YjNmMWVjMzYxMzgzOTE3NTFiYTZlZGY5NjVmZmM4M2I4NjAzIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0\u003d",
+        "signature": "PoUf4TsNx6SVHTWZJ6Iwk3acWyiDk84VeKBVcOeqimaSBAGYKfeuXRTFV8c9IBE9cjsRAVaTGC/mwRfHlcD/rmxeDDOkhsFVidr8UL+91afIO8d+EnyoBghmnbZonqpcjCv+nkxQ5SP93qTDelD3jd8xF1FAU97BBvrx0yK+QNn5rPg2RUGGoUZUg75KlEJds1dNftpHc8IyAHz/FQIywlkohu26ghOqFStjok4WPHD3ok0z7Kwcjk7u58PYf67TkEGnGbmxTUDlNbLmxUqjxCr4NshS+e3y3jRfJN0nP82dbYh/NP2Fx8m7pSMsQtm/Ta2MN7JC0Pm2yvZB/APNoNHVSZZ2SOITbPF/yAkIdHrk+ieCKqDbeuc8TFs2n+6FktYdwPXcqrK266CzlSTPycVZQeyrgrOI+fqU1HwCz+MgdlcsAdAoyuFlFPaVqDesI46YPsSJzA3C3CNhjvuebOn357U9Po82eSFAPYbtBPVNjiNgiqn5l+1x8ZVHImwpGv/toa5/fUyfMmlxijwG/C9gQ4mE+buutMn9nfE1y/AisU/2DWeFBESw3eRAICcmVVi875N8kT+Wja8WsbpDCw+pV2wZC3x3nEdOceAdXtDEb0oy3bQPW3TSZ+Wnp68qwSxjI/aDosqVuyyqqlm+w/irUmNHGL+t7g/kD932g0Q\u003d"
+      },
+      "random_skins@field-documentation": "Random skin for fake-player, if you enable the local skin for fake-player. See: FakePlayerManagerModule",
+      "random_skins@skip-walk": "list type",
+      "random_skins": [
+        {
+          "name": "textures",
+          "value": "eyJ0aW1lc3RhbXAiOjE1ODYzMjc4ODA1NjYsInByb2ZpbGVJZCI6ImI3MzY3YzA2MjYxYzRlYjBiN2Y3OGY3YzUxNzBiNzQ4IiwicHJvZmlsZU5hbWUiOiJFbXB0eUlyb255Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NWZmZjI1ZDY2NzIwNmYyZTQ2ZDQ0MmNmMzU4YjNmMWVjMzYxMzgzOTE3NTFiYTZlZGY5NjVmZmM4M2I4NjAzIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0\u003d",
+          "signature": "PoUf4TsNx6SVHTWZJ6Iwk3acWyiDk84VeKBVcOeqimaSBAGYKfeuXRTFV8c9IBE9cjsRAVaTGC/mwRfHlcD/rmxeDDOkhsFVidr8UL+91afIO8d+EnyoBghmnbZonqpcjCv+nkxQ5SP93qTDelD3jd8xF1FAU97BBvrx0yK+QNn5rPg2RUGGoUZUg75KlEJds1dNftpHc8IyAHz/FQIywlkohu26ghOqFStjok4WPHD3ok0z7Kwcjk7u58PYf67TkEGnGbmxTUDlNbLmxUqjxCr4NshS+e3y3jRfJN0nP82dbYh/NP2Fx8m7pSMsQtm/Ta2MN7JC0Pm2yvZB/APNoNHVSZZ2SOITbPF/yAkIdHrk+ieCKqDbeuc8TFs2n+6FktYdwPXcqrK266CzlSTPycVZQeyrgrOI+fqU1HwCz+MgdlcsAdAoyuFlFPaVqDesI46YPsSJzA3C3CNhjvuebOn357U9Po82eSFAPYbtBPVNjiNgiqn5l+1x8ZVHImwpGv/toa5/fUyfMmlxijwG/C9gQ4mE+buutMn9nfE1y/AisU/2DWeFBESw3eRAICcmVVi875N8kT+Wja8WsbpDCw+pV2wZC3x3nEdOceAdXtDEb0oy3bQPW3TSZ+Wnp68qwSxjI/aDosqVuyyqqlm+w/irUmNHGL+t7g/kD932g0Q\u003d"
+        },
+        {
+          "name": "textures",
+          "value": "ewogICJ0aW1lc3RhbXAiIDogMTYyMDIyMDc4MTQyNCwKICAicHJvZmlsZUlkIiA6ICJiYjdjY2E3MTA0MzQ0NDEyOGQzMDg5ZTEzYmRmYWI1OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJsYXVyZW5jaW8zMDMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjVmMTcyMGM3ODBhNzk1OGI0MWYxNTNlNTA2OWRiNjg2MWJkMjgxYmU0MzJlN2JjNzk0MTE0YTdmNGVjNTJmZCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+          "signature": "olnQih89nZxKFe0UzWiXU8+wlndGBClUqXxAabwEm6j15SZH9ue7Xd2OM2kRKBiHoqbT+2TSg4xG7cBeAeapVN4vpRP5NPujERl/JI41jYNhMb+DmskreS59fh0QfZPAxOpj/rmmAJVfNN1QblxRM3wlMGaEgS5TH9HfeehgLrBaaDM8/JAgnas4Yh6L0uRoNebjXHrhqgguVBMF3xsWpvpAPCzQCYX2vjCCF3WtOEy7EEUF4u5Lo4teQhr9yfnYGBc/ktE4I0MByqTaKrLqvF45n4jOShPP0RcmLh9JpOXyrScRuaUDhQ8bd8xhkWEb94HMzwznvDLNh1/nbNybCMb5GydYf51hJVfqjU5TMWID71F8FTTBJrCZDBRESFIP+QZ3czYP+urgzmfLgDmcoPIukMaHWLU6qFpTF0QazAgF4u5Fe4J6QEZSyZz0B2kqQG3vN1dXxLgHItjQbEeceChNYNjuZFOTleXzpYkg5/4Zqy6Oek3bMscTYY7IPBV56WiO8eGw5JYMfyDeM3iyh4ZxLEC3HDRtOTBHo7WxWPR/AUOU9HP9CdmKQbGThGAUuqlqRJzbg5XNRvKIcnngI329VZV5RmAnt+G5Vfy6uqBagpMQZ3720PXPG6H5q4SBuXmHt1ccKgJvQv9lTh20EymuIALTnCodr8qDbnRfdrI\u003d"
+        },
+        {
+          "name": "textures",
+          "value": "ewogICJ0aW1lc3RhbXAiIDogMTYzODY4MjMwMjQ3MSwKICAicHJvZmlsZUlkIiA6ICI0ZjU2ZTg2ODk2OGU0ZWEwYmNjM2M2NzRlNzQ3ODdjOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJDVUNGTDE1IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE0YjRlODI2OTJiOWRjYmY2YzEyOTJkNjJiNzMxN2MxMjRjNGMzOTQ2Y2FiMjFlY2E4NDJiNDJlNzBmMGMwMjIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ\u003d\u003d",
+          "signature": "renIrkVFQUor3+5AeDYOcGtUnUpdk9/i5ANWFGCBTSVZjeKQ/t5xDEe9kqwsWawR/55N2+1Db2c7lIpHpJ4cGqtG7BzTm+TZNUgSOu0rG27DwxheiuGbYSMm/lQSiNi7FvRlhLXuxsYZ0nHhXKoeG4xW5PXaE/zjXeXR1hffnfR/ROanmK/m2nIbkfPo59wjc+ZTF3nxhX+tGay+7dy/Y6xqhyZ4ZnM1a9+z8hC8ERgXzUUczfhRaDPQcv9dEdpyQhlfJyEV6r6NBSpBVVNaZ2bGs+VyxrRVtr/nXigps1KtFXH3j+gBiNYJWu7LpDS+1DTezlP9qkbDUPSKuO1O913GDRdJxdcVn7HGYD3W6yGB0r6sDBvb7RYESMzafRIFbBjhJrJFi3/aQjxTuFSc66bUkDqNBGYQcXyUXP1wEuB22mwQABv2OZiFdXMMRDniSZvPsxoriDdAS+umHcrAgTApu13xLyJJa8tFBD9rpGxDDoUbnNJdzZSpjrgfu38Kgpa3pW45HY21eSOubQNdz7qBTBmQwVViuVoAqH9mM/HqeIrGzwdRJaOH3GsZRofr4zh9HVc+5o02W72d39BskA56ae8zjGza9sF1jhkgiaW1NH/zuu7LnfujjvvMcczrddv8P1r7yqsIwUrP0ObB+ylsCsrb6mAV5uqXuklS7e4\u003d"
+        },
+        {
+          "name": "textures",
+          "value": "ewogICJ0aW1lc3RhbXAiIDogMTY0Nzg5MjUwMzUyMywKICAicHJvZmlsZUlkIiA6ICIxN2Q0ODA1ZDRmMTA0YTA5OWRiYzJmNzYzMDNjYmRkZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJnaWZ0bWV0b25uZXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmQ4MDU0OWEyNTJjYzI4ODJhNDUxMDc4NTUxMTNhMTg0NzJlNmI1YTVjNjE2YjI4NTc2Yjk4MjVjNDUzZGMzZSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+          "signature": "LtRvG/OteephxnjkSQfrdfbDUWUhoG1p4L2pIit1e7KF0UV/5BjgzfQUt+MXRrmJTGQVoJCZzHt+VFHT9UL1ptguabvM6sbBWaVmg7RPo1KKBYkmai+dP5ceCXPA2StVogKN+JjRwNF6Paw850IVha6h90It2VRk43/IbMzdSyTnMIH92WLb93BvENYX00yRCJY/m48tYECibH6FtX6vgqK6UgOgNVqW0g6Otuwx2Z4Pi0xUHn6i9gCayPrWSg6Y7cVQ5pM49t1A9tfN+Kt4J+sB63Ez0LSws3y/5MP/8sFUBQXKaZYpATK5dmBohZao9wroX9Ni9sADzPcGF3XAcHXZjRr2Qk6Y0AsukuAlXMPlDWFGxnVK+jElwcGEsx8g8cK5iufAuDAQLQSUJ6vgBUE8DndEfL+l8LpebRlgMT4kZIn75ZbhY4BU2zvs/fUp3mPhQjjkrTMqwofDFj6YxnZksUi+qwEIcRc3ysoFl6phMN5n2mRV6616l6DTSh6y7Vd6tT4s6UsfWlFUwC0gdaPrU0CSX96Afk+BSVceh6qxs0IJVBn1bBe0uDTwK1a3yUOMXvjosG0L8jzpNY7sGE6ybwHUxPMaNIilqvnhO2NdSgsNHVLlYHzh0jUMs5ap4U+9fAEYYr0OpkqgZ7l6aQeV4ME96RrGqZmEkxJPjas\u003d"
+        },
+        {
+          "name": "textures",
+          "value": "eyJ0aW1lc3RhbXAiOjE1ODc4MDcxMTkyNzEsInByb2ZpbGVJZCI6IjIzZjFhNTlmNDY5YjQzZGRiZGI1MzdiZmVjMTA0NzFmIiwicHJvZmlsZU5hbWUiOiIyODA3Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iMjI4MTk0OWZlZDc2M2Q3OWYwODZiNGU4MjE0ZGVjNTdiZDM4NzgzODhkOTJmYWQ4NmRjMzQxNzE2MWNkYjJkIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0\u003d",
+          "signature": "N/b/lSK6Y3Wqm4lTj47YHbec9yVAj7XmDjfWhVAa033UNA30U8o+2pTY0aVDAzFut624iC3xjqMzBlXt7SczsT0w8EV+MnW51V6aPlanj5SQ6zVwB20TdhhAzBNvIQbvo4x4BL99ZpyBJMBRcCVEehjaD3rgshBxH6t2z7WzzYM1cij/5egedjhm8ek8DMdYYakN6DWIOWDv05VQSiWRMhitSI2sqJMTYKaJcLph7/56Ke5zRNtA2mwEcdB+GnDPkeEINzx3A0WG/vOS3iYL8L4T5Dv1GzBlq9s10R1K4Ks5TQLhVJ4Rp2S4COLvvWsgREHQVf6NEIOG2ww4wqTi/xmHni2d6TM9K+vtLSBE7umEvLeOzp8oqbQvtD1ipa0iatR8lEXU1bcGITtwZi+i+zLeOIfx2592XevcOGwTuvhBBM53rN5suLnpcGFIT5TuOQrFinT1+vXoE2D/UkDll8nvtGzJyqFgSSFDrvf0e6ZkbFlIQRoJGkfhnDLON2aEycOe9EcD+NiLDXQc9++j+3Kl5QFyze3xd21+ConIZRGDXKqvoEhfp1ovR7ND76IVOAoGMcDT4N+n+NWdXIilipux3gQ5UZkALw1ocFzhEZY9pCYw9e7XGQRh27N/RYns+sSI1qXbtBbl0FCl7X5efvsJLWId0JuEag5f5RAYYYo\u003d"
+        }
+      ]
+    },
+    "world_downloader": {
+      "WorldDownloader@class-documentation": "This module provides `/download` command.\n\nThis command allows to downlaod nearby chunks around a player.\n\nUse-case: if a player wants to download his buildings, or just want to download the redstone-structure\nso that he can debug in his single-player world.\n",
+      "enable": false,
+      "url_format@field-documentation": "The url format used to broadcast",
+      "url_format": "http://example.com:%port%%path%",
+      "port": 22222,
+      "bytes_per_second_limit@field-documentation": "Max download speed limit for each connection.",
+      "bytes_per_second_limit": 128000,
+      "context_cache_size@field-documentation": "Max download request allowed in the memory at the same time.",
+      "context_cache_size": 5
+    },
+    "multi_obsidian_platform": {
+      "MultiObsidianPlatform@class-documentation": "In vanilla minecraft, each `ender-portal` links to `the only one obsidian platform`.\nThis module makes each `ender-portal` links to its own `obsidian platform`.\n\nmakes every EnderPortal generate its own Obsidian Platform (Up to 128 in survival-mode.\nYou can even use creative-mode to build more Ender Portal and more ObsidianPlatform.\n\nPlease note that: all the obsidian-platform are vanilla-respect, which means they have the same chunk-layout and the same behaviour as vanilla obsidian-platform which locates in (100,50,0))\n\nUse-case: you want more `obsidian platform` for your redstone-struture.\n",
+      "enable": false,
+      "factor@field-documentation": "The coordination-convertion factor between overworld and the_end.\nIn vanilla minecraft, the factor between overworld and the_nether is 8.",
+      "factor": 4.0
+    },
+    "whitelist": {
+      "Whitelist@class-documentation": "for `offline-mode` whitelist, this makes whitelist `only` compare the username and `ignore` UUID!\n",
+      "enable": false
+    },
+    "head": {
+      "Head@class-documentation": "This module provides `/head` command, so that players can buy custom-head.\n",
+      "enable": false
+    },
+    "profiler": {
+      "Profiler@class-documentation": "Enable this module requires `spark` mod installed.\n\nThis module provides `/profiler` command to show server health status (including os, vm, cpu, ram, tps, mspt and gc)\n",
+      "enable": false
+    },
+    "tester": {
+      "Tester@class-documentation": "This module provides some test commands for development.\nThis module only works in development-environment.\nIf you enable this module in a production-environment, then nothing will happen.\n",
+      "enable": false
+    },
+    "multiplier": {
+      "Multiplier@class-documentation": "This module provides some `numeric multiplier`.\n\nSupported `numeric types`:\n- `damage`: damage to plaer\n- `experience`: experience a player gained\n\nExample 1\nIf you want to `doubled` the damage from zombie to a player.\nYou can set a meta by: `/lp group default meta set fuji.multiplier.damage.minecraft:zombie 2`\n\nExample 2\nIf you want to cancel fall damage for all players. You can use `damage multiplier`.\nYou can set a meta by: `/lp group default meta set fuji.multiplier.damage.minecraft:fall 0`\n\nExample 3\nIf you want to `doubled` all the damages to a player.\nYou can set a meta by: `/lp group default meta set fuji.multiplier.damage.all 2`\n\nExample 4\nIf you want to `doubled` all the experience a player gained.\nYou can set a meta by: `/lp group default meta set fuji.multiplier.experience.all 2`\n\nExample 5\nIf you want to `half` all the damages to a player.\nYou can set a meta by: `/lp group default meta set fuji.multiplier.damage.all 0.5`\n\n",
+      "enable": false
+    },
+    "disabler": {
+      "Disabler@class-documentation": "This module provides `disabler` to disable checkers in `vaniila minecraft`.\n",
+      "enable": false,
+      "chat_speed_disabler": {
+        "ChatSpeedDisabler@class-documentation": "Disable `Kicked for spamming`",
+        "enable": true
+      },
+      "move_speed_disabler": {
+        "MoveSpeedDisabler@class-documentation": "Disable `moved too quickly` and `vehicle too quickly` check",
+        "enable": true
+      },
+      "max_player_disabler": {
+        "MaxPlayerDisabler@class-documentation": "Disable the max players limit of the server.",
+        "enable": true
+      }
+    },
+    "anti_build": {
+      "AntiBuild@class-documentation": "This module provides anti-build purpose.\n\nUse-case: ban some item/block/entity\n\nAnti types:\n- break_block\n- place_block\n- interact_item\n- interact_block\n- interact_entity\n\nFor example, let\u0027s say you want to ban TNT:\n1. add `minecraft:tnt` into `place_block` list\n\nAnd it\u0027s done.\n\nUse `/lp user \u003cplayer\u003e permission set fuji.anti_build.place_block.bypass.minecraft:tnt` to\nallow a player place the tnt.\n\nTips:\n- To query `blcok identifier`, use `/setblock ~ ~ ~ ...` command.\n- To query `entity identifier`, use `/summon ...` command.\n- To query `item identifier`, use `/give ...` command.\n\n",
+      "enable": false,
+      "anti": {
+        "break_block": {
+          "id@skip-walk": "set type",
+          "id": [
+            "minecraft:gold_block"
+          ]
+        },
+        "place_block": {
+          "id@skip-walk": "set type",
+          "id": [
+            "minecraft:tnt"
+          ]
+        },
+        "interact_item": {
+          "id@skip-walk": "set type",
+          "id": [
+            "minecraft:lava_bucket"
+          ]
+        },
+        "interact_block": {
+          "id@skip-walk": "set type",
+          "id": [
+            "minecraft:lever"
+          ]
+        },
+        "interact_entity": {
+          "id@skip-walk": "set type",
+          "id": [
+            "minecraft:villager"
+          ]
+        }
+      }
+    },
+    "color": {
+      "Color@class-documentation": "This module provides colorize for: sign, anvil\n\nTips:\n- You can use `mini-message language` to define complex message format. (See more in `chat module`)\n\n",
+      "enable": false,
+      "sign": {
+        "Sign@class-documentation": "Enable `color` for all sign blocks.",
+        "enable": true
+      },
+      "anvil": {
+        "Anvil@class-documentation": "Enable `color` for anvil.",
+        "enable": true
+      }
+    },
+    "kit": {
+      "Kit@class-documentation": "\nCommand: /kit\n\n",
+      "enable": false
+    },
+    "carpet": {
+      "Carpet@class-documentation": "This module provides some purpose about `carpet-fabric` mod.\n",
+      "enable": false,
+      "fake_player_manager": {
+        "FakePlayerManager@class-documentation": "Enable this module requires `carpet-fabric` mod installed.\n\nThis module provides some management for `fake-player`.\n\nCommand:\n- /player who -\u003e query the owner of the fake-player.\n- /player renew -\u003e renew all of your fake-players.\n",
+        "enable": true,
+        "caps_limit_rule@field-documentation": "How many fake-player can each player spawn (in different time)?\n\nThe tuple means (day_of_week, minutes_of_the_day, max_fake_player_per_player).\nThe range of day_of_week is [1,7].\nThe range of minutes_of_the_day is [0, 1440].\n\nFor example: (1, 0, 2) means if the days_of_week \u003e\u003d 1, and minutes_of_the_day \u003e\u003d 0, then the max_fake_player_per_player now is 2.\n\nBesides, you can add multi rules, the rules are checked from up to down.\nThe first rule that matches current time will be used to decide the max_fake_player_per_player.\n\nYou can issue `/player who` to see the owner of the fake-player.\nOnly the owner can operates the fake-player. (Op can bypass this limit)\n\n",
+        "caps_limit_rule@skip-walk": "list type",
+        "caps_limit_rule": [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "renew_duration_ms@field-documentation": "How long should we renew when a player issue command `/player renew`\n\nThe command `/player renew` allows the player to manually renew all of his `fake-player`.\n\nIf a fake-player don\u0027t gets renew, then it will expired and get killed.\n\nUse-case: to avoid some long-term alive fake-player.\n",
+        "renew_duration_ms": 43200000,
+        "transform_name@field-documentation": "The rule to transform the name of fake-player.\n\nUse-case: add prefix or suffix for fake-player.\n",
+        "transform_name": "_fake_%name%",
+        "use_local_random_skins_for_fake_player@field-documentation": "Should we use local skin for fake-player?\n\nEnable this can prevent fetching skins from mojang official server each time the fake-player is spawned.\nThis is mainly used in some network siatuation if your network to mojang official server is bad.\n",
+        "use_local_random_skins_for_fake_player": true
+      },
+      "better_info": {
+        "BetterInfo@class-documentation": "- Add `nbt query` for `/info block` command.\n- Add the command `/info entity`.\n",
+        "enable": true
+      }
+    },
+    "command_meta": {
+      "CommandMeta@class-documentation": "This module provides commands to run commands to run commands to run commands...\n\n",
+      "enable": false,
+      "run": {
+        "Run@class-documentation": "This module provides `/run` command, which can run a `command` with `context`.\n\nExample 1\nGive random diamonds to all online players: `/run as console give @a minecraft:diamond %fuji:random 8 32%`\n\nExample 2\nGive all online players random diamonds: `/run as console foreach give %fuji:escape player:name% minecraft:diamond %fuji:escape fuji:random 8 32%`\n\nExample 3\nExecute as a player, to run other commands. (Similar to `/execute as ...`): `/run as player Steve back`\n\n",
+        "enable": true
+      },
+      "for_each": {
+        "ForEach@class-documentation": "This module provides `/foreach` command.\n\nIf a command is only targeted for `single player`, you can use `foreach` to apply it for `all players`\n\nExample 1: `/foreach say hello %player:name%`\n\nNote:\n- If you use `foreach` in `scheduler module`, then you should `escape` (Write `%fuji:escape player:name%` insted of `%player:name%`) the `placeholder` by `double quote`.\n    It\u0027s because the scheduler module will try to parse the placeholder, and you need to escape the placeholder, so that the placeholder can be parsed by foreach commnad.\n    Here is an example about `escape` the `foreach command` in scheduler command list: `foreach give %fuji:escape player:name% minecraft:diamond 16`\n\n",
+        "enable": true
+      },
+      "chain": {
+        "Chain@class-documentation": "A chain command allows you to run another 2 commands, the first is any command, and the second is the chain command.\n\nExample 1:\nThe command will be executed one by one.\n`/chain say 1 chain say 2 chain say 3`\n\nExample 2:\nThe chain will `break` if the previous command `failed`.\n`/chain bad command here chain say 2`\n\nNote:\n- In vanilla minecraft, the `return value` of command, are `failed`, `pass` and `success`\n\n",
+        "enable": true
+      },
+      "delay": {
+        "Delay@class-documentation": "Delay command allows you to ............................ execute a command.\n\nExample 1: `/delay 3 say three seconds passed`\n\nExample 2: `/delay 1 delay 2 delay 3 say 6 seconds passed.`\n\n",
+        "enable": true
+      },
+      "shell": {
+        "Shell@class-documentation": "This module provides `/shell` command, which executes `command line` in your `host shell`.\n\nThis module is a powerful and **`dangerous`** module, **not recommended to enable it**.\n\nExmaple 1: `/shell touch %player:name%.dangerous` (Create a file using placeholder)\n\nExmaple 2: `/shell emacs` (Execute a program in the host os)\n\nExample 3: `/shell ...` (Possible to download a virus from Internet and execute it!)\n\n",
+        "enable_warning": "ENABLE THIS MODULE IS POTENTIAL TO HARM YOUR COMPUTER! YOU NEED TO CHANGE THIS FIELD INTO `CONFIRM` TO ENABLE THIS MODULE",
+        "enable": false
+      }
+    }
+  }
+}
