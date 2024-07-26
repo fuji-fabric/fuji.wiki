@@ -4,19 +4,19 @@
 > 
 > 
 > 
-> 尖端：
+> 提示：
 > 
 > - 浏览器左侧的“引号栏”=结构嵌套级别。您可以看到您处于哪个级别。
 > 
 > - 您可以按键盘上的“CTRL + F”键，然后搜索您想知道的任何“配置键”。
 > 
-> - 如果有任何不清楚的地方，请在 github 中创建问题。
+> - 如果有任何不清楚的地方，请在 github 中创建issue。
 > 
 > 
 > 
-> 笔记：
+> Note：
 > 
-> - 大多数配置文件使用“.json”文件格式，因此您可能需要使用更好的“文本编辑器”来突出显示该文件。
+> - 大多数配置文件使用“.json”文件格式，因此您可能需要使用更好的“文本编辑器”来高亮显示该文件。
 > 
 >   一个很好的 json 编辑器是“Visual Studio Code”：[Visual Studio Code - Web 在线编辑器](https://vscode.dev/)
 >
@@ -26,7 +26,7 @@
 >> 
 >> <table><tr><td>
 >> 
->> 该模组的常用选项，将影响“所有模块”。
+>> 该模组的通用选项，将影响“所有模块”。
 >>
 >> </td></tr></table>
 >> 
@@ -46,19 +46,19 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 石英记录仪液位。
+>>> Quartz日志等级。
 >>> 
 >>> 
 >>> 
->>> 记录器级别：关闭 > 致命 > 错误 > 警告 > 信息 > 调试 > 跟踪 > 全部
+>>> 日志级别：关闭 > 致命 > 错误 > 警告 > 信息 > 调试 > 跟踪 > 全部
 >>> 
->>> - 设置为“OFF”以禁止来自富士的所有消息。
+>>> - 设置为“OFF”以禁止来自fuji的所有消息。
 >>> 
->>> - 设置为“全部”以显示来自富士的所有消息。
+>>> - 设置为“全部”以显示来自fuji的所有消息。
 >>> 
 >>> 
 >>> 
->>> 笔记：
+>>> Note：
 >>> 
 >>> - 建议至少设置“WARN”，以避免“控制台垃圾邮件”
 >>>
@@ -116,9 +116,9 @@
 >>> 
 >>> 
 >>> 
->>> 如果服务器能够的话，富士还支持基于玩家客户端语言的多语言。
+>>> 如果服务器能够的话，fuji还支持基于玩家客户端语言的多语言。
 >>> 
->>> 您需要启用“语言模块”，让富士尊重客户端的语言设置。
+>>> 您需要启用“语言模块”，让fuji尊重客户端的语言设置。
 >>> 
 >>> 另外，如果服务器不支持客户端的语言，它将回退到“default_language”
 >>>
@@ -164,7 +164,7 @@
 >>> 
 >>> 
 >>> 
->>> 笔记：
+>>> Note：
 >>> 
 >>> - 在“启用”或“禁用”“模块”后，必须“重新启动”服务器。
 >>> 
@@ -236,11 +236,11 @@
 >>> 
 >>>     需要安装“luckperms”。另请参阅：https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta
 >>> 
->>>       安装 `luckperms` mod 后，只需发出 `/lp group default meta setprefix <yellow>[awesome]` 来分配前缀。
+>>>       安装 `luckperms` mod 后，只需使用指令 `/lp group default meta setprefix <yellow>[awesome]` 来分配前缀。
 >>> 
->>>       不要忘记更改`Chat module`的格式，并发出`/fuji reload`
+>>>       不要忘记更改`Chat module`的格式，并使用指令`/fuji reload`
 >>> 
->>> - 你可以插入“item”、“inv”和“ender”来显示“你手中的物品”、“你的库存”和“你的enderchest”
+>>> - 你可以插入“item”、“inv”和“ender”来显示“你手中的物品”、“你的库存”和“你的末影箱”
 >>> 
 >>> - 您可以插入“Steve”来提及另一位名为“Steve”的玩家。
 >>> 
@@ -256,25 +256,25 @@
 >>> 
 >>> - 除了“服务器聊天格式”之外，每个玩家还可以使用“/chat format set”命令来设置“每个玩家的聊天格式”
 >>> 
->>> - 该模块不会“取消”普通聊天事件，因此它可以与“其他聊天 realvent mods”一起使用。
+>>> - 该模块不会“取消”普通聊天事件，因此它可以与“其他聊天相关模组”一起使用。
 >>> 
 >>> 
 >>> 
 >>> 占位符：
 >>> 
->>> - ％富士：项目％
+>>> - ％fuji：项目％
 >>> 
->>> - ％富士：inv％
+>>> - ％fuji：inv％
 >>> 
->>> - ％富士：渲染％
+>>> - ％fuji：渲染％
 >>> 
->>> - ％富士：pos％
+>>> - ％fuji：pos％
 >>> 
->>> - ％富士：日期％
+>>> - ％fuji：日期％
 >>> 
->>> - ％富士：player_prefix％
+>>> - ％fuji：player_prefix％
 >>> 
->>> - ％富士：player_suffix％
+>>> - ％fuji：player_suffix％
 >>>
 >>> </td></tr></table>
 >>> 
@@ -308,7 +308,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "regex": [{"regex":"^BV(\\w{10})","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'https://www.bilibili.com/video/BV$1'>bilibili $1</click></hover></blue></underline>"},{"regex":"(?<=^|\\s)项目(?=\\s|$)","replacement":"％富士：项目％"},{"regex":"(?<=^|\\s)inv(?=\\s|$)","replacement":"%富士：inv%"},{"regex":"(?<=^|\\s)ender(?=\\s|$)","replacement":"％富士：渲染％"},{"regex":"(?<=^|\\s)pos(?=\\s|$)","replacement":"％富士：pos％"},{"regex":"((https?)://[^\\s/$.?#].\\S*)","replacement":"<下划线><蓝色><hover:show_text:'$1'><click:open_url:'$1'>$1</click></hover></blue></underline>"}]
+>>>> "regex": [{"regex":"^BV(\\w{10})","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'https://www.bilibili.com/video/BV$1'>bilibili $1</click></hover></blue></underline>"},{"regex":"(?<=^|\\s)项目(?=\\s|$)","replacement":"％fuji：项目％"},{"regex":"(?<=^|\\s)inv(?=\\s|$)","replacement":"%fuji：inv%"},{"regex":"(?<=^|\\s)ender(?=\\s|$)","replacement":"％fuji：渲染％"},{"regex":"(?<=^|\\s)pos(?=\\s|$)","replacement":"％fuji：pos％"},{"regex":"((https?)://[^\\s/$.?#].\\S*)","replacement":"<下划线><蓝色><hover:show_text:'$1'><click:open_url:'$1'>$1</click></hover></blue></underline>"}]
 >>>> ```
 >>>> 
 >>>> 
@@ -380,7 +380,7 @@
 >>>> 
 >>>> 对于每个显示数据，我们应该在内存中保存多长时间。
 >>>> 
->>>> 请注意，如果玩家共享其库存物品，那么富士将在内存中保存其库存数据的副本。
+>>>> 请注意，如果玩家共享其库存物品，那么fuji将在内存中保存其库存数据的副本。
 >>>>
 >>>> 
 >>>> 
@@ -424,25 +424,25 @@
 >>> 
 >>> 额外的占位符：
 >>> 
->>> - ％富士：player_mined％
+>>> - ％fuji：player_mined％
 >>> 
->>> - ％富士：server_mined％
+>>> - ％fuji：server_mined％
 >>> 
 >>> - %fuji:player_placed%
 >>> 
->>> - ％富士：server_placed％
+>>> - ％fuji：server_placed％
 >>> 
->>> - ％富士：player_killed％
+>>> - ％fuji：player_killed％
 >>> 
->>> - ％富士：server_killed％
+>>> - ％fuji：server_killed％
 >>> 
->>> - ％富士：player_moved％
+>>> - ％fuji：player_moved％
 >>> 
->>> - ％富士：server_moved％
+>>> - ％fuji：server_moved％
 >>> 
->>> - ％富士：player_playtime％
+>>> - ％fuji：player_playtime％
 >>> 
->>> - ％富士：server_playtime％
+>>> - ％fuji：server_playtime％
 >>> 
 >>> - %fuji:health_bar% -> 显示玩家的生命条
 >>> 
@@ -462,7 +462,7 @@
 >>> 
 >>> 
 >>> 
->>> 尖端：
+>>> 提示：
 >>> 
 >>> - 您还可以使用[默认可用占位符](https://placeholders.pb4.eu/user/default-placeholders/)
 >>> 
@@ -494,18 +494,18 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 每次玩家刷新服务器列表时，富士都会“随机”选择一个模型。
+>>> 每次玩家刷新服务器列表时，fuji都会“随机”选择一个模型。
 >>> 
 >>> 
 >>> 
->>> 尖端：
+>>> 提示：
 >>> 
 >>> - 您可能需要启用“placeholder”来支持某些占位符。
 >>>
 >>> 
 >>> 
 >>> ```json
->>> "list": ["<gradient:#FF66B2:#FFB5CC>纯粹生存 %server:version% / Up %server:uptime% ❤ Discord Group XXX</gradient><newline><gradient:#99CCFF:#BBDFFF>%fuji:server_playtime%🔥 %富士:server_mined%⛏%富士:server_placed%🔳%富士:server_killed%🗡%富士:server_moved%🌍"]
+>>> "list": ["<gradient:#FF66B2:#FFB5CC>纯粹生存 %server:version% / Up %server:uptime% ❤ Discord Group XXX</gradient><newline><gradient:#99CCFF:#BBDFFF>%fuji:server_playtime%🔥 %fuji:server_mined%⛏%fuji:server_placed%🔳%fuji:server_killed%🗡%fuji:server_moved%🌍"]
 >>> ```
 >>> 
 >>> </td></tr></table>
@@ -588,7 +588,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 笔记：
+>>>> Note：
 >>>> 
 >>>> - 虚拟条目只是“选项卡列表”中列出的条目，当客户端询问服务器选项卡列表时，服务器会使用虚拟条目列表。
 >>>> 
@@ -735,11 +735,11 @@
 >>> 
 >>> 
 >>> 
->>> 玩家可以手动向 afk 发出“/afk”命令。
+>>> 玩家可以手动向 afk 使用指令“/afk”命令。
 >>> 
 >>> 
 >>> 
->>> 笔记：
+>>> Note：
 >>> 
 >>> - “afk 玩家”没有保护
 >>>
@@ -809,7 +809,7 @@
 >>> 
 >>> 
 >>> 
->>> 笔记：
+>>> Note：
 >>> 
 >>> - 强烈建议预先生成世界块。在rtp过程中生成一个新的块大约需要2~10秒。
 >>> 
@@ -835,7 +835,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "dimension": [{"dimension":"我的世界:主世界","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"我的世界:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"我的世界:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":256,"maxTryTimes":16},{"dimension":"富士:主世界","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"富士:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"富士:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":0,"maxRange":48,"minY":0,"maxY":256,"maxTryTimes":16}]
+>>>> "dimension": [{"dimension":"我的世界:主世界","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"我的世界:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"我的世界:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":256,"maxTryTimes":16},{"dimension":"fuji:主世界","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"fuji:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"fuji:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":0,"maxRange":48,"minY":0,"maxY":256,"maxTryTimes":16}]
 >>>> ```
 >>>> 
 >>>> 
@@ -860,11 +860,11 @@
 >>> 
 >>> - `生产工作`：项目生产一些资源。
 >>> 
->>>      对于生产工作，富士提供“生产样品”来计算“漏斗”和“矿车漏斗”
+>>>      对于生产工作，fuji提供“生产样品”来计算“漏斗”和“矿车漏斗”
 >>> 
 >>> 
 >>> 
->>> 笔记：
+>>> Note：
 >>> 
 >>> - 您可以使用“生产工作”提供的“生产计数器”对输出进行采样。
 >>> 
@@ -1167,7 +1167,7 @@
 >>> 
 >>> 
 >>> 
->>> 笔记：
+>>> Note：
 >>> 
 >>> - `en_us.json` 中的一些消息仅在客户端使用，因此您可能对以 `multiplayer` 开头的键更感兴趣。
 >>>
@@ -1275,7 +1275,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 该模块提供了命令重写功能，您可以使用“正则表达式语言”来重写玩家发出的“命令行”。
+>>> 该模块提供了命令重写功能，您可以使用“正则表达式语言”来重写玩家使用指令的“命令行”。
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1377,7 +1377,7 @@
 >>> 
 >>> 
 >>> 
->>> 笔记：
+>>> Note：
 >>> 
 >>> - 您需要按“shift + 右键单击​​”来编辑“交互式标牌”
 >>> 
@@ -1400,7 +1400,7 @@
 >>> 
 >>> 
 >>> 
->>> 笔记：
+>>> Note：
 >>> 
 >>> - “命令预热”在“命令使用”之前，而“命令冷却”在“命令使用”之后。
 >>>
@@ -1443,11 +1443,11 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 使用“正则表达式语言”定义发出的命令冷却时间。
+>>> 使用“正则表达式语言”定义使用指令的命令冷却时间。
 >>> 
 >>> 
 >>> 
->>> 笔记：
+>>> Note：
 >>> 
 >>> - 对于每个玩家来说，每个命令都有其冷却时间。
 >>> 
@@ -1708,7 +1708,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 尖端：
+>>>> 提示：
 >>>> 
 >>>> - 您可以使用“realname module”查询真实姓名
 >>>> 
@@ -1867,7 +1867,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 将命令问题记录到控制台中。
+>>> 将命令使用记录到控制台中。
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1912,7 +1912,7 @@
 >>> 
 >>> 
 >>> 
->>> 笔记：
+>>> Note：
 >>> 
 >>> - 您可以使用“占位符模块”提供的占位符。
 >>>
@@ -2024,7 +2024,7 @@
 >>> 
 >>> 
 >>> 
->>> 尖端：
+>>> 提示：
 >>> 
 >>> - `/world tp` 命令使用 `rtp module` 定义的 `setup` 列表。
 >>> 
@@ -2032,7 +2032,7 @@
 >>> 
 >>> 
 >>> 
->>> 笔记：
+>>> Note：
 >>> 
 >>> - 在原版《我的世界》中，1 个世界包含 3 个维度（《我的世界：overworld》、《我的世界：the_nether》、《我的世界：the_end》）
 >>> 
@@ -2128,7 +2128,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 笔记：
+>>>> Note：
 >>>> 
 >>>>   - 其他一些模组会添加额外的“维度”（例如模组“the-bumblezone-fabric”）。他们的维度门户将以不同的方式工作，因此“传送预热模块”可能与这些模组不兼容。
 >>>> 
@@ -2617,7 +2617,7 @@
 >>> 
 >>> 
 >>> 
->>> 尖端：
+>>> 提示：
 >>> 
 >>> - 要查询“blcok 标识符”，请使用“/setblock ~ ~ ~ ...”命令。
 >>> 
@@ -2685,7 +2685,7 @@
 >>> 
 >>> 
 >>> 
->>> 尖端：
+>>> 提示：
 >>> 
 >>> - 您可以使用“迷你消息语言”来定义复杂的消息格式。 （更多内容请参见“聊天模块”）
 >>>
@@ -2806,7 +2806,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 您可以发出“/player who”来查看假玩家的所有者。
+>>>> 您可以使用指令“/player who”来查看假玩家的所有者。
 >>>> 
 >>>> 只有所有者才能操作假玩家。 （op可以绕过这个限制）
 >>>>
@@ -2820,7 +2820,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> 当玩家发出命令“/player renew”时，我们应该更新多长时间
+>>>> 当玩家使用指令命令“/player renew”时，我们应该更新多长时间
 >>>> 
 >>>> 
 >>>> 
@@ -2959,7 +2959,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 笔记：
+>>>> Note：
 >>>> 
 >>>> - 如果你在`scheduler module`中使用`foreach`，那么你应该`escape`（用`双引号`写`%fuji:escape player:name%`而不是`%player:name%`）`placeholder` 。
 >>>> 
@@ -3000,7 +3000,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 笔记：
+>>>> Note：
 >>>> 
 >>>> - 在原版《我的世界》中，命令的“返回值”为“失败”、“通过”和“成功”
 >>>>

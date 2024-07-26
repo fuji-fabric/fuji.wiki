@@ -1,10 +1,10 @@
 {
-  "ConfigModel@class-documentation": "欢迎来到 fuji-fabric 的官方文档。\n\n尖端：\n- 浏览器左侧的“引号栏”\u003d结构嵌套级别。您可以看到您处于哪个级别。\n- 您可以按键盘上的“CTRL + F”键，然后搜索您想知道的任何“配置键”。\n- 如果有任何不清楚的地方，请在 github 中创建问题。\n\n笔记：\n- 大多数配置文件使用“.json”文件格式，因此您可能需要使用更好的“文本编辑器”来突出显示该文件。\n  一个很好的 json 编辑器是“Visual Studio Code”：[Visual Studio Code - Web 在线编辑器](https://vscode.dev/)",
+  "ConfigModel@class-documentation": "欢迎来到 fuji-fabric 的官方文档。\n\n提示：\n- 浏览器左侧的“引号栏”\u003d结构嵌套级别。您可以看到您处于哪个级别。\n- 您可以按键盘上的“CTRL + F”键，然后搜索您想知道的任何“配置键”。\n- 如果有任何不清楚的地方，请在 github 中创建issue。\n\nNote：\n- 大多数配置文件使用“.json”文件格式，因此您可能需要使用更好的“文本编辑器”来高亮显示该文件。\n  一个很好的 json 编辑器是“Visual Studio Code”：[Visual Studio Code - Web 在线编辑器](https://vscode.dev/)",
   "common": {
-    "Common@class-documentation": "该模组的常用选项，将影响“所有模块”。",
+    "Common@class-documentation": "该模组的通用选项，将影响“所有模块”。",
     "quartz": {
       "Quartz@class-documentation": "Fuji使用“quartz”库作为调度程序，所有定时器都由quartz管理。\n\nQuartz 库使用一种称为“cron 语言”的语言来定义何时触发作业。\n请参阅：[cron 语言生成器](https://www.freeformatter.com/cron-expression-generator-quartz.html)",
-      "logger_level@field-documentation": "石英记录仪液位。\n\n记录器级别：关闭 \u003e 致命 \u003e 错误 \u003e 警告 \u003e 信息 \u003e 调试 \u003e 跟踪 \u003e 全部\n- 设置为“OFF”以禁止来自富士的所有消息。\n- 设置为“全部”以显示来自富士的所有消息。\n\n笔记：\n- 建议至少设置“WARN”，以避免“控制台垃圾邮件”",
+      "logger_level@field-documentation": "Quartz日志等级。\n\n日志级别：关闭 \u003e 致命 \u003e 错误 \u003e 警告 \u003e 信息 \u003e 调试 \u003e 跟踪 \u003e 全部\n- 设置为“OFF”以禁止来自fuji的所有消息。\n- 设置为“全部”以显示来自fuji的所有消息。\n\nNote：\n- 建议至少设置“WARN”，以避免“控制台垃圾邮件”",
       "logger_level": "警告"
     },
     "backup": {
@@ -18,14 +18,14 @@
       ]
     },
     "language": {
-      "Language@class-documentation": "使用的默认语言。\n\n如果服务器能够的话，富士还支持基于玩家客户端语言的多语言。\n您需要启用“语言模块”，让富士尊重客户端的语言设置。\n另外，如果服务器不支持客户端的语言，它将回退到“default_language”",
+      "Language@class-documentation": "使用的默认语言。\n\n如果服务器能够的话，fuji还支持基于玩家客户端语言的多语言。\n您需要启用“语言模块”，让fuji尊重客户端的语言设置。\n另外，如果服务器不支持客户端的语言，它将回退到“default_language”",
       "default_language": "zh_cn"
     }
   },
   "modules": {
     "Modules@class-documentation": "模块是指提供某种用途的独立单元。\n\n所有模块都可以独立工作，您可以根据需要启用或禁用“任何模块”。\n\n一些模块可以协同工作以实现更多目的。\n例如`placeholder module` 可以提供一些占位符供 `chat module`、`motd module` 等模块使用。\n\n问：我如何知道哪个是“模块”？\n答：所有模块都有一个名为“enable”的选项，或者您可以在字段中看到“module”标签。",
     "config": {
-      "Config@class-documentation": "该模块提供了`/fuji reload`命令，以便您可以在游戏中重新加载模块。\n\n笔记：\n- 在“启用”或“禁用”“模块”后，必须“重新启动”服务器。\n  命令“/fuji reload”仅适用于“模块选项”。",
+      "Config@class-documentation": "该模块提供了`/fuji reload`命令，以便您可以在游戏中重新加载模块。\n\nNote：\n- 在“启用”或“禁用”“模块”后，必须“重新启动”服务器。\n  命令“/fuji reload”仅适用于“模块选项”。",
       "enable": false
     },
     "language": {
@@ -33,7 +33,7 @@
       "enable": false
     },
     "chat": {
-      "Chat@class-documentation": "该模块提供聊天自定义功能。 （您可能还想启用“占位符模块”）\n\n命令：/聊天\n\n特征：\n- 您可以创建自己的“正则表达式转换器”来替换输入消息。\n- 您可以在聊天消息中插入任何“占位符”，例如“%world:name%”。 （查看更多占位符：https://placeholders.pb4.eu/user/default-placeholders/）\n- 您可以插入玩家的前缀和后缀。只需插入“%fuji:player_prefix%”和“%fuji:player_suffix%”。\n    需要安装“luckperms”。另请参阅：https://luckperms.net/wiki/Prefixes,-Suffixes-\u0026-Meta\n      安装 `luckperms` mod 后，只需发出 `/lp group default meta setprefix \u003cyellow\u003e[awesome]` 来分配前缀。\n      不要忘记更改`Chat module`的格式，并发出`/fuji reload`\n- 你可以插入“item”、“inv”和“ender”来显示“你手中的物品”、“你的库存”和“你的enderchest”\n- 您可以插入“Steve”来提及另一位名为“Steve”的玩家。\n- 您可以插入`pos`来显示位置。\n- 您可以使用“markdown语言”来定义简单的格式。\n- 您可以使用“迷你消息语言”来定义复杂的格式。\n    请参阅：https://docs.advntr.dev/minimessage/format.html\n    请参阅：https://placeholders.pb4.eu/user/quicktext\n- 除了“服务器聊天格式”之外，每个玩家还可以使用“/chat format set”命令来设置“每个玩家的聊天格式”\n- 该模块不会“取消”普通聊天事件，因此它可以与“其他聊天 realvent mods”一起使用。\n\n占位符：\n- ％富士：项目％\n- ％富士：inv％\n- ％富士：渲染％\n- ％富士：pos％\n- ％富士：日期％\n- ％富士：player_prefix％\n- ％富士：player_suffix％",
+      "Chat@class-documentation": "该模块提供聊天自定义功能。 （您可能还想启用“占位符模块”）\n\n命令：/聊天\n\n特征：\n- 您可以创建自己的“正则表达式转换器”来替换输入消息。\n- 您可以在聊天消息中插入任何“占位符”，例如“%world:name%”。 （查看更多占位符：https://placeholders.pb4.eu/user/default-placeholders/）\n- 您可以插入玩家的前缀和后缀。只需插入“%fuji:player_prefix%”和“%fuji:player_suffix%”。\n    需要安装“luckperms”。另请参阅：https://luckperms.net/wiki/Prefixes,-Suffixes-\u0026-Meta\n      安装 `luckperms` mod 后，只需使用指令 `/lp group default meta setprefix \u003cyellow\u003e[awesome]` 来分配前缀。\n      不要忘记更改`Chat module`的格式，并使用指令`/fuji reload`\n- 你可以插入“item”、“inv”和“ender”来显示“你手中的物品”、“你的库存”和“你的末影箱”\n- 您可以插入“Steve”来提及另一位名为“Steve”的玩家。\n- 您可以插入`pos`来显示位置。\n- 您可以使用“markdown语言”来定义简单的格式。\n- 您可以使用“迷你消息语言”来定义复杂的格式。\n    请参阅：https://docs.advntr.dev/minimessage/format.html\n    请参阅：https://placeholders.pb4.eu/user/quicktext\n- 除了“服务器聊天格式”之外，每个玩家还可以使用“/chat format set”命令来设置“每个玩家的聊天格式”\n- 该模块不会“取消”普通聊天事件，因此它可以与“其他聊天相关模组”一起使用。\n\n占位符：\n- ％fuji：项目％\n- ％fuji：inv％\n- ％fuji：渲染％\n- ％fuji：pos％\n- ％fuji：日期％\n- ％fuji：player_prefix％\n- ％fuji：player_suffix％",
       "enable": false,
       "format@field-documentation": "所有玩家的服务器聊天格式。",
       "format": "\u003c#B1B2FF\u003e[%fuji:player_playtime%🔥 %fuji:player_mined%⛏ %fuji:player_placed%🔳 %fuji:player_killed%🗡 %fuji:player_moved%🌍]\u003c重置\u003e \u003c\u003cdark_green\u003e\u003cclick:suggest_command:\u0027/ msg %player:name% \u0027\u003e\u003chover:show_text:\u0027时间：%fuji:date%\u003cnewline\u003e\u003citalic\u003e点击消息\u0027\u003e%player:displayname_visual%\u003c/hover\u003e\u003c/click\u003e\u003c/dark_green\u003e\u003e ％信息％",
@@ -47,19 +47,19 @@
           },
           {
             "regex": "(?\u003c\u003d^|\\s)项目(?\u003d\\s|$)",
-            "replacement": "％富士：项目％"
+            "replacement": "％fuji：项目％"
           },
           {
             "regex": "(?\u003c\u003d^|\\s)inv(?\u003d\\s|$)",
-            "replacement": "%富士：inv%"
+            "replacement": "%fuji：inv%"
           },
           {
             "regex": "(?\u003c\u003d^|\\s)ender(?\u003d\\s|$)",
-            "replacement": "％富士：渲染％"
+            "replacement": "％fuji：渲染％"
           },
           {
             "regex": "(?\u003c\u003d^|\\s)pos(?\u003d\\s|$)",
-            "replacement": "％富士：pos％"
+            "replacement": "％fuji：pos％"
           },
           {
             "regex": "((https?)://[^\\s/$.?#].\\S*)",
@@ -80,7 +80,7 @@
       },
       "display": {
         "Display@class-documentation": "您可以在消息中插入“item”、“inv”和“ender”以向其他玩家“显示”某些内容。",
-        "expiration_duration_s@field-documentation": "对于每个显示数据，我们应该在内存中保存多长时间。\n请注意，如果玩家共享其库存物品，那么富士将在内存中保存其库存数据的副本。",
+        "expiration_duration_s@field-documentation": "对于每个显示数据，我们应该在内存中保存多长时间。\n请注意，如果玩家共享其库存物品，那么fuji将在内存中保存其库存数据的副本。",
         "expiration_duration_s": 3600
       },
       "history": {
@@ -90,16 +90,16 @@
       }
     },
     "placeholder": {
-      "Placeholder@class-documentation": "该模块提供了一些额外的“占位符”。\n\n额外的占位符：\n- ％富士：player_mined％\n- ％富士：server_mined％\n- %fuji:player_placed%\n- ％富士：server_placed％\n- ％富士：player_killed％\n- ％富士：server_killed％\n- ％富士：player_moved％\n- ％富士：server_moved％\n- ％富士：player_playtime％\n- ％富士：server_playtime％\n- %fuji:health_bar% -\u003e 显示玩家的生命条\n- %fuji:rotate hello% -\u003e 每次旋转“hello”字符串。\n- %fuji:has_permission \u003cpermission\u003e% -\u003e 检查 luckyperms 权限\n- %fuji:get_meta \u003cmeta\u003e% -\u003e 获取 luckyperms 元\n- %fuji:random_player% -\u003e 从在线玩家中随机获取一名玩家\n- %fuji:random \u003cmin\u003e \u003cmax\u003e% -\u003e 获取随机数\n- %fuji:escape \u003cplaceholer-name\u003e% -\u003e 转义占位符。\n  您可以方便地使用多级转义： `%fuji:escape player:name%` \u003d `%fuji:escape player:name 1`\n\n尖端：\n- 您还可以使用[默认可用占位符](https://placeholders.pb4.eu/user/default-placeholders/)\n  在任何地方。 （是的，您可以在`en_us.json`语言文件中使用`placeholder`，它可以工作）\n- 有一些模组还提供额外的占位符，请参阅：[提供额外占位符的其他模组](https://placeholders.pb4.eu/user/mod-placeholders/)",
+      "Placeholder@class-documentation": "该模块提供了一些额外的“占位符”。\n\n额外的占位符：\n- ％fuji：player_mined％\n- ％fuji：server_mined％\n- %fuji:player_placed%\n- ％fuji：server_placed％\n- ％fuji：player_killed％\n- ％fuji：server_killed％\n- ％fuji：player_moved％\n- ％fuji：server_moved％\n- ％fuji：player_playtime％\n- ％fuji：server_playtime％\n- %fuji:health_bar% -\u003e 显示玩家的生命条\n- %fuji:rotate hello% -\u003e 每次旋转“hello”字符串。\n- %fuji:has_permission \u003cpermission\u003e% -\u003e 检查 luckyperms 权限\n- %fuji:get_meta \u003cmeta\u003e% -\u003e 获取 luckyperms 元\n- %fuji:random_player% -\u003e 从在线玩家中随机获取一名玩家\n- %fuji:random \u003cmin\u003e \u003cmax\u003e% -\u003e 获取随机数\n- %fuji:escape \u003cplaceholer-name\u003e% -\u003e 转义占位符。\n  您可以方便地使用多级转义： `%fuji:escape player:name%` \u003d `%fuji:escape player:name 1`\n\n提示：\n- 您还可以使用[默认可用占位符](https://placeholders.pb4.eu/user/default-placeholders/)\n  在任何地方。 （是的，您可以在`en_us.json`语言文件中使用`placeholder`，它可以工作）\n- 有一些模组还提供额外的占位符，请参阅：[提供额外占位符的其他模组](https://placeholders.pb4.eu/user/mod-placeholders/)",
       "enable": false
     },
     "motd": {
       "MOTD@class-documentation": "该模块在服务器列表中自定义您的 MOTD。",
       "enable": false,
-      "list@field-documentation": "每次玩家刷新服务器列表时，富士都会“随机”选择一个模型。\n\n尖端：\n- 您可能需要启用“placeholder”来支持某些占位符。",
+      "list@field-documentation": "每次玩家刷新服务器列表时，fuji都会“随机”选择一个模型。\n\n提示：\n- 您可能需要启用“placeholder”来支持某些占位符。",
       "list@skip-walk": "列表类型",
       "list": [
-        "\u003cgradient:#FF66B2:#FFB5CC\u003e纯粹生存 %server:version% / Up %server:uptime% ❤ Discord Group XXX\u003c/gradient\u003e\u003cnewline\u003e\u003cgradient:#99CCFF:#BBDFFF\u003e%fuji:server_playtime%🔥 %富士:server_mined%⛏%富士:server_placed%🔳%富士:server_killed%🗡%富士:server_moved%🌍"
+        "\u003cgradient:#FF66B2:#FFB5CC\u003e纯粹生存 %server:version% / Up %server:uptime% ❤ Discord Group XXX\u003c/gradient\u003e\u003cnewline\u003e\u003cgradient:#99CCFF:#BBDFFF\u003e%fuji:server_playtime%🔥 %fuji:server_mined%⛏%fuji:server_placed%🔳%fuji:server_killed%🗡%fuji:server_moved%🌍"
       ],
       "icon": {
         "enable": true
@@ -125,7 +125,7 @@
         ]
       },
       "sort": {
-        "Sort@class-documentation": "如果启用此模块，“选项卡列表”中的“玩家姓名”将按“权重”排序。\n\n您可以使用“/lp group default meta set fuji.tab_list.sort.weight 1”为组设置排序“权重”，将权重设置为1。\n您可以使用“/lp user Steve meta set fuji.tab_list.sort.weight 2”为玩家设置排序“权重”\n\n默认权重为0，权重范围为[0, 675]，即最多可以设置676个排序组。\n\n问题：\n- “选项卡列表”排序方法由客户端决定。因此，解决方法是将虚拟播放器条目发送到客户端，并隐藏客户端选项卡列表中的真实条目。\n  在这种情况下，客户端会发现，所有的“命令目标选择器”都会显示虚拟条目。\n  您可以在客户端的“玩家报告”用户界面中看到虚拟条目。\n- 为玩家设置新的“权重”后，“选项卡列表”将临时复制该条目。 （重新连接服务器即可解决）\n\n笔记：\n- 虚拟条目只是“选项卡列表”中列出的条目，当客户端询问服务器选项卡列表时，服务器会使用虚拟条目列表。\n  服务器端没有真正的玩家实体，因此没有额外的性能问题。",
+        "Sort@class-documentation": "如果启用此模块，“选项卡列表”中的“玩家姓名”将按“权重”排序。\n\n您可以使用“/lp group default meta set fuji.tab_list.sort.weight 1”为组设置排序“权重”，将权重设置为1。\n您可以使用“/lp user Steve meta set fuji.tab_list.sort.weight 2”为玩家设置排序“权重”\n\n默认权重为0，权重范围为[0, 675]，即最多可以设置676个排序组。\n\n问题：\n- “选项卡列表”排序方法由客户端决定。因此，解决方法是将虚拟播放器条目发送到客户端，并隐藏客户端选项卡列表中的真实条目。\n  在这种情况下，客户端会发现，所有的“命令目标选择器”都会显示虚拟条目。\n  您可以在客户端的“玩家报告”用户界面中看到虚拟条目。\n- 为玩家设置新的“权重”后，“选项卡列表”将临时复制该条目。 （重新连接服务器即可解决）\n\nNote：\n- 虚拟条目只是“选项卡列表”中列出的条目，当客户端询问服务器选项卡列表时，服务器会使用虚拟条目列表。\n  服务器端没有真正的玩家实体，因此没有额外的性能问题。",
         "enable": false,
         "sync_cron": "* * * ？ **"
       },
@@ -158,7 +158,7 @@
       "enable": false
     },
     "afk": {
-      "Afk@class-documentation": "该模块提供afk检测。\n\n如果玩家空闲足够长的时间，他就会被标记为afk状态。\nafk 玩家将显示在“选项卡列表”中。\n\n玩家可以手动向 afk 发出“/afk”命令。\n\n笔记：\n- “afk 玩家”没有保护",
+      "Afk@class-documentation": "该模块提供afk检测。\n\n如果玩家空闲足够长的时间，他就会被标记为afk状态。\nafk 玩家将显示在“选项卡列表”中。\n\n玩家可以手动向 afk 使用指令“/afk”命令。\n\nNote：\n- “afk 玩家”没有保护",
       "enable": false,
       "format@field-documentation": "玩家afk时的tab名称格式",
       "format": "\u003c灰色\u003e[AFK] %player:displayname_visual%",
@@ -171,7 +171,7 @@
       }
     },
     "rtp": {
-      "Rtp@class-documentation": "命令：/rtp\n\n特征：\n- 每个维度可配置。\n- 忽略流体块（水、熔岩......）。\n- 忽略动力雪\n\n笔记：\n- 强烈建议预先生成世界块。在rtp过程中生成一个新的块大约需要2~10秒。\n  如果一个块是预生成的，那么它会很快。\n- 如果你在the_end中使用rtp，并且没有生成块，那么它会非常非常慢。\n  如果是这样，您可以将 the_end 的范围调整为一个较小的数字。",
+      "Rtp@class-documentation": "命令：/rtp\n\n特征：\n- 每个维度可配置。\n- 忽略流体块（水、熔岩......）。\n- 忽略动力雪\n\nNote：\n- 强烈建议预先生成世界块。在rtp过程中生成一个新的块大约需要2~10秒。\n  如果一个块是预生成的，那么它会很快。\n- 如果你在the_end中使用rtp，并且没有生成块，那么它会非常非常慢。\n  如果是这样，您可以将 the_end 的范围调整为一个较小的数字。",
       "enable": false,
       "setup": {
         "Setup@class-documentation": "每个维度的传送设置。不在列表中的维度将禁用 rtp。",
@@ -211,7 +211,7 @@
             "maxTryTimes": 16
           },
           {
-            "dimension": "富士:主世界",
+            "dimension": "fuji:主世界",
             "centerX": 0,
             "centerZ": 0,
             "circle": false,
@@ -222,7 +222,7 @@
             "maxTryTimes": 16
           },
           {
-            "dimension": "富士:the_nether",
+            "dimension": "fuji:the_nether",
             "centerX": 0,
             "centerZ": 0,
             "circle": false,
@@ -233,7 +233,7 @@
             "maxTryTimes": 16
           },
           {
-            "dimension": "富士:the_end",
+            "dimension": "fuji:the_end",
             "centerX": 0,
             "centerZ": 0,
             "circle": false,
@@ -247,7 +247,7 @@
       }
     },
     "works": {
-      "Works@class-documentation": "该模块提供`/works`命令。\n\n“作品”是指由玩家制作的项目（建筑物、红石装置……）。\n\n`工作`类型：\n- “非生产工作”：该项目不生产任何资源（例如骨头、绳子、煤炭）。\n- `生产工作`：项目生产一些资源。\n     对于生产工作，富士提供“生产样品”来计算“漏斗”和“矿车漏斗”\n\n笔记：\n- 您可以使用“生产工作”提供的“生产计数器”对输出进行采样。\n- 该模块与“carpet-fabric”的“漏斗计数器”配合使用。您可以同时使用它们。\n- 该模块提供的漏斗计数器不会“销毁该物品”。",
+      "Works@class-documentation": "该模块提供`/works`命令。\n\n“作品”是指由玩家制作的项目（建筑物、红石装置……）。\n\n`工作`类型：\n- “非生产工作”：该项目不生产任何资源（例如骨头、绳子、煤炭）。\n- `生产工作`：项目生产一些资源。\n     对于生产工作，fuji提供“生产样品”来计算“漏斗”和“矿车漏斗”\n\nNote：\n- 您可以使用“生产工作”提供的“生产计数器”对输出进行采样。\n- 该模块与“carpet-fabric”的“漏斗计数器”配合使用。您可以同时使用它们。\n- 该模块提供的漏斗计数器不会“销毁该物品”。",
       "enable": false,
       "sample_time_ms@field-documentation": "对于一个生产作品，我们应该多长时间进行采样？",
       "sample_time_ms": 3600000,
@@ -307,7 +307,7 @@
       }
     },
     "system_message": {
-      "SystemMessage@class-documentation": "该模块允许您自定义 mojang 在 `./assets/minecraft/lang/en_us.json` 中定义的每个系统消息\n\nmojang 官方 en_us.json 文件可能如下所示： [minecraft 1.21 的 en_us.json](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json)\n\n系统消息包括：\n- 玩家加入和离开服务器消息\n- 玩家进步消息\n- 玩家死亡消息\n- 玩家命令反馈\n- 玩家白名单消息\n- ...（以及更多其他系统消息）\n\n笔记：\n- `en_us.json` 中的一些消息仅在客户端使用，因此您可能对以 `multiplayer` 开头的键更感兴趣。",
+      "SystemMessage@class-documentation": "该模块允许您自定义 mojang 在 `./assets/minecraft/lang/en_us.json` 中定义的每个系统消息\n\nmojang 官方 en_us.json 文件可能如下所示： [minecraft 1.21 的 en_us.json](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json)\n\n系统消息包括：\n- 玩家加入和离开服务器消息\n- 玩家进步消息\n- 玩家死亡消息\n- 玩家命令反馈\n- 玩家白名单消息\n- ...（以及更多其他系统消息）\n\nNote：\n- `en_us.json` 中的一些消息仅在客户端使用，因此您可能对以 `multiplayer` 开头的键更感兴趣。",
       "enable": false,
       "key2value@field-documentation": "要修改的语言键。",
       "key2value@skip-walk": "地图类型",
@@ -329,7 +329,7 @@
       "enable": false
     },
     "command_rewrite": {
-      "CommandRewrite@class-documentation": "该模块提供了命令重写功能，您可以使用“正则表达式语言”来重写玩家发出的“命令行”。",
+      "CommandRewrite@class-documentation": "该模块提供了命令重写功能，您可以使用“正则表达式语言”来重写玩家使用指令的“命令行”。",
       "enable": false,
       "regex@skip-walk": "列表类型",
       "regex": [
@@ -368,11 +368,11 @@
       ]
     },
     "command_interactive": {
-      "CommandInteractive@class-documentation": "该模块允许您在“符号块”中编写命令。\n\n实施例1\n````\n/打个招呼%玩家:名字%\n第 2 行空\n第 3 行空\n4号线空无一人\n````\n\n实施例2\n````\n前缀/先说\n/说第二个\n/打个招呼%玩家:名字%\n/说出最后一个命令\n````\n\n实施例3\n````\n前缀/说这是\n第一个/说和\n第二\n第 4 行空\n````\n\n笔记：\n- 您需要按“shift + 右键单击​​”来编辑“交互式标牌”\n- 该命令作为“控制台中的玩家”执行。 （不作为控制台执行）",
+      "CommandInteractive@class-documentation": "该模块允许您在“符号块”中编写命令。\n\n实施例1\n````\n/打个招呼%玩家:名字%\n第 2 行空\n第 3 行空\n4号线空无一人\n````\n\n实施例2\n````\n前缀/先说\n/说第二个\n/打个招呼%玩家:名字%\n/说出最后一个命令\n````\n\n实施例3\n````\n前缀/说这是\n第一个/说和\n第二\n第 4 行空\n````\n\nNote：\n- 您需要按“shift + 右键单击​​”来编辑“交互式标牌”\n- 该命令作为“控制台中的玩家”执行。 （不作为控制台执行）",
       "enable": false
     },
     "command_warmup": {
-      "CommandWarmup@class-documentation": "该模块为“命令使用”提供“预热”。\n\n笔记：\n- “命令预热”在“命令使用”之前，而“命令冷却”在“命令使用”之后。",
+      "CommandWarmup@class-documentation": "该模块为“命令使用”提供“预热”。\n\nNote：\n- “命令预热”在“命令使用”之前，而“命令冷却”在“命令使用”之后。",
       "enable": false,
       "regex2ms@field-documentation": "请参阅“command_cooldown 模块”",
       "regex2ms@skip-walk": "地图类型",
@@ -383,7 +383,7 @@
     "command_cooldown": {
       "CommandCooldown@class-documentation": "该模块提供命令使用的冷却时间。\n\n用例：使用此模块可以避免一些成本高昂的命令。",
       "enable": false,
-      "regex2ms@field-documentation": "使用“正则表达式语言”定义发出的命令冷却时间。\n\n笔记：\n- 对于每个玩家来说，每个命令都有其冷却时间。\n- 您可能想使用一些“正则表达式语言”编辑器。\n    请参阅正则表达式编辑器 https://regexr.com/\n    请参阅正则表达式编辑器 https://regex101.com/",
+      "regex2ms@field-documentation": "使用“正则表达式语言”定义使用指令的命令冷却时间。\n\nNote：\n- 对于每个玩家来说，每个命令都有其冷却时间。\n- 您可能想使用一些“正则表达式语言”编辑器。\n    请参阅正则表达式编辑器 https://regexr.com/\n    请参阅正则表达式编辑器 https://regex101.com/",
       "regex2ms@skip-walk": "地图类型",
       "regex2ms": {
         "download\\s*": 120000,
@@ -449,7 +449,7 @@
         "enable": true
       },
       "nickname": {
-        "Nickname@class-documentation": "该模块提供`/nickname`命令。\n\n尖端：\n- 您可以使用“realname module”查询真实姓名\n- 要显示“昵称”，您需要使用“%player:displayname%”或“%player:displayname_visual%”占位符。",
+        "Nickname@class-documentation": "该模块提供`/nickname`命令。\n\n提示：\n- 您可以使用“realname module”查询真实姓名\n- 要显示“昵称”，您需要使用“%player:displayname%”或“%player:displayname_visual%”占位符。",
         "enable": false
       },
       "repair": {
@@ -490,11 +490,11 @@
       }
     },
     "command_spy": {
-      "CommandSpy@class-documentation": "将命令问题记录到控制台中。",
+      "CommandSpy@class-documentation": "将命令使用记录到控制台中。",
       "enable": false
     },
     "command_event": {
-      "CommandEvent@class-documentation": "该模块允许“服务器”在“事件”发生后执行命令。\n\n示例1：\n假设您想要发送广播并设置新手玩家的随机生成点。\n您可以在玩家首次加入事件中编写命令列表\n````\n“on_player_first_joined”：{\n  “命令列表”：[\n    \"sendbroadcast \u003clight_purple\u003e欢迎新玩家%player:name%加入我们！\",\n    “执行为％player：name％运行rtp”，\n    “延迟 10 个生成点 %player:name%”\n  ]\n},\n````\n\n笔记：\n- 您可以使用“占位符模块”提供的占位符。",
+      "CommandEvent@class-documentation": "该模块允许“服务器”在“事件”发生后执行命令。\n\n示例1：\n假设您想要发送广播并设置新手玩家的随机生成点。\n您可以在玩家首次加入事件中编写命令列表\n````\n“on_player_first_joined”：{\n  “命令列表”：[\n    \"sendbroadcast \u003clight_purple\u003e欢迎新玩家%player:name%加入我们！\",\n    “执行为％player：name％运行rtp”，\n    “延迟 10 个生成点 %player:name%”\n  ]\n},\n````\n\nNote：\n- 您可以使用“占位符模块”提供的占位符。",
       "enable": false,
       "event": {
         "on_player_death": {
@@ -549,7 +549,7 @@
       }
     },
     "world": {
-      "World@class-documentation": "该模块允许您创建特定“维度类型”的额外“维度”。\n\n命令：/世界\n\n实施例1\n要创建另一个 the_nether 世界：`/world create my_nether minecraft:the_nether`\n  - 这将创建另一个名为“fuji:my_nether”的“维度”，其“维度类型”为“minecraft:the_nether”\n\n实施例2\n删除额外维度：`/world delete fuji:my_nether`\n\n实施例3\n使用随机种子重置额外维度：`/world reset fuji:my_nether`\n\n尖端：\n- `/world tp` 命令使用 `rtp module` 定义的 `setup` 列表。\n- 如果你想自动运行`/world reset ...`命令，只需使用`命令调度程序模块`\n\n笔记：\n- 在原版《我的世界》中，1 个世界包含 3 个维度（《我的世界：overworld》、《我的世界：the_nether》、《我的世界：the_end》）\n  您可以在“world/level.dat”文件中查看“world”的“dimension”。\n- `dimension type` 用于创建 `dimension`，原版 Minecraft 中有 4 个 `dimension type`：`minecraft:overworld`、`minecraft:overworld_caves`、`minecraft:the_nether` 和 `minecraft:the_end`\n- 为了创建“维度类型”的额外维度，您需要至少存在该维度类型的一个维度。\n- fuji 不会将数据写入文件“world/level.dat”，而是动态加载游戏中的额外维度。\n- 文件“server.properties”用于额外维度的默认“世界属性”",
+      "World@class-documentation": "该模块允许您创建特定“维度类型”的额外“维度”。\n\n命令：/世界\n\n实施例1\n要创建另一个 the_nether 世界：`/world create my_nether minecraft:the_nether`\n  - 这将创建另一个名为“fuji:my_nether”的“维度”，其“维度类型”为“minecraft:the_nether”\n\n实施例2\n删除额外维度：`/world delete fuji:my_nether`\n\n实施例3\n使用随机种子重置额外维度：`/world reset fuji:my_nether`\n\n提示：\n- `/world tp` 命令使用 `rtp module` 定义的 `setup` 列表。\n- 如果你想自动运行`/world reset ...`命令，只需使用`命令调度程序模块`\n\nNote：\n- 在原版《我的世界》中，1 个世界包含 3 个维度（《我的世界：overworld》、《我的世界：the_nether》、《我的世界：the_end》）\n  您可以在“world/level.dat”文件中查看“world”的“dimension”。\n- `dimension type` 用于创建 `dimension`，原版 Minecraft 中有 4 个 `dimension type`：`minecraft:overworld`、`minecraft:overworld_caves`、`minecraft:the_nether` 和 `minecraft:the_end`\n- 为了创建“维度类型”的额外维度，您需要至少存在该维度类型的一个维度。\n- fuji 不会将数据写入文件“world/level.dat”，而是动态加载游戏中的额外维度。\n- 文件“server.properties”用于额外维度的默认“世界属性”",
       "enable": false,
       "blacklist": {
         "Blacklist@class-documentation": "“黑名单”中的维度不会被该模块操作。\n\n使用“黑名单”避免误操作。",
@@ -569,7 +569,7 @@
       "interrupt_distance@field-documentation": "我们应该取消传送多远。",
       "interrupt_distance": 1,
       "dimension": {
-        "Dimension@class-documentation": "只允许采用以下尺寸。\n\n笔记：\n  - 其他一些模组会添加额外的“维度”（例如模组“the-bumblezone-fabric”）。他们的维度门户将以不同的方式工作，因此“传送预热模块”可能与这些模组不兼容。\n\n    在默认选项中，我们只允许在“vanilla miencraft”维度中进行传送预热。",
+        "Dimension@class-documentation": "只允许采用以下尺寸。\n\nNote：\n  - 其他一些模组会添加额外的“维度”（例如模组“the-bumblezone-fabric”）。他们的维度门户将以不同的方式工作，因此“传送预热模块”可能与这些模组不兼容。\n\n    在默认选项中，我们只允许在“vanilla miencraft”维度中进行传送预热。",
         "list@skip-walk": "设定类型",
         "list": [
           "我的世界:主世界",
@@ -745,7 +745,7 @@
       }
     },
     "anti_build": {
-      "AntiBuild@class-documentation": "该模块提供反构建目的。\n\n用例：禁止某些项目/块/实体\n\n反类型：\n- 中断块\n- 地点块\n- 交互项目\n- 交互块\n- 交互实体\n\n例如，假设您想禁止 TNT：\n1. 将 `minecraft:tnt` 添加到 `place_block` 列表中\n\n一切都完成了。\n\n使用 `/lp user \u003cplayer\u003e 权限集 fuji.anti_build.place_block.bypass.minecraft:tnt` 来\n允许玩家放置 tnt。\n\n尖端：\n- 要查询“blcok 标识符”，请使用“/setblock ~ ~ ~ ...”命令。\n- 要查询“实体标识符”，请使用“/summon ...”命令。\n- 要查询“项目标识符”，请使用“/give ...”命令。",
+      "AntiBuild@class-documentation": "该模块提供反构建目的。\n\n用例：禁止某些项目/块/实体\n\n反类型：\n- 中断块\n- 地点块\n- 交互项目\n- 交互块\n- 交互实体\n\n例如，假设您想禁止 TNT：\n1. 将 `minecraft:tnt` 添加到 `place_block` 列表中\n\n一切都完成了。\n\n使用 `/lp user \u003cplayer\u003e 权限集 fuji.anti_build.place_block.bypass.minecraft:tnt` 来\n允许玩家放置 tnt。\n\n提示：\n- 要查询“blcok 标识符”，请使用“/setblock ~ ~ ~ ...”命令。\n- 要查询“实体标识符”，请使用“/summon ...”命令。\n- 要查询“项目标识符”，请使用“/give ...”命令。",
       "enable": false,
       "anti": {
         "break_block": {
@@ -781,7 +781,7 @@
       }
     },
     "color": {
-      "Color@class-documentation": "该模块为：标志、铁砧提供着色\n\n尖端：\n- 您可以使用“迷你消息语言”来定义复杂的消息格式。 （更多内容请参见“聊天模块”）",
+      "Color@class-documentation": "该模块为：标志、铁砧提供着色\n\n提示：\n- 您可以使用“迷你消息语言”来定义复杂的消息格式。 （更多内容请参见“聊天模块”）",
       "enable": false,
       "sign": {
         "Sign@class-documentation": "为所有标志块启用“颜色”。",
@@ -802,7 +802,7 @@
       "fake_player_manager": {
         "FakePlayerManager@class-documentation": "启用此模块需要安装“carpet-fabric”模组。\n\n该模块为“fake-player”提供了一些管理。\n\n命令：\n- /player who -\u003e 查询假玩家的所有者。\n- /player renew -\u003e 更新所有假玩家。",
         "enable": true,
-        "caps_limit_rule@field-documentation": "每个玩家可以生成多少个假玩家（在不同的时间）？\n\n元组的意思是(day_of_week, 分钟_of_the_day, max_fake_player_per_player)。\nday_of_week 的范围是 [1,7]。\n分钟_of_the_day 的范围是 [0, 1440]。\n\n例如：(1, 0, 2) 表示如果 days_of_week \u003e\u003d 1，并且 分钟_of_the_day \u003e\u003d 0，则 max_fake_player_per_player 现在为 2。\n\n另外，您可以添加多条规则，规则是从上到下检查的。\n匹配当前时间的第一条规则将用于决定 max_fake_player_per_player。\n\n您可以发出“/player who”来查看假玩家的所有者。\n只有所有者才能操作假玩家。 （op可以绕过这个限制）",
+        "caps_limit_rule@field-documentation": "每个玩家可以生成多少个假玩家（在不同的时间）？\n\n元组的意思是(day_of_week, 分钟_of_the_day, max_fake_player_per_player)。\nday_of_week 的范围是 [1,7]。\n分钟_of_the_day 的范围是 [0, 1440]。\n\n例如：(1, 0, 2) 表示如果 days_of_week \u003e\u003d 1，并且 分钟_of_the_day \u003e\u003d 0，则 max_fake_player_per_player 现在为 2。\n\n另外，您可以添加多条规则，规则是从上到下检查的。\n匹配当前时间的第一条规则将用于决定 max_fake_player_per_player。\n\n您可以使用指令“/player who”来查看假玩家的所有者。\n只有所有者才能操作假玩家。 （op可以绕过这个限制）",
         "caps_limit_rule@skip-walk": "列表类型",
         "caps_limit_rule": [
           [
@@ -811,7 +811,7 @@
             2
           ]
         ],
-        "renew_duration_ms@field-documentation": "当玩家发出命令“/player renew”时，我们应该更新多长时间\n\n命令“/player renew”允许玩家手动更新他的所有“fake-player”。\n\n如果假玩家不更新，那么它就会过期并被杀死。\n\n用例：避免一些长期活着的假玩家。",
+        "renew_duration_ms@field-documentation": "当玩家使用指令命令“/player renew”时，我们应该更新多长时间\n\n命令“/player renew”允许玩家手动更新他的所有“fake-player”。\n\n如果假玩家不更新，那么它就会过期并被杀死。\n\n用例：避免一些长期活着的假玩家。",
         "renew_duration_ms": 43200000,
         "transform_name@field-documentation": "假冒玩家姓名变换规则。\n\n用例：为假玩家添加前缀或后缀。",
         "transform_name": "_假_%名称%",
@@ -831,11 +831,11 @@
         "enable": true
       },
       "for_each": {
-        "ForEach@class-documentation": "该模块提供`/foreach`命令。\n\n如果命令仅针对“单人玩家”，则可以使用“foreach”将其应用于“所有玩家”\n\n示例 1：`/foreach say hello %player:name%`\n\n笔记：\n- 如果你在`scheduler module`中使用`foreach`，那么你应该`escape`（用`双引号`写`%fuji:escape player:name%`而不是`%player:name%`）`placeholder` 。\n    这是因为调度程序模块会尝试解析占位符，而你需要对占位符进行转义，以便 foreach commnad 可以解析占位符。\n    以下是调度程序命令列表中关于“escape”“foreach 命令”的示例：“foreach Give %fuji:escapeplayer:name%minecraft:diamond 16”",
+        "ForEach@class-documentation": "该模块提供`/foreach`命令。\n\n如果命令仅针对“单人玩家”，则可以使用“foreach”将其应用于“所有玩家”\n\n示例 1：`/foreach say hello %player:name%`\n\nNote：\n- 如果你在`scheduler module`中使用`foreach`，那么你应该`escape`（用`双引号`写`%fuji:escape player:name%`而不是`%player:name%`）`placeholder` 。\n    这是因为调度程序模块会尝试解析占位符，而你需要对占位符进行转义，以便 foreach commnad 可以解析占位符。\n    以下是调度程序命令列表中关于“escape”“foreach 命令”的示例：“foreach Give %fuji:escapeplayer:name%minecraft:diamond 16”",
         "enable": true
       },
       "chain": {
-        "Chain@class-documentation": "链命令允许您运行另外 2 个命令，第一个是任意命令，第二个是链命令。\n\n示例1：\n该命令将被一一执行。\n`/链说 1 链说 2 链说 3`\n\n示例2：\n如果前一个命令“失败”，该链将“断裂”。\n`/这里链错误命令链说 2`\n\n笔记：\n- 在原版《我的世界》中，命令的“返回值”为“失败”、“通过”和“成功”",
+        "Chain@class-documentation": "链命令允许您运行另外 2 个命令，第一个是任意命令，第二个是链命令。\n\n示例1：\n该命令将被一一执行。\n`/链说 1 链说 2 链说 3`\n\n示例2：\n如果前一个命令“失败”，该链将“断裂”。\n`/这里链错误命令链说 2`\n\nNote：\n- 在原版《我的世界》中，命令的“返回值”为“失败”、“通过”和“成功”",
         "enable": true
       },
       "delay": {
