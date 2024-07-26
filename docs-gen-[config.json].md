@@ -18,7 +18,7 @@
 > 
 > - Most of the configuration files use `.json` file format, so you might want to use a better `text-editor` to highlight the file.
 > 
->   A good editor for json edit is `visual studio code`: [Visual Studio Code - Web Online Editor](https://vscode.dev/)
+>   A good editor for json is `visual studio code`: [Visual Studio Code - Web Online Editor](https://vscode.dev/)
 >
 > </td></tr></table>
 > 
