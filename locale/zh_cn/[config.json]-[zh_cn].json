@@ -1,5 +1,5 @@
 {
-  "ConfigModel@class-documentation": "提示: 该文档由机器翻译提供，经由人工润色。若文档中有任何错误，或文档过期，请参阅最新的英文版文档。\n\n\n欢迎来到 fuji-fabric 的官方文档。\n\n提示:\n- 浏览器左侧的“引号栏”\u003d结构嵌套级别。您可以看到您处于哪个级别。\n- 您可以按键盘上的“CTRL + F”键，然后搜索您想知道的任何“配置键”。\n- 如果有任何不清楚的地方，请在 github 中创建issue。\n\nNote:\n- 大多数配置文件使用“.json”文件格式，因此您可能需要使用更好的“文本编辑器”来高亮显示该文件。\n  一个很好的 json 编辑器是“Visual Studio Code”:[Visual Studio Code - Web 在线编辑器](https://vscode.dev/)",
+  "ConfigModel@class-documentation": "**提示: 该文档由机器翻译提供，经由人工润色。若文档中有任何错误，或文档过期，请参阅最新的英文版文档。**\n\n\n\n\n欢迎来到 fuji-fabric 的官方文档。\n\n提示:\n- 浏览器左侧的“引号栏”\u003d结构嵌套级别。您可以看到您处于哪个级别。\n- 您可以按键盘上的“CTRL + F”键，然后搜索您想知道的任何“配置键”。\n- 如果有任何不清楚的地方，请在 github 中创建issue。\n\nNote:\n- 大多数配置文件使用“.json”文件格式，因此您可能需要使用更好的“文本编辑器”来高亮显示该文件。\n  一个很好的 json 编辑器是“Visual Studio Code”:[Visual Studio Code - Web 在线编辑器](https://vscode.dev/)",
   "common": {
     "Common@class-documentation": "该模组的通用选项，将影响“所有模块”。",
     "quartz": {
