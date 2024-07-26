@@ -1345,9 +1345,9 @@
 >>> 
 >>> /say%player:name%
 >>> 
->>> 第 2 行空
+>>> line 2 empty
 >>> 
->>> 第 3 行空
+>>> line 3 empty
 >>> 
 >>> line 4 empty
 >>> 
