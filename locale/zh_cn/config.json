@@ -33,7 +33,7 @@
       "enable": false
     },
     "chat": {
-      "Chat@class-documentation": "该模块提供聊天自定义功能。 （您可能还想启用“占位符模块”）\n\n命令:/聊天\n\n特征:\n- 您可以创建自己的“正则表达式转换器”来替换输入消息。\n- 您可以在聊天消息中插入任何“占位符”，例如“%world:name%”。 （查看更多占位符:https://placeholders.pb4.eu/user/default-placeholders/）\n- 您可以插入玩家的前缀和后缀。只需插入“%fuji:player_prefix%”和“%fuji:player_suffix%”。\n    需要安装“luckperms”。另请参阅:https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta\n      安装 `luckperms` mod 后，只需使用指令 `/lp group default meta setprefix <yellow>[awesome]` 来分配前缀。\n      不要忘记更改`Chat module`的格式，并使用指令`/fuji reload`\n- 你可以插入“item”、“inv”和“ender”来显示“你手中的物品”、“你的库存”和“你的末影箱”\n- 您可以插入“Steve”来提及另一位名为“Steve”的玩家。\n- 您可以插入`pos`来显示位置。\n- 您可以使用“markdown语言”来定义简单的格式。\n- 您可以使用“迷你消息语言”来定义复杂的格式。\n    请参阅:https://docs.advntr.dev/minimessage/format.html\n    请参阅:https://placeholders.pb4.eu/user/quicktext\n- 除了“服务器聊天格式”之外，每个玩家还可以使用“/chat format set”命令来设置“每个玩家的聊天格式”\n- 该模块不会“取消”普通聊天事件，因此它可以与“其他聊天相关模组”一起使用。\n\n占位符:\n- ％fuji:item％\n- ％fuji:inv％\n- ％fuji:ender％\n- ％fuji:pos％\n- ％fuji:日期％\n- ％fuji:player_prefix％\n- ％fuji:player_suffix％",
+      "Chat@class-documentation": "该模块提供聊天自定义功能。 （您可能还想启用“占位符模块”）\n\n命令:/聊天\n\n特征:\n- 您可以创建自己的“正则表达式转换器”来替换输入消息。\n- 您可以在聊天消息中插入任何“占位符”，例如“%world:name%”。 （查看更多占位符:https://placeholders.pb4.eu/user/default-placeholders/）\n- 您可以插入玩家的前缀和后缀。只需插入“%fuji:player_prefix%”和“%fuji:player_suffix%”。\n    需要安装“luckperms”。另请参阅:https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta\n      安装 `luckperms` mod 后，只需使用指令 `/lp group default meta setprefix <yellow>[awesome]` 来分配前缀。\n      不要忘记更改`Chat module`的格式，并使用指令`/fuji reload`\n- 你可以插入“item”、“inv”和“ender”来显示“你手中的物品”、“你的库存”和“你的末影箱”\n- 您可以插入“Steve”来提及另一位名为“Steve”的玩家。\n- 您可以插入`pos`来显示位置。\n- 您可以使用“markdown语言”来定义简单的格式。\n- 您可以使用“迷你消息语言”来定义复杂的格式。\n    请参阅:https://docs.advntr.dev/minimessage/format.html\n    请参阅:https://placeholders.pb4.eu/user/quicktext\n- 除了“服务器聊天格式”之外，每个玩家还可以使用“/chat format set”命令来设置“每个玩家的聊天格式”\n- 该模块不会“取消”普通聊天事件，因此它可以与“其他聊天相关模组”一起使用。\n\n占位符:\n- ％fuji:item％\n- ％fuji:inv％\n- ％fuji:ender％\n- ％fuji:pos％\n- ％fuji:date％\n- ％fuji:player_prefix％\n- ％fuji:player_suffix％",
       "enable": false,
       "format@field-documentation": "所有玩家的服务器聊天格式。",
       "format": "<#B1B2FF>[%fuji:player_playtime%🔥 %fuji:player_mined%⛏ %fuji:player_placed%🔳 %fuji:player_killed%🗡 %fuji:player_moved%🌍]<reset> <<dark_green><click:suggest_command:'/ msg %player:name% '><hover:show_text:'时间:%fuji:date%<newline><italic>点击回复'>%player:displayname_visual%</hover></click></dark_green>> ％message％",
@@ -70,7 +70,7 @@
       "mention_player": {
         "MentionPlayer@class-documentation": "如果您在聊天消息中插入“Steve”，则名为“Steve”的玩家将获得提醒。",
         "sound@field-documentation": "您可以使用“/playsound ...”命令查询所有“声音标识符”。",
-        "sound": "实体.experience_orb.pickup",
+        "sound": "entity.experience_orb.pickup",
         "volume": 100,
         "pitch": 1,
         "repeat_count@field-documentation": "声音重复计数。",
@@ -90,7 +90,7 @@
       }
     },
     "placeholder": {
-      "Placeholder@class-documentation": "该模块提供了一些额外的“占位符”。\n\n额外的占位符:\n- ％fuji:player_mined％\n- ％fuji:server_mined％\n- %fuji:player_placed%\n- ％fuji:server_placed％\n- ％fuji:player_killed％\n- ％fuji:server_killed％\n- ％fuji:player_moved％\n- ％fuji:server_moved％\n- ％fuji:player_playtime％\n- ％fuji:server_playtime％\n- %fuji:health_bar% -> 显示玩家的生命条\n- %fuji:rotate hello% -> 每次旋转“hello”字符串。\n- %fuji:has_permission <permission>% -> 检查 luckyperms 权限\n- %fuji:get_meta <meta>% -> 获取 luckyperms 元\n- %fuji:random_player% -> 从在线玩家中随机获取一名玩家\n- %fuji:random <min> <max>% -> 获取随机数\n- %fuji:escape <placeholer-name>% -> 转义占位符。\n  您可以方便地使用多级转义: `%fuji:escape player:name%` = `%fuji:escape player:name 1`\n\n提示:\n- 您还可以使用[默认可用占位符](https://placeholders.pb4.eu/user/default-placeholders/)\n  在任何地方。 （是的，您可以在`en_us.json`语言文件中使用`placeholder`，它可以工作）\n- 有一些模组还提供额外的占位符，请参阅:[提供额外占位符的其他模组](https://placeholders.pb4.eu/user/mod-placeholders/)",
+      "Placeholder@class-documentation": "该模块提供了一些额外的“占位符”。\n\n额外的占位符:\n- ％fuji:player_mined％\n- ％fuji:server_mined％\n- %fuji:player_placed%\n- ％fuji:server_placed％\n- ％fuji:player_killed％\n- ％fuji:server_killed％\n- ％fuji:player_moved％\n- ％fuji:server_moved％\n- ％fuji:player_playtime％\n- ％fuji:server_playtime％\n- %fuji:health_bar% -> 显示玩家的生命条\n- %fuji:rotate hello% -> 每次旋转“hello”字符串。\n- %fuji:has_permission <permission>% -> 检查 luckyperms 权限\n- %fuji:get_meta <meta>% -> 获取 luckyperms 元\n- %fuji:random_player% -> 从在线玩家中随机获取一名玩家\n- %fuji:random <min> <max>% -> 获取随机数\n- %fuji:escape <placeholer-name>% -> 转义占位符。\n  您可以方便地使用多级转义: `%fuji:escape player:name%` = `%fuji:escape player:name 1`\n\n提示:\n- 您还可以使用[默认可用占位符](https://placeholders.pb4.eu/user/default-placeholders/)在任何地方。 （是的，您可以在`en_us.json`语言文件中使用`placeholder`，它可以工作）\n- 有一些模组还提供额外的占位符，请参阅:[提供额外占位符的其他模组](https://placeholders.pb4.eu/user/mod-placeholders/)",
       "enable": false
     },
     "motd": {
@@ -745,7 +745,7 @@
       }
     },
     "anti_build": {
-      "AntiBuild@class-documentation": "该模块提供反构建目的。\n\n用例:禁止某些物品/块/实体\n\n禁止类型:\n- 破坏方块\n- 放置方块\n- 交互物品\n- 交互方块\n- 交互实体\n\n例如，假设您想禁止 TNT:\n1. 将 `minecraft:tnt` 添加到 `place_block` 列表中\n\n一切都完成了。\n\n使用 `/lp user <player> 权限集 fuji.anti_build.place_block.bypass.minecraft:tnt` 来\n允许玩家放置 tnt。\n\n提示:\n- 要查询“方块标识符”，请使用“/setblock ~ ~ ~ ...”命令。\n- 要查询“实体标识符”，请使用“/summon ...”命令。\n- 要查询“物品标识符”，请使用“/give ...”命令。",
+      "AntiBuild@class-documentation": "该模块提供反构建目的。\n\n用例:禁止某些物品/方块/实体\n\n禁止类型:\n- 破坏方块\n- 放置方块\n- 交互物品\n- 交互方块\n- 交互实体\n\n例如，假设您想禁止 TNT:\n1. 将 `minecraft:tnt` 添加到 `place_block` 列表中\n\n一切都完成了。\n\n使用 `/lp user <player> 权限集 fuji.anti_build.place_block.bypass.minecraft:tnt` 来\n允许玩家放置 tnt。\n\n提示:\n- 要查询“方块标识符”，请使用“/setblock ~ ~ ~ ...”命令。\n- 要查询“实体标识符”，请使用“/summon ...”命令。\n- 要查询“物品标识符”，请使用“/give ...”命令。",
       "enable": false,
       "anti": {
         "break_block": {

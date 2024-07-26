@@ -280,7 +280,7 @@
 >>> 
 >>> - ％fuji:pos％
 >>> 
->>> - ％fuji:日期％
+>>> - ％fuji:date％
 >>> 
 >>> - ％fuji:player_prefix％
 >>> 
@@ -338,7 +338,7 @@
 >>>> 
 >>>> 
 >>>> ```json
->>>> "sound": "实体.experience_orb.pickup"
+>>>> "sound": "entity.experience_orb.pickup"
 >>>> ```
 >>>> 
 >>>> </td></tr></table>
@@ -2593,7 +2593,7 @@
 >>> 
 >>> 
 >>> 
->>> 用例:禁止某些物品/块/实体
+>>> 用例:禁止某些物品/方块/实体
 >>> 
 >>> 
 >>> 
