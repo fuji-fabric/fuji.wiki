@@ -494,7 +494,7 @@
       "enable": false
     },
     "command_event": {
-      "CommandEvent@class-documentation": "该模块允许“服务器”在“事件”发生后执行命令。\n\n示例1:\n假设您想要发送公告并设置新手玩家的随机生成点。\n您可以在玩家首次加入事件中编写命令列表\n````\n“on_player_first_joined”:{\n  “命令列表”:[\n    \"sendbroadcast <light_purple>欢迎新玩家%player:name%加入我们！\",\n    “执行为％player:name％运行rtp”，\n    “延迟 10 个生成点 %player:name%”\n  ]\n},\n````\n\nNote:\n- 您可以使用“占位符模块”提供的占位符。",
+      "CommandEvent@class-documentation": "该模块允许“服务器”在“事件”发生后执行命令。\n\n示例1:\n假设您想要发送公告并设置新手玩家的随机生成点。\n您可以在玩家首次加入事件中编写命令列表\n````\n“on_player_first_joined”:{\n  “命令列表”:[\n    \"sendbroadcast <light_purple>欢迎新玩家%player:name%加入我们！\",\n    “execute as ％player:name％ run rtp”，\n    “delay 10 spawnpoint %player:name%”\n  ]\n},\n````\n\nNote:\n- 您可以使用“占位符模块”提供的占位符。",
       "enable": false,
       "event": {
         "on_player_death": {
@@ -839,7 +839,7 @@
         "enable": true
       },
       "delay": {
-        "Delay@class-documentation": "延迟命令允许您..............................执行命令。\n\n示例 1:“/delay 3 表示已过三秒”\n\n示例 2:“/delay 1 延迟 2 延迟 3 表示 6 秒过去了。”",
+        "Delay@class-documentation": "delay命令允许您..............................执行命令。\n\n示例 1:“/delay 3 表示已过三秒”\n\n示例 2:“/delay 1 delay 2 delay 3 表示 6 秒过去了。”",
         "enable": true
       },
       "shell": {
