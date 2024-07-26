@@ -456,7 +456,9 @@
 >>> 
 >>> - %fuji:random <min> <max>% -> get a random number
 >>> 
->>> - %fuji:escape <placeholer-name>% -> escape a placeholder
+>>> - %fuji:escape <placeholer-name>% -> escape a placeholder.
+>>> 
+>>>   You can use multi-level escape in a convenient way: `%fuji:escape player:name%` = `%fuji:escape player:name 1`
 >>> 
 >>> 
 >>> 
@@ -833,7 +835,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "dimension": [{"dimension":"minecraft:overworld","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"minecraft:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"minecraft:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":256,"maxTryTimes":16},{"dimension":"world:overworld","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"world:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"world:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":0,"maxRange":48,"minY":0,"maxY":256,"maxTryTimes":16}]
+>>>> "dimension": [{"dimension":"minecraft:overworld","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"minecraft:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"minecraft:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":256,"maxTryTimes":16},{"dimension":"fuji:overworld","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"fuji:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"fuji:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":0,"maxRange":48,"minY":0,"maxY":256,"maxTryTimes":16}]
 >>>> ```
 >>>> 
 >>>> 
@@ -1571,12 +1573,80 @@
 >>>> 
 >>>> 
 >>> 
+>>>> **sit**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> This module provides `/sit` command, and the ability to sit by right-click any chair.
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": false
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "allow_right_click_sit": true
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "max_distance_to_sit": -1
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "must_be_stairs": true
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "required_empty_hand": false
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "allow_sneaking": false
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "no_opaque_block_above": false
+>>>> ```
+>>>> 
+>>>> 
+>>> 
 >>>> **heal**
 >>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
 >>>> This module provides `/heal` command.
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **lore**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Allows you to custom lore in your hand.
+>>>> 
+>>>> 
+>>>> 
+>>>> Command: /lore
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 1: `/lore set <rainbow>the first line<newline><bold><green>the second`
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1627,6 +1697,29 @@
 >>>> 
 >>>> ```json
 >>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **nickname**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> This module provides `/nickname` command.
+>>>> 
+>>>> 
+>>>> 
+>>>> Tips:
+>>>> 
+>>>> - You can query real name using `realname module`
+>>>> 
+>>>> - To show the `nickname`, you need to use `%player:displayname%` or `%player:displayname_visual%` placeholders.
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -1792,6 +1885,38 @@
 >>> <table><tr><td>
 >>> 
 >>> This module allows the `server` to execute commands after an `event` occurs.
+>>> 
+>>> 
+>>> 
+>>> Example 1:
+>>> 
+>>> Let's say you want to send broadcast and set random spawnpoint of a newbie player.
+>>> 
+>>> You can write the command list in player first join event
+>>> 
+>>> ```
+>>> 
+>>> "on_player_first_joined": {
+>>> 
+>>>   "command_list": [
+>>> 
+>>>     "sendbroadcast <light_purple>Welcome new player %player:name% to join us!",
+>>> 
+>>>     "execute as %player:name% run rtp",
+>>> 
+>>>     "delay 10 spawnpoint %player:name%"
+>>> 
+>>>   ]
+>>> 
+>>> },
+>>> 
+>>> ```
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - You can use placeholders provided by `placeholder module`.
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1901,19 +2026,25 @@
 >>> 
 >>> 
 >>> 
+>>> Tips:
+>>> 
+>>> - The `/world tp` command use the `setup` list defined by `rtp module`.
+>>> 
+>>> - If you want to run `/world reset ...` command automatically, just use `command scheduler module`
+>>> 
+>>> 
+>>> 
 >>> Note:
->>> 
->>> - `dimension type` is used to create `dimension`, there are 4 `dimension type` in vanilla minecraft: `minecraft:overworld`, `minecraft:overworld_caves`, `minecraft:the_nether` and `minecraft:the_end`
->>> 
->>> - This module will ignore the vanilla minecraft worlds which prefix with `minecraft:`
->>> 
->>> - In order to create extra dimensions of a `dimension type`, you need to at least exist one dimension of that dimension type.
 >>> 
 >>> - In vanilla minecraft, 1 world contains 3 dimensions (minecraft:overworld, minecraft:the_nether, minecraft:the_end)
 >>> 
 >>>   You can see the `dimension` of a `world` in `world/level.dat` file.
 >>> 
->>> - Instead of writ.suggests(CommandHelper.Suggestion.dimension());ing data into the file `world/level.dat`, fuji will load the extra dimensions in game dynamically.
+>>> - `dimension type` is used to create `dimension`, there are 4 `dimension type` in vanilla minecraft: `minecraft:overworld`, `minecraft:overworld_caves`, `minecraft:the_nether` and `minecraft:the_end`
+>>> 
+>>> - In order to create extra dimensions of a `dimension type`, you need to at least exist one dimension of that dimension type.
+>>> 
+>>> - Instead of writing data into the file `world/level.dat`, fuji will load the extra dimensions in game dynamically.
 >>> 
 >>> - The file `server.properties` is used for the default `world properties` of extra dimensions
 >>>
@@ -1923,18 +2054,6 @@
 >>> "enable": false
 >>> ```
 >>> 
->>> 
->>> <table><tr><td>
->>> 
->>> When to auto reset resource worlds
->>>
->>> 
->>> 
->>> ```json
->>> "reset_cron": "0 0 20 * * ?"
->>> ```
->>> 
->>> </td></tr></table>
 >>> 
 >>>> **blacklist**
 >>>> 
@@ -1952,39 +2071,6 @@
 >>>> "dimension_list": ["minecraft:overworld","minecraft:the_nether","minecraft:the_end"]
 >>>> ```
 >>>> 
->>>> 
->>> 
->> 
->>> **newbie_welcome**
->>>  `module`
->>> 
->>> <table><tr><td>
->>> 
->>> This module provides some jobs to trigger when a player is the first time to join the server.
->>>
->>> </td></tr></table>
->>> 
->>> ```json
->>> "enable": false
->>> ```
->>> 
->>> 
->>>> **random_spawn_point**
->>>>  `module`
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> Random teleport the newbie player, and set his bed location.
->>>>
->>>> </td></tr></table>
->>>> 
->>>> ```json
->>>> "enable": true
->>>> ```
->>>> 
->>>> 
->>>>> **setup**
->>>>> 
 >>>> 
 >>> 
 >> 
@@ -2299,21 +2385,6 @@
 >>> </td></tr></table>
 >>> 
 >> 
->>> **op_protect**
->>>  `module`
->>> 
->>> <table><tr><td>
->>> 
->>> auto deop an op-player when he leaves the server.
->>>
->>> </td></tr></table>
->>> 
->>> ```json
->>> "enable": false
->>> ```
->>> 
->>> 
->> 
 >>> **whitelist**
 >>>  `module`
 >>> 
@@ -2378,51 +2449,6 @@
 >>> 
 >>> ```json
 >>> "enable": false
->>> ```
->>> 
->>> 
->> 
->>> **sit**
->>>  `module`
->>> 
->>> <table><tr><td>
->>> 
->>> This module provides `/sit` command, and the ability to sit by right-click any chair.
->>>
->>> </td></tr></table>
->>> 
->>> ```json
->>> "enable": false
->>> ```
->>> 
->>> 
->>> ```json
->>> "allow_right_click_sit": true
->>> ```
->>> 
->>> 
->>> ```json
->>> "max_distance_to_sit": -1
->>> ```
->>> 
->>> 
->>> ```json
->>> "must_be_stairs": true
->>> ```
->>> 
->>> 
->>> ```json
->>> "required_empty_hand": false
->>> ```
->>> 
->>> 
->>> ```json
->>> "allow_sneaking": false
->>> ```
->>> 
->>> 
->>> ```json
->>> "no_opaque_block_above": false
 >>> ```
 >>> 
 >>> 
@@ -2650,29 +2676,6 @@
 >>>>> 
 >>>>> 
 >>>> 
->>> 
->> 
->>> **nickname**
->>>  `module`
->>> 
->>> <table><tr><td>
->>> 
->>> This module provides `/nickname` command.
->>> 
->>> 
->>> 
->>> Tips:
->>> 
->>> - You can query real name using `realname module`
->>> 
->>> - To show the `nickname`, you need to use `%player:displayname%` or `%player:displayname_visual%` placeholders.
->>>
->>> </td></tr></table>
->>> 
->>> ```json
->>> "enable": false
->>> ```
->>> 
 >>> 
 >> 
 >>> **color**
@@ -2967,6 +2970,66 @@
 >>>>     It's because the scheduler module will try to parse the placeholder, and you need to escape the placeholder, so that the placeholder can be parsed by foreach commnad.
 >>>> 
 >>>>     Here is an example about `escape` the `foreach command` in scheduler command list: `foreach give %fuji:escape player:name% minecraft:diamond 16`
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **chain**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> A chain command allows you to run another 2 commands, the first is any command, and the second is the chain command.
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 1:
+>>>> 
+>>>> The command will be executed one by one.
+>>>> 
+>>>> `/chain say 1 chain say 2 chain say 3`
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 2:
+>>>> 
+>>>> The chain will `break` if the previous command `failed`.
+>>>> 
+>>>> `/chain bad command here chain say 2`
+>>>> 
+>>>> 
+>>>> 
+>>>> Note:
+>>>> 
+>>>> - In vanilla minecraft, the `return value` of command, are `failed`, `pass` and `success`
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **delay**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Delay command allows you to ............................ execute a command.
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 1: `/delay 3 say three seconds passed`
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 2: `/delay 1 delay 2 delay 3 say 6 seconds passed.`
 >>>>
 >>>> </td></tr></table>
 >>>> 
