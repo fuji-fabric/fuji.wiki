@@ -368,7 +368,7 @@
       ]
     },
     "command_interactive": {
-      "CommandInteractive@class-documentation": "该模块允许您在“告示牌”中编写命令。\n\n例子1\n````\n/say%player:name%\n第 2 行空\n第 3 行空\n4号线空无一人\n````\n\n例子2\n````\nprefix/say the first\n/say the second\n/say%player:name%\n/say the last\n````\n\n例子3\n````\nprefix/say this is the\nfirst/say and\nthe second\n第 4 行空\n````\n\nNote:\n- 您需要按“shift + 右键单击​​”来编辑“交互式告示牌”\n- 该命令作为“控制台中的玩家”执行。 （不作为控制台执行）",
+      "CommandInteractive@class-documentation": "该模块允许您在“告示牌”中编写命令。\n\n例子1\n````\n/say%player:name%\n第 2 行空\n第 3 行空\nline 4 empty\n````\n\n例子2\n````\nprefix/say the first\n/say the second\n/say%player:name%\n/say the last\n````\n\n例子3\n````\nprefix/say this is the\nfirst/say and\nthe second\nline 4 empty\n````\n\nNote:\n- 您需要按“shift + 右键单击​​”来编辑“交互式告示牌”\n- 该命令作为“控制台中的玩家”执行。 （不作为控制台执行）",
       "enable": false
     },
     "command_warmup": {
