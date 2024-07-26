@@ -368,7 +368,7 @@
       ]
     },
     "command_interactive": {
-      "CommandInteractive@class-documentation": "该模块允许您在“告示牌”中编写命令。\n\n例子1\n````\n/say%player:name%\n第 2 行空\n第 3 行空\n4号线空无一人\n````\n\n例子2\n````\n前缀/先说\n/说第二个\n/say%player:name%\n/说出最后一个命令\n````\n\n例子3\n````\n前缀/说这是\n第一个/说和\n第二\n第 4 行空\n````\n\nNote:\n- 您需要按“shift + 右键单击​​”来编辑“交互式告示牌”\n- 该命令作为“控制台中的玩家”执行。 （不作为控制台执行）",
+      "CommandInteractive@class-documentation": "该模块允许您在“告示牌”中编写命令。\n\n例子1\n````\n/say%player:name%\n第 2 行空\n第 3 行空\n4号线空无一人\n````\n\n例子2\n````\nprefix/say the first\n/say the second\n/say%player:name%\n/say the last\n````\n\n例子3\n````\nprefix/say this is the\nfirst/say and\nthe second\n第 4 行空\n````\n\nNote:\n- 您需要按“shift + 右键单击​​”来编辑“交互式告示牌”\n- 该命令作为“控制台中的玩家”执行。 （不作为控制台执行）",
       "enable": false
     },
     "command_warmup": {
@@ -835,7 +835,7 @@
         "enable": true
       },
       "chain": {
-        "Chain@class-documentation": "链命令允许您运行另外 2 个命令，第一个是任意命令，第二个是链命令。\n\n示例1:\n该命令将被一一执行。\n`/链说 1 链说 2 链说 3`\n\n示例2:\n如果前一个命令“失败”，该链将“断裂”。\n`/这里链错误命令链说 2`\n\nNote:\n- 在原版minecraft中，命令的“返回值”为“失败”、“通过”和“成功”",
+        "Chain@class-documentation": "链命令允许您运行另外 2 个命令，第一个是任意命令，第二个是链命令。\n\n示例1:\n该命令将被一一执行。\n`/chain say 1 chain say 2 chain say 3`\n\n示例2:\n如果前一个命令“失败”，该链将“断裂”。\n`/chain here is bad command chain say 2`\n\nNote:\n- 在原版minecraft中，命令的“返回值”为“失败”、“通过”和“成功”",
         "enable": true
       },
       "delay": {
