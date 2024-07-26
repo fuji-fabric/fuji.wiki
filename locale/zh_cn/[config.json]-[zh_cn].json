@@ -1,5 +1,5 @@
 {
-  "ConfigModel@class-documentation": "欢迎来到 fuji-fabric 的官方文档。\n\n提示:\n- 浏览器左侧的“引号栏”\u003d结构嵌套级别。您可以看到您处于哪个级别。\n- 您可以按键盘上的“CTRL + F”键，然后搜索您想知道的任何“配置键”。\n- 如果有任何不清楚的地方，请在 github 中创建issue。\n\nNote:\n- 大多数配置文件使用“.json”文件格式，因此您可能需要使用更好的“文本编辑器”来高亮显示该文件。\n  一个很好的 json 编辑器是“Visual Studio Code”:[Visual Studio Code - Web 在线编辑器](https://vscode.dev/)",
+  "ConfigModel@class-documentation": "提示: 该文档由机器翻译提供，经由人工润色。若文档中有任何错误，或文档过期，请参阅最新的英文版文档。\n\n\n欢迎来到 fuji-fabric 的官方文档。\n\n提示:\n- 浏览器左侧的“引号栏”\u003d结构嵌套级别。您可以看到您处于哪个级别。\n- 您可以按键盘上的“CTRL + F”键，然后搜索您想知道的任何“配置键”。\n- 如果有任何不清楚的地方，请在 github 中创建issue。\n\nNote:\n- 大多数配置文件使用“.json”文件格式，因此您可能需要使用更好的“文本编辑器”来高亮显示该文件。\n  一个很好的 json 编辑器是“Visual Studio Code”:[Visual Studio Code - Web 在线编辑器](https://vscode.dev/)",
   "common": {
     "Common@class-documentation": "该模组的通用选项，将影响“所有模块”。",
     "quartz": {
@@ -802,7 +802,7 @@
       "fake_player_manager": {
         "FakePlayerManager@class-documentation": "启用此模块需要安装“carpet-fabric”模组。\n\n该模块为“fake-player”提供了一些管理。\n\n命令:\n- /player who -\u003e 查询假人玩家的所有者。\n- /player renew -\u003e 续约所有假人玩家。",
         "enable": true,
-        "caps_limit_rule@field-documentation": "每个玩家可以生成多少个假人玩家（在不同的时间）？\n\n元组的意思是(day_of_week, 分钟_of_the_day, max_fake_player_per_player)。\nday_of_week 的范围是 [1,7]。\n分钟_of_the_day 的范围是 [0, 1440]。\n\n例如:(1, 0, 2) 表示如果 days_of_week \u003e\u003d 1，并且 分钟_of_the_day \u003e\u003d 0，则 max_fake_player_per_player 现在为 2。\n\n另外，您可以添加多条规则，规则是从上到下检查的。\n匹配当前时间的第一条规则将用于决定 max_fake_player_per_player。\n\n您可以使用指令“/player who”来查看假人玩家的所有者。\n只有所有者才能操作假人玩家。 （op可以绕过这个限制）",
+        "caps_limit_rule@field-documentation": "每个玩家可以生成多少个假人玩家（在不同的时间）？\n\n元组的意思是(day_of_week, minute_of_the_day, max_fake_player_per_player)。\nday_of_week 的范围是 [1,7]。\nminute_of_the_day 的范围是 [0, 1440]。\n\n例如:(1, 0, 2) 表示如果 days_of_week \u003e\u003d 1，并且 minute_of_the_day \u003e\u003d 0，则 max_fake_player_per_player 现在为 2。\n\n另外，您可以添加多条规则，规则是从上到下检查的。\n匹配当前时间的第一条规则将用于决定 max_fake_player_per_player。\n\n您可以使用指令“/player who”来查看假人玩家的所有者。\n只有所有者才能操作假人玩家。 （op可以绕过这个限制）",
         "caps_limit_rule@skip-walk": "列表类型",
         "caps_limit_rule": [
           [
@@ -843,8 +843,8 @@
         "enable": true
       },
       "shell": {
-        "Shell@class-documentation": "该模块提供“/shell”命令，该命令在“主机 shell”中执行“命令行”。\n\n该模块是一个强大且**危险的模块，**不建议启用它**。\n\n示例 1:`/shell touch %player:name%.dangerous` （使用占位符创建文件）\n\n示例 2:`/shell emacs` （在主机操作系统中执行程序）\n\n示例3:`/shell ...`（可以从互联网下载病毒并执行它！）",
-        "enable_warning": "启用此模块可能会损害您的计算机！您需要将此字段更改为“确认”才能启用此模块",
+        "Shell@class-documentation": "该模块提供“/shell”命令，该命令在“host shell”中执行“命令行”。\n\n该模块是一个强大且非常危险的模块，**不建议启用它**。\n\n示例 1:`/shell touch %player:name%.dangerous` （使用占位符创建文件）\n\n示例 2:`/shell emacs` （在host操作系统中执行程序）\n\n示例3:`/shell ...`（可以从互联网下载病毒并执行它！）",
+        "enable_warning": "启用此模块可能会损害您的计算机！您需要将此字段更改为“CONFIRM”才能启用此模块",
         "enable": false
       }
     }
