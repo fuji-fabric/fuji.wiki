@@ -4,7 +4,7 @@
 > 
 > 
 > 
-> 提示：
+> 提示:
 > 
 > - 浏览器左侧的“引号栏”=结构嵌套级别。您可以看到您处于哪个级别。
 > 
@@ -14,11 +14,11 @@
 > 
 > 
 > 
-> Note：
+> Note:
 > 
 > - 大多数配置文件使用“.json”文件格式，因此您可能需要使用更好的“文本编辑器”来高亮显示该文件。
 > 
->   一个很好的 json 编辑器是“Visual Studio Code”：[Visual Studio Code - Web 在线编辑器](https://vscode.dev/)
+>   一个很好的 json 编辑器是“Visual Studio Code”:[Visual Studio Code - Web 在线编辑器](https://vscode.dev/)
 >
 > </td></tr></table>
 > 
@@ -40,7 +40,7 @@
 >>> 
 >>> Quartz 库使用一种称为“cron 语言”的语言来定义何时触发作业。
 >>> 
->>> 请参阅：[cron 语言生成器](https://www.freeformatter.com/cron-expression-generator-quartz.html)
+>>> 请参阅:[cron 语言生成器](https://www.freeformatter.com/cron-expression-generator-quartz.html)
 >>>
 >>> </td></tr></table>
 >>> 
@@ -50,7 +50,7 @@
 >>> 
 >>> 
 >>> 
->>> 日志级别：关闭 > 致命 > 错误 > 警告 > 信息 > 调试 > 跟踪 > 全部
+>>> 日志级别:关闭 > 致命 > 错误 > 警告 > 信息 > 调试 > 跟踪 > 全部
 >>> 
 >>> - 设置为“OFF”以禁止来自fuji的所有消息。
 >>> 
@@ -58,7 +58,7 @@
 >>> 
 >>> 
 >>> 
->>> Note：
+>>> Note:
 >>> 
 >>> - 建议至少设置“WARN”，以避免“控制台垃圾邮件”
 >>>
@@ -102,7 +102,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "skip": ["头"]
+>>> "skip": ["head"]
 >>> ```
 >>> 
 >>> </td></tr></table>
@@ -149,9 +149,9 @@
 >> 
 >> 
 >> 
->> 问：我如何知道哪个是“模块”？
+>> 问:我如何知道哪个是“模块”？
 >> 
->> 答：所有模块都有一个名为“enable”的选项，或者您可以在字段中看到“module”标签。
+>> 答:所有模块都有一个名为“enable”的选项，或者您可以在字段中看到“module”标签。
 >>
 >> </td></tr></table>
 >> 
@@ -164,7 +164,7 @@
 >>> 
 >>> 
 >>> 
->>> Note：
+>>> Note:
 >>> 
 >>> - 在“启用”或“禁用”“模块”后，必须“重新启动”服务器。
 >>> 
@@ -187,15 +187,15 @@
 >>> 
 >>> 
 >>> 
->>> 不同之处：
+>>> 不同之处:
 >>> 
->>> - 禁用此模块：所有玩家都使用“default_language”
+>>> - 禁用此模块:所有玩家都使用“default_language”
 >>> 
->>> - 启用此模块：如果服务器端支持其语言，将尝试尊重玩家的客户端语言
+>>> - 启用此模块:如果服务器端支持其语言，将尝试尊重玩家的客户端语言
 >>> 
 >>> 
 >>> 
->>> 特征：
+>>> 特征:
 >>> 
 >>> - 尊重玩家的客户端语言设置。
 >>> 
@@ -222,19 +222,19 @@
 >>> 
 >>> 
 >>> 
->>> 命令：/聊天
+>>> 命令:/聊天
 >>> 
 >>> 
 >>> 
->>> 特征：
+>>> 特征:
 >>> 
 >>> - 您可以创建自己的“正则表达式转换器”来替换输入消息。
 >>> 
->>> - 您可以在聊天消息中插入任何“占位符”，例如“%world:name%”。 （查看更多占位符：https://placeholders.pb4.eu/user/default-placeholders/）
+>>> - 您可以在聊天消息中插入任何“占位符”，例如“%world:name%”。 （查看更多占位符:https://placeholders.pb4.eu/user/default-placeholders/）
 >>> 
 >>> - 您可以插入玩家的前缀和后缀。只需插入“%fuji:player_prefix%”和“%fuji:player_suffix%”。
 >>> 
->>>     需要安装“luckperms”。另请参阅：https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta
+>>>     需要安装“luckperms”。另请参阅:https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta
 >>> 
 >>>       安装 `luckperms` mod 后，只需使用指令 `/lp group default meta setprefix <yellow>[awesome]` 来分配前缀。
 >>> 
@@ -250,9 +250,9 @@
 >>> 
 >>> - 您可以使用“迷你消息语言”来定义复杂的格式。
 >>> 
->>>     请参阅：https://docs.advntr.dev/minimessage/format.html
+>>>     请参阅:https://docs.advntr.dev/minimessage/format.html
 >>> 
->>>     请参阅：https://placeholders.pb4.eu/user/quicktext
+>>>     请参阅:https://placeholders.pb4.eu/user/quicktext
 >>> 
 >>> - 除了“服务器聊天格式”之外，每个玩家还可以使用“/chat format set”命令来设置“每个玩家的聊天格式”
 >>> 
@@ -260,21 +260,21 @@
 >>> 
 >>> 
 >>> 
->>> 占位符：
+>>> 占位符:
 >>> 
->>> - ％fuji：项目％
+>>> - ％fuji:item％
 >>> 
->>> - ％fuji：inv％
+>>> - ％fuji:inv％
 >>> 
->>> - ％fuji：渲染％
+>>> - ％fuji:ender％
 >>> 
->>> - ％fuji：pos％
+>>> - ％fuji:pos％
 >>> 
->>> - ％fuji：日期％
+>>> - ％fuji:日期％
 >>> 
->>> - ％fuji：player_prefix％
+>>> - ％fuji:player_prefix％
 >>> 
->>> - ％fuji：player_suffix％
+>>> - ％fuji:player_suffix％
 >>>
 >>> </td></tr></table>
 >>> 
@@ -290,7 +290,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "format": "<#B1B2FF>[%fuji:player_playtime%🔥 %fuji:player_mined%⛏ %fuji:player_placed%🔳 %fuji:player_killed%🗡 %fuji:player_moved%🌍]<重置> <<dark_green><click:suggest_command:'/ msg %player:name% '><hover:show_text:'时间：%fuji:date%<newline><italic>点击消息'>%player:displayname_visual%</hover></click></dark_green>> ％信息％"
+>>> "format": "<#B1B2FF>[%fuji:player_playtime%🔥 %fuji:player_mined%⛏ %fuji:player_placed%🔳 %fuji:player_killed%🗡 %fuji:player_moved%🌍]<reset> <<dark_green><click:suggest_command:'/ msg %player:name% '><hover:show_text:'时间:%fuji:date%<newline><italic>点击回复'>%player:displayname_visual%</hover></click></dark_green>> ％message％"
 >>> ```
 >>> 
 >>> </td></tr></table>
@@ -303,12 +303,12 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 您可以使用“正则表达式语言”来转换玩家的聊天输入（仅聊天消息，无命令用法）。
+>>>> 您可以使用“正则表达式语言”来转换玩家的聊天输入（仅聊天消息，命令不会被重写）。
 >>>>
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "regex": [{"regex":"^BV(\\w{10})","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'https://www.bilibili.com/video/BV$1'>bilibili $1</click></hover></blue></underline>"},{"regex":"(?<=^|\\s)项目(?=\\s|$)","replacement":"％fuji：项目％"},{"regex":"(?<=^|\\s)inv(?=\\s|$)","replacement":"%fuji：inv%"},{"regex":"(?<=^|\\s)ender(?=\\s|$)","replacement":"％fuji：渲染％"},{"regex":"(?<=^|\\s)pos(?=\\s|$)","replacement":"％fuji：pos％"},{"regex":"((https?)://[^\\s/$.?#].\\S*)","replacement":"<下划线><蓝色><hover:show_text:'$1'><click:open_url:'$1'>$1</click></hover></blue></underline>"}]
+>>>> "regex": [{"regex":"^BV(\\w{10})","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'https://www.bilibili.com/video/BV$1'>bilibili $1</click></hover></blue></underline>"},{"regex":"(?<=^|\\s)inv(?=\\s|$)","replacement":"％fuji:inv％"},{"regex":"(?<=^|\\s)inv(?=\\s|$)","replacement":"%fuji:inv%"},{"regex":"(?<=^|\\s)ender(?=\\s|$)","replacement":"％fuji:ender％"},{"regex":"(?<=^|\\s)pos(?=\\s|$)","replacement":"％fuji:pos％"},{"regex":"((https?)://[^\\s/$.?#].\\S*)","replacement":"<下划线><蓝色><hover:show_text:'$1'><click:open_url:'$1'>$1</click></hover></blue></underline>"}]
 >>>> ```
 >>>> 
 >>>> 
@@ -317,7 +317,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> 如果您在聊天消息中插入“Steve”，则名为“Steve”的玩家将获得音频提及。
+>>>> 如果您在聊天消息中插入“Steve”，则名为“Steve”的玩家将获得提醒。
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -422,27 +422,27 @@
 >>> 
 >>> 
 >>> 
->>> 额外的占位符：
+>>> 额外的占位符:
 >>> 
->>> - ％fuji：player_mined％
+>>> - ％fuji:player_mined％
 >>> 
->>> - ％fuji：server_mined％
+>>> - ％fuji:server_mined％
 >>> 
 >>> - %fuji:player_placed%
 >>> 
->>> - ％fuji：server_placed％
+>>> - ％fuji:server_placed％
 >>> 
->>> - ％fuji：player_killed％
+>>> - ％fuji:player_killed％
 >>> 
->>> - ％fuji：server_killed％
+>>> - ％fuji:server_killed％
 >>> 
->>> - ％fuji：player_moved％
+>>> - ％fuji:player_moved％
 >>> 
->>> - ％fuji：server_moved％
+>>> - ％fuji:server_moved％
 >>> 
->>> - ％fuji：player_playtime％
+>>> - ％fuji:player_playtime％
 >>> 
->>> - ％fuji：server_playtime％
+>>> - ％fuji:server_playtime％
 >>> 
 >>> - %fuji:health_bar% -> 显示玩家的生命条
 >>> 
@@ -458,17 +458,17 @@
 >>> 
 >>> - %fuji:escape <placeholer-name>% -> 转义占位符。
 >>> 
->>>   您可以方便地使用多级转义： `%fuji:escape player:name%` = `%fuji:escape player:name 1`
+>>>   您可以方便地使用多级转义: `%fuji:escape player:name%` = `%fuji:escape player:name 1`
 >>> 
 >>> 
 >>> 
->>> 提示：
+>>> 提示:
 >>> 
 >>> - 您还可以使用[默认可用占位符](https://placeholders.pb4.eu/user/default-placeholders/)
 >>> 
 >>>   在任何地方。 （是的，您可以在`en_us.json`语言文件中使用`placeholder`，它可以工作）
 >>> 
->>> - 有一些模组还提供额外的占位符，请参阅：[提供额外占位符的其他模组](https://placeholders.pb4.eu/user/mod-placeholders/)
+>>> - 有一些模组还提供额外的占位符，请参阅:[提供额外占位符的其他模组](https://placeholders.pb4.eu/user/mod-placeholders/)
 >>>
 >>> </td></tr></table>
 >>> 
@@ -494,11 +494,11 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 每次玩家刷新服务器列表时，fuji都会“随机”选择一个模型。
+>>> 每次玩家刷新服务器列表时，fuji都会“随机”选择一个MOTD。
 >>> 
 >>> 
 >>> 
->>> 提示：
+>>> 提示:
 >>> 
 >>> - 您可能需要启用“placeholder”来支持某些占位符。
 >>>
@@ -542,17 +542,17 @@
 >>>> **style**
 >>>> 
 >>>> ```json
->>>> "header": ["<#FFA1F5>玩家列表<换行>-----%server:online%/%server:max_players%------"]
+>>>> "header": ["<#FFA1F5>玩家列表<newline>-----%server:online%/%server:max_players%------"]
 >>>> ```
 >>>> 
 >>>> 
 >>>> ```json
->>>> "body": ["<彩虹>%player:displayname_visual%"]
+>>>> "body": ["<rainbow>%player:displayname_visual%"]
 >>>> ```
 >>>> 
 >>>> 
 >>>> ```json
->>>> "footer": ["<#FFA1F5>-----------------<换行>TPS: %server:tps_colored% PING: %player:ping_colored%<换行><rainbow>内存: %server:used_ram %/%server:max_ram% MB<换行>%fuji:rotate 欢迎使用服务器。 %","<#FFA1F5>-----------------<newline><rainbow>这是另一个"]
+>>>> "footer": ["<#FFA1F5>-----------------<newline>TPS: %server:tps_colored% PING: %player:ping_colored%<newline><rainbow>内存: %server:used_ram %/%server:max_ram% MB<newline>%fuji:rotate 欢迎使用服务器。 %","<#FFA1F5>-----------------<newline><rainbow>这是另一个"]
 >>>> ```
 >>>> 
 >>>> 
@@ -576,7 +576,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 问题：
+>>>> 问题:
 >>>> 
 >>>> - “选项卡列表”排序方法由客户端决定。因此，解决方法是将虚拟播放器条目发送到客户端，并隐藏客户端选项卡列表中的真实条目。
 >>>> 
@@ -588,7 +588,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> Note：
+>>>> Note:
 >>>> 
 >>>> - 虚拟条目只是“选项卡列表”中列出的条目，当客户端询问服务器选项卡列表时，服务器会使用虚拟条目列表。
 >>>> 
@@ -693,7 +693,7 @@
 >>> 
 >>> 
 >>> 
->>> 元：
+>>> 元:
 >>> 
 >>> - Integer `fuji.home.home_limit` # 每个玩家的家庭数量限制。
 >>>
@@ -739,7 +739,7 @@
 >>> 
 >>> 
 >>> 
->>> Note：
+>>> Note:
 >>> 
 >>> - “afk 玩家”没有保护
 >>>
@@ -795,11 +795,11 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 命令：/rtp
+>>> 命令:/rtp
 >>> 
 >>> 
 >>> 
->>> 特征：
+>>> 特征:
 >>> 
 >>> - 每个维度可配置。
 >>> 
@@ -809,7 +809,7 @@
 >>> 
 >>> 
 >>> 
->>> Note：
+>>> Note:
 >>> 
 >>> - 强烈建议预先生成世界块。在rtp过程中生成一个新的块大约需要2~10秒。
 >>> 
@@ -854,17 +854,17 @@
 >>> 
 >>> 
 >>> 
->>> `工作`类型：
+>>> `工作`类型:
 >>> 
->>> - “非生产工作”：该项目不生产任何资源（例如骨头、绳子、煤炭）。
+>>> - “非生产工作”:该项目不生产任何资源（例如骨头、绳子、煤炭）。
 >>> 
->>> - `生产工作`：项目生产一些资源。
+>>> - `生产工作`:项目生产一些资源。
 >>> 
 >>>      对于生产工作，fuji提供“生产样品”来计算“漏斗”和“矿车漏斗”
 >>> 
 >>> 
 >>> 
->>> Note：
+>>> Note:
 >>> 
 >>> - 您可以使用“生产工作”提供的“生产计数器”对输出进行采样。
 >>> 
@@ -929,11 +929,11 @@
 >>> 
 >>> 
 >>> 
->>> 用法：
+>>> 用法:
 >>> 
->>> - 如果你想查询玩家“Steve”的死亡日志：“/deathlog view Steve”
+>>> - 如果你想查询玩家“Steve”的死亡日志:“/deathlog view Steve”
 >>> 
->>> - 如果您想为玩家“Steve”恢复“Steve”**索引为 0 的死亡日志：“/deathlog restore Steve 0 Steve”
+>>> - 如果您想为玩家“Steve”恢复“Steve”**索引为 0 的死亡日志:“/deathlog restore Steve 0 Steve”
 >>>
 >>> </td></tr></table>
 >>> 
@@ -952,7 +952,7 @@
 >>> 
 >>> 
 >>> 
->>> 功能块：
+>>> 功能块:
 >>> 
 >>> - /工作台
 >>> 
@@ -1147,11 +1147,11 @@
 >>> 
 >>> 
 >>> 
->>> mojang 官方 en_us.json 文件可能如下所示： [minecraft 1.21 的 en_us.json](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json)
+>>> mojang 官方 en_us.json 文件可能如下所示: [minecraft 1.21 的 en_us.json](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json)
 >>> 
 >>> 
 >>> 
->>> 系统消息包括：
+>>> 系统消息包括:
 >>> 
 >>> - 玩家加入和离开服务器消息
 >>> 
@@ -1167,7 +1167,7 @@
 >>> 
 >>> 
 >>> 
->>> Note：
+>>> Note:
 >>> 
 >>> - `en_us.json` 中的一些消息仅在客户端使用，因此您可能对以 `multiplayer` 开头的键更感兴趣。
 >>>
@@ -1185,7 +1185,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "key2value": {"multiplayer.player.left":"<dark_gray>%s leeeeeeee 退出游戏","multiplayer.disconnect.server_shutdown":"服务器关闭eeeeee","multiplayer.player.joined":"<彩虹>+ %s","multiplayer.disconnect.not_whitelisted":"<rainbow>请先申请白名单！","death.attack.explosion.player":"<rainbow>%1$s booooooom 因为 %2$s","commands.seed.success":"<彩虹> 见啊啊啊：%s"}
+>>> "key2value": {"multiplayer.player.left":"<dark_gray>%s leeeeeeee 退出游戏","multiplayer.disconnect.server_shutdown":"服务器关闭eeeeee","multiplayer.player.joined":"<rainbow>+ %s","multiplayer.disconnect.not_whitelisted":"<rainbow>请先申请白名单！","death.attack.explosion.player":"<rainbow>%1$s booooooom 因为 %2$s","commands.seed.success":"<rainbow> 见啊啊啊:%s"}
 >>> ```
 >>> 
 >>> </td></tr></table>
@@ -1203,7 +1203,7 @@
 >>> 
 >>> 
 >>> 
->>> 命令：
+>>> 命令:
 >>> 
 >>> - /调度程序
 >>>
@@ -1220,7 +1220,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 背景：
+>>> 背景:
 >>> 
 >>>   原版《我的世界》使用名为“brigadier”的命令系统。
 >>> 
@@ -1232,7 +1232,7 @@
 >>> 
 >>> 
 >>> 
->>>   例如，像命令“/gamemodecreativeSteve”由3个“命令节点”组成：
+>>>   例如，像命令“/gamemodecreativeSteve”由3个“命令节点”组成:
 >>> 
 >>>   - `文字命令节点` -> “游戏模式”
 >>> 
@@ -1305,7 +1305,7 @@
 >>> 
 >>> 
 >>> 
->>> 格式为：“源命令节点路径”和“目标命令节点路径”
+>>> 格式为:“源命令节点路径”和“目标命令节点路径”
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1377,7 +1377,7 @@
 >>> 
 >>> 
 >>> 
->>> Note：
+>>> Note:
 >>> 
 >>> - 您需要按“shift + 右键单击​​”来编辑“交互式标牌”
 >>> 
@@ -1400,7 +1400,7 @@
 >>> 
 >>> 
 >>> 
->>> Note：
+>>> Note:
 >>> 
 >>> - “命令预热”在“命令使用”之前，而“命令冷却”在“命令使用”之后。
 >>>
@@ -1432,7 +1432,7 @@
 >>> 
 >>> 
 >>> 
->>> 用例：使用此模块可以避免一些成本高昂的命令。
+>>> 用例:使用此模块可以避免一些成本高昂的命令。
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1447,7 +1447,7 @@
 >>> 
 >>> 
 >>> 
->>> Note：
+>>> Note:
 >>> 
 >>> - 对于每个玩家来说，每个命令都有其冷却时间。
 >>> 
@@ -1640,11 +1640,11 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 命令：/lore
+>>>> 命令:/lore
 >>>> 
 >>>> 
 >>>> 
->>>> 示例 1：`/lore set <rainbow>第一行<newline><bold><green>第二行`
+>>>> 示例 1:`/lore set <rainbow>第一行<newline><bold><green>第二行`
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1708,7 +1708,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 提示：
+>>>> 提示:
 >>>> 
 >>>> - 您可以使用“realname module”查询真实姓名
 >>>> 
@@ -1851,7 +1851,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> 命令：/垃圾桶
+>>>> 命令:/垃圾桶
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1886,7 +1886,7 @@
 >>> 
 >>> 
 >>> 
->>> 示例1：
+>>> 示例1:
 >>> 
 >>> 假设您想要发送广播并设置新手玩家的随机生成点。
 >>> 
@@ -1894,13 +1894,13 @@
 >>> 
 >>> ````
 >>> 
->>> “on_player_first_joined”：{
+>>> “on_player_first_joined”:{
 >>> 
->>>   “命令列表”：[
+>>>   “命令列表”:[
 >>> 
 >>>     "sendbroadcast <light_purple>欢迎新玩家%player:name%加入我们！",
 >>> 
->>>     “执行为％player：name％运行rtp”，
+>>>     “执行为％player:name％运行rtp”，
 >>> 
 >>>     “延迟 10 个生成点 %player:name%”
 >>> 
@@ -1912,7 +1912,7 @@
 >>> 
 >>> 
 >>> 
->>> Note：
+>>> Note:
 >>> 
 >>> - 您可以使用“占位符模块”提供的占位符。
 >>>
@@ -1952,7 +1952,7 @@
 >>>>> **after_player_respawn**
 >>>>> 
 >>>>> ```json
->>>>> "command_list": ["给％玩家：名字％我的世界：苹果8"]
+>>>>> "command_list": ["给％玩家:名字％我的世界:苹果8"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2000,13 +2000,13 @@
 >>> 
 >>> 
 >>> 
->>> 命令：/世界
+>>> 命令:/世界
 >>> 
 >>> 
 >>> 
 >>> 实施例1
 >>> 
->>> 要创建另一个 the_nether 世界：`/world create my_nether minecraft:the_nether`
+>>> 要创建另一个 the_nether 世界:`/world create my_nether minecraft:the_nether`
 >>> 
 >>>   - 这将创建另一个名为“fuji:my_nether”的“维度”，其“维度类型”为“minecraft:the_nether”
 >>> 
@@ -2014,17 +2014,17 @@
 >>> 
 >>> 实施例2
 >>> 
->>> 删除额外维度：`/world delete fuji:my_nether`
+>>> 删除额外维度:`/world delete fuji:my_nether`
 >>> 
 >>> 
 >>> 
 >>> 实施例3
 >>> 
->>> 使用随机种子重置额外维度：`/world reset fuji:my_nether`
+>>> 使用随机种子重置额外维度:`/world reset fuji:my_nether`
 >>> 
 >>> 
 >>> 
->>> 提示：
+>>> 提示:
 >>> 
 >>> - `/world tp` 命令使用 `rtp module` 定义的 `setup` 列表。
 >>> 
@@ -2032,13 +2032,13 @@
 >>> 
 >>> 
 >>> 
->>> Note：
+>>> Note:
 >>> 
->>> - 在原版《我的世界》中，1 个世界包含 3 个维度（《我的世界：overworld》、《我的世界：the_nether》、《我的世界：the_end》）
+>>> - 在原版《我的世界》中，1 个世界包含 3 个维度（《我的世界:overworld》、《我的世界:the_nether》、《我的世界:the_end》）
 >>> 
 >>>   您可以在“world/level.dat”文件中查看“world”的“dimension”。
 >>> 
->>> - `dimension type` 用于创建 `dimension`，原版 Minecraft 中有 4 个 `dimension type`：`minecraft:overworld`、`minecraft:overworld_caves`、`minecraft:the_nether` 和 `minecraft:the_end`
+>>> - `dimension type` 用于创建 `dimension`，原版 Minecraft 中有 4 个 `dimension type`:`minecraft:overworld`、`minecraft:overworld_caves`、`minecraft:the_nether` 和 `minecraft:the_end`
 >>> 
 >>> - 为了创建“维度类型”的额外维度，您需要至少存在该维度类型的一个维度。
 >>> 
@@ -2081,7 +2081,7 @@
 >>> 
 >>> 
 >>> 
->>> 如果发生以下情况，传送将被取消：
+>>> 如果发生以下情况，传送将被取消:
 >>> 
 >>> 1. 玩家跑得太远。
 >>> 
@@ -2128,7 +2128,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> Note：
+>>>> Note:
 >>>> 
 >>>>   - 其他一些模组会添加额外的“维度”（例如模组“the-bumblezone-fabric”）。他们的维度门户将以不同的方式工作，因此“传送预热模块”可能与这些模组不兼容。
 >>>> 
@@ -2216,7 +2216,7 @@
 >>> 
 >>> 
 >>> 
->>> 例如：
+>>> 例如:
 >>> 
 >>> `this.put("entity.minecraft.zombie", 4);` 表示一个块中有 15 个僵尸，
 >>> 
@@ -2261,7 +2261,7 @@
 >>> </td></tr></table>
 >>> <table><tr><td>
 >>> 
->>> 假玩家的随机皮肤，如果您启用了假玩家的本地皮肤。请参阅：FakePlayerManagerModule
+>>> 假玩家的随机皮肤，如果您启用了假玩家的本地皮肤。请参阅:FakePlayerManagerModule
 >>>
 >>> 
 >>> 
@@ -2285,7 +2285,7 @@
 >>> 
 >>> 
 >>> 
->>> 用例：如果玩家想要下载他的建筑物，或者只是想下载红石结构
+>>> 用例:如果玩家想要下载他的建筑物，或者只是想下载红石结构
 >>> 
 >>> 这样他就可以在他的单人游戏世界中进行调试。
 >>>
@@ -2355,11 +2355,11 @@
 >>> 
 >>> 
 >>> 
->>> 请注意：所有黑曜石平台都是普通的，这意味着它们与位于 (100,50,0)) 的普通黑曜石平台具有相同的块布局和相同的行为
+>>> 请注意:所有黑曜石平台都是普通的，这意味着它们与位于 (100,50,0)) 的普通黑曜石平台具有相同的块布局和相同的行为
 >>> 
 >>> 
 >>> 
->>> 用例：您想要为您的红石结构提供更多“黑曜石平台”。
+>>> 用例:您想要为您的红石结构提供更多“黑曜石平台”。
 >>>
 >>> </td></tr></table>
 >>> 
@@ -2460,11 +2460,11 @@
 >>> 
 >>> 
 >>> 
->>> 支持的“数字类型”：
+>>> 支持的“数字类型”:
 >>> 
->>> - `损坏`：对平面造成损坏
+>>> - `损坏`:对平面造成损坏
 >>> 
->>> - `经验`：玩家获得的经验
+>>> - `经验`:玩家获得的经验
 >>> 
 >>> 
 >>> 
@@ -2472,7 +2472,7 @@
 >>> 
 >>> 如果你想将僵尸对玩家的伤害“加倍”。
 >>> 
->>> 您可以通过以下方式设置元：`/lp group default meta set fuji.multiplier.damage.minecraft:zombie 2`
+>>> 您可以通过以下方式设置元:`/lp group default meta set fuji.multiplier.damage.minecraft:zombie 2`
 >>> 
 >>> 
 >>> 
@@ -2480,7 +2480,7 @@
 >>> 
 >>> 如果你想取消所有玩家的坠落伤害。您可以使用“伤害倍增器”。
 >>> 
->>> 您可以通过以下方式设置元：`/lp group default meta set fuji.multiplier.damage.minecraft:fall 0`
+>>> 您可以通过以下方式设置元:`/lp group default meta set fuji.multiplier.damage.minecraft:fall 0`
 >>> 
 >>> 
 >>> 
@@ -2488,7 +2488,7 @@
 >>> 
 >>> 如果你想将玩家的所有伤害“加倍”。
 >>> 
->>> 您可以通过以下方式设置元：`/lp group default meta set fuji.multiplier.damage.all 2`
+>>> 您可以通过以下方式设置元:`/lp group default meta set fuji.multiplier.damage.all 2`
 >>> 
 >>> 
 >>> 
@@ -2496,7 +2496,7 @@
 >>> 
 >>> 如果你想将玩家获得的所有经验“加倍”。
 >>> 
->>> 您可以通过以下方式设置元：`/lp group default meta set fuji.multiplier.experience.all 2`
+>>> 您可以通过以下方式设置元:`/lp group default meta set fuji.multiplier.experience.all 2`
 >>> 
 >>> 
 >>> 
@@ -2504,7 +2504,7 @@
 >>> 
 >>> 如果你想将玩家的所有伤害“减半”。
 >>> 
->>> 您可以通过以下方式设置元：`/lp group default meta set fuji.multiplier.damage.all 0.5`
+>>> 您可以通过以下方式设置元:`/lp group default meta set fuji.multiplier.damage.all 0.5`
 >>>
 >>> </td></tr></table>
 >>> 
@@ -2583,17 +2583,17 @@
 >>> 
 >>> 
 >>> 
->>> 用例：禁止某些项目/块/实体
+>>> 用例:禁止某些物品/块/实体
 >>> 
 >>> 
 >>> 
->>> 反类型：
+>>> 反类型:
 >>> 
 >>> - 中断块
 >>> 
 >>> - 地点块
 >>> 
->>> - 交互项目
+>>> - 交互物品
 >>> 
 >>> - 交互块
 >>> 
@@ -2601,7 +2601,7 @@
 >>> 
 >>> 
 >>> 
->>> 例如，假设您想禁止 TNT：
+>>> 例如，假设您想禁止 TNT:
 >>> 
 >>> 1. 将 `minecraft:tnt` 添加到 `place_block` 列表中
 >>> 
@@ -2617,13 +2617,13 @@
 >>> 
 >>> 
 >>> 
->>> 提示：
+>>> 提示:
 >>> 
 >>> - 要查询“blcok 标识符”，请使用“/setblock ~ ~ ~ ...”命令。
 >>> 
 >>> - 要查询“实体标识符”，请使用“/summon ...”命令。
 >>> 
->>> - 要查询“项目标识符”，请使用“/give ...”命令。
+>>> - 要查询“物品标识符”，请使用“/give ...”命令。
 >>>
 >>> </td></tr></table>
 >>> 
@@ -2637,7 +2637,7 @@
 >>>>> **break_block**
 >>>>> 
 >>>>> ```json
->>>>> "id": ["我的世界：金块"]
+>>>>> "id": ["我的世界:金块"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2645,7 +2645,7 @@
 >>>>> **place_block**
 >>>>> 
 >>>>> ```json
->>>>> "id": ["我的世界：TNT"]
+>>>>> "id": ["我的世界:TNT"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2653,7 +2653,7 @@
 >>>>> **interact_item**
 >>>>> 
 >>>>> ```json
->>>>> "id": ["我的世界：熔岩桶"]
+>>>>> "id": ["我的世界:熔岩桶"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2661,7 +2661,7 @@
 >>>>> **interact_block**
 >>>>> 
 >>>>> ```json
->>>>> "id": ["我的世界：杠杆"]
+>>>>> "id": ["我的世界:杠杆"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2681,11 +2681,11 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 该模块为：标志、铁砧提供着色
+>>> 该模块为:标志、铁砧提供着色
 >>> 
 >>> 
 >>> 
->>> 提示：
+>>> 提示:
 >>> 
 >>> - 您可以使用“迷你消息语言”来定义复杂的消息格式。 （更多内容请参见“聊天模块”）
 >>>
@@ -2732,7 +2732,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 命令：/kit
+>>> 命令:/kit
 >>>
 >>> </td></tr></table>
 >>> 
@@ -2769,7 +2769,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 命令：
+>>>> 命令:
 >>>> 
 >>>> - /player who -> 查询假玩家的所有者。
 >>>> 
@@ -2796,7 +2796,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 例如：(1, 0, 2) 表示如果 days_of_week >= 1，并且 分钟_of_the_day >= 0，则 max_fake_player_per_player 现在为 2。
+>>>> 例如:(1, 0, 2) 表示如果 days_of_week >= 1，并且 分钟_of_the_day >= 0，则 max_fake_player_per_player 现在为 2。
 >>>> 
 >>>> 
 >>>> 
@@ -2832,7 +2832,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 用例：避免一些长期活着的假玩家。
+>>>> 用例:避免一些长期活着的假玩家。
 >>>>
 >>>> 
 >>>> 
@@ -2848,7 +2848,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 用例：为假玩家添加前缀或后缀。
+>>>> 用例:为假玩家添加前缀或后缀。
 >>>>
 >>>> 
 >>>> 
@@ -2920,19 +2920,19 @@
 >>>> 
 >>>> 实施例1
 >>>> 
->>>> 向所有在线玩家提供随机钻石：`/run as console Give @a minecraft:diamond %fuji:random 8 32%`
+>>>> 向所有在线玩家提供随机钻石:`/run as console Give @a minecraft:diamond %fuji:random 8 32%`
 >>>> 
 >>>> 
 >>>> 
 >>>> 实施例2
 >>>> 
->>>> 为所有在线玩家提供随机钻石： `/run as console foreach Give %fuji:escape player:name% minecraft:diamond %fuji:escape fuji:random 8 32%`
+>>>> 为所有在线玩家提供随机钻石: `/run as console foreach Give %fuji:escape player:name% minecraft:diamond %fuji:escape fuji:random 8 32%`
 >>>> 
 >>>> 
 >>>> 
 >>>> 实施例3
 >>>> 
->>>> 以玩家身份执行，以运行其他命令。 （类似于“/execute as ...”）：“/以玩家史蒂夫身份运行”
+>>>> 以玩家身份执行，以运行其他命令。 （类似于“/execute as ...”）:“/以玩家史蒂夫身份运行”
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2955,17 +2955,17 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 示例 1：`/foreach say hello %player:name%`
+>>>> 示例 1:`/foreach say hello %player:name%`
 >>>> 
 >>>> 
 >>>> 
->>>> Note：
+>>>> Note:
 >>>> 
 >>>> - 如果你在`scheduler module`中使用`foreach`，那么你应该`escape`（用`双引号`写`%fuji:escape player:name%`而不是`%player:name%`）`placeholder` 。
 >>>> 
 >>>>     这是因为调度程序模块会尝试解析占位符，而你需要对占位符进行转义，以便 foreach commnad 可以解析占位符。
 >>>> 
->>>>     以下是调度程序命令列表中关于“escape”“foreach 命令”的示例：“foreach Give %fuji:escapeplayer:name%minecraft:diamond 16”
+>>>>     以下是调度程序命令列表中关于“escape”“foreach 命令”的示例:“foreach Give %fuji:escapeplayer:name%minecraft:diamond 16”
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2984,7 +2984,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 示例1：
+>>>> 示例1:
 >>>> 
 >>>> 该命令将被一一执行。
 >>>> 
@@ -2992,7 +2992,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 示例2：
+>>>> 示例2:
 >>>> 
 >>>> 如果前一个命令“失败”，该链将“断裂”。
 >>>> 
@@ -3000,7 +3000,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> Note：
+>>>> Note:
 >>>> 
 >>>> - 在原版《我的世界》中，命令的“返回值”为“失败”、“通过”和“成功”
 >>>>
@@ -3021,11 +3021,11 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 示例 1：“/delay 3 表示已过三秒”
+>>>> 示例 1:“/delay 3 表示已过三秒”
 >>>> 
 >>>> 
 >>>> 
->>>> 示例 2：“/delay 1 延迟 2 延迟 3 表示 6 秒过去了。”
+>>>> 示例 2:“/delay 1 延迟 2 延迟 3 表示 6 秒过去了。”
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -3048,15 +3048,15 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 示例 1：`/shell touch %player:name%.dangerous` （使用占位符创建文件）
+>>>> 示例 1:`/shell touch %player:name%.dangerous` （使用占位符创建文件）
 >>>> 
 >>>> 
 >>>> 
->>>> 示例 2：`/shell emacs` （在主机操作系统中执行程序）
+>>>> 示例 2:`/shell emacs` （在主机操作系统中执行程序）
 >>>> 
 >>>> 
 >>>> 
->>>> 示例3：`/shell ...`（可以从互联网下载病毒并执行它！）
+>>>> 示例3:`/shell ...`（可以从互联网下载病毒并执行它！）
 >>>>
 >>>> </td></tr></table>
 >>>> 
