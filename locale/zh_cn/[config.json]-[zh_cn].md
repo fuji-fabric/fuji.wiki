@@ -34,7 +34,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> Fuji使用“quartz”库作为调度程序，所有定时器都由quartz管理。
+>>> Fuji使用“quartz”库作为定时器模块，所有定时器都由quartz管理。
 >>> 
 >>> 
 >>> 
@@ -962,7 +962,7 @@
 >>> 
 >>> - /切石机
 >>> 
->>> - /铁砧
+>>> - /铁铁砧
 >>> 
 >>> - /制图
 >>> 
@@ -1195,7 +1195,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 该模块提供自动运行作业的调度程序。
+>>> 该模块提供自动运行作业的定时器模块。
 >>> 
 >>> 
 >>> 
@@ -1205,7 +1205,7 @@
 >>> 
 >>> 命令:
 >>> 
->>> - /调度程序
+>>> - /定时器模块
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1222,7 +1222,7 @@
 >>> 
 >>> 背景:
 >>> 
->>>   原版《minecraft》使用名为“brigadier”的命令系统。
+>>>   原版minecraft使用名为“brigadier”的命令系统。
 >>> 
 >>>   所有命令均由“brigadier”“注册”、“解析”和“执行”。
 >>> 
@@ -2028,13 +2028,13 @@
 >>> 
 >>> - `/world tp` 命令使用 `rtp module` 定义的 `setup` 列表。
 >>> 
->>> - 如果你想自动运行`/world reset ...`命令，只需使用`命令调度程序模块`
+>>> - 如果你想自动运行`/world reset ...`命令，只需使用`命令定时器模块模块`
 >>> 
 >>> 
 >>> 
 >>> Note:
 >>> 
->>> - 在原版《minecraft》中，1 个世界包含 3 个维度（《minecraft:overworld》、《minecraft:the_nether》、《minecraft:the_end》）
+>>> - 在原版minecraft中，1 个世界包含 3 个维度（minecraft:overworld》、《minecraft:the_nether》、《minecraft:the_end）
 >>> 
 >>>   您可以在“world/level.dat”文件中查看“world”的“dimension”。
 >>> 
@@ -2343,7 +2343,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 在原版《minecraft》中，每个“末影传送门”都链接到“唯一一个黑曜石平台”。
+>>> 在原版minecraft中，每个“末影传送门”都链接到“唯一一个黑曜石平台”。
 >>> 
 >>> 该模块使每个“ender-portal”链接到自己的“黑曜石平台”。
 >>> 
@@ -2370,9 +2370,9 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 主世界和末地之间的协调转换因子。
+>>> 主世界和末地之间的转换因子。
 >>> 
->>> 在原版《minecraft》中，overworld 和 the_nether 之间的系数是 8。
+>>> 在原版minecraft中，overworld 和 the_nether 之间的系数是 8。
 >>>
 >>> 
 >>> 
@@ -2456,15 +2456,15 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 该模块提供了一些“数字乘数”。
+>>> 该模块提供了一些“数值乘法器”。
 >>> 
 >>> 
 >>> 
 >>> 支持的“数字类型”:
 >>> 
->>> - `损坏`:对平面造成损坏
+>>> - `damage`:对玩家造成的伤害
 >>> 
->>> - `经验`:玩家获得的经验
+>>> - `experience`:玩家获得的经验
 >>> 
 >>> 
 >>> 
@@ -2472,7 +2472,7 @@
 >>> 
 >>> 如果你想将僵尸对玩家的伤害“加倍”。
 >>> 
->>> 您可以通过以下方式设置元:`/lp group default meta set fuji.multiplier.damage.minecraft:zombie 2`
+>>> 您可以通过以下方式设置meta:`/lp group default meta set fuji.multiplier.damage.minecraft:zombie 2`
 >>> 
 >>> 
 >>> 
@@ -2480,7 +2480,7 @@
 >>> 
 >>> 如果你想取消所有玩家的坠落伤害。您可以使用“伤害倍增器”。
 >>> 
->>> 您可以通过以下方式设置元:`/lp group default meta set fuji.multiplier.damage.minecraft:fall 0`
+>>> 您可以通过以下方式设置meta:`/lp group default meta set fuji.multiplier.damage.minecraft:fall 0`
 >>> 
 >>> 
 >>> 
@@ -2488,7 +2488,7 @@
 >>> 
 >>> 如果你想将玩家的所有伤害“加倍”。
 >>> 
->>> 您可以通过以下方式设置元:`/lp group default meta set fuji.multiplier.damage.all 2`
+>>> 您可以通过以下方式设置meta:`/lp group default meta set fuji.multiplier.damage.all 2`
 >>> 
 >>> 
 >>> 
@@ -2496,7 +2496,7 @@
 >>> 
 >>> 如果你想将玩家获得的所有经验“加倍”。
 >>> 
->>> 您可以通过以下方式设置元:`/lp group default meta set fuji.multiplier.experience.all 2`
+>>> 您可以通过以下方式设置meta:`/lp group default meta set fuji.multiplier.experience.all 2`
 >>> 
 >>> 
 >>> 
@@ -2504,7 +2504,7 @@
 >>> 
 >>> 如果你想将玩家的所有伤害“减半”。
 >>> 
->>> 您可以通过以下方式设置元:`/lp group default meta set fuji.multiplier.damage.all 0.5`
+>>> 您可以通过以下方式设置meta:`/lp group default meta set fuji.multiplier.damage.all 0.5`
 >>>
 >>> </td></tr></table>
 >>> 
@@ -2533,7 +2533,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> 禁用“因垃圾邮件而被踢”
+>>>> 禁用“因聊天刷屏而被踢”
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2548,7 +2548,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> 禁用“移动太快”和“车辆太快”检查
+>>>> 禁用“移动太快”和“载具太快”检查
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2587,15 +2587,15 @@
 >>> 
 >>> 
 >>> 
->>> 反类型:
+>>> 禁止类型:
 >>> 
->>> - 中断块
+>>> - 破坏方块
 >>> 
->>> - 地点块
+>>> - 放置方块
 >>> 
 >>> - 交互物品
 >>> 
->>> - 交互块
+>>> - 交互方块
 >>> 
 >>> - 交互实体
 >>> 
@@ -2619,7 +2619,7 @@
 >>> 
 >>> 提示:
 >>> 
->>> - 要查询“blcok 标识符”，请使用“/setblock ~ ~ ~ ...”命令。
+>>> - 要查询“方块标识符”，请使用“/setblock ~ ~ ~ ...”命令。
 >>> 
 >>> - 要查询“实体标识符”，请使用“/summon ...”命令。
 >>> 
@@ -2637,7 +2637,7 @@
 >>>>> **break_block**
 >>>>> 
 >>>>> ```json
->>>>> "id": ["minecraft:金块"]
+>>>>> "id": ["minecraft:gold_block"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2653,7 +2653,7 @@
 >>>>> **interact_item**
 >>>>> 
 >>>>> ```json
->>>>> "id": ["minecraft:熔岩桶"]
+>>>>> "id": ["minecraft:lava_bucket"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2661,7 +2661,7 @@
 >>>>> **interact_block**
 >>>>> 
 >>>>> ```json
->>>>> "id": ["minecraft:杠杆"]
+>>>>> "id": ["minecraft:lever"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2669,7 +2669,7 @@
 >>>>> **interact_entity**
 >>>>> 
 >>>>> ```json
->>>>> "id": ["minecraft:村民"]
+>>>>> "id": ["minecraft:villager"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2681,7 +2681,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> 该模块为:标志、铁砧提供着色
+>>> 该模块为:告示牌、铁铁砧提供着色
 >>> 
 >>> 
 >>> 
@@ -2701,7 +2701,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> 为所有标志块启用“颜色”。
+>>>> 为所有告示牌块启用“颜色”。
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2716,7 +2716,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> 为砧启用“颜色”。
+>>>> 为铁砧启用“颜色”。
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2773,7 +2773,7 @@
 >>>> 
 >>>> - /player who -> 查询假人玩家的所有者。
 >>>> 
->>>> - /player renew -> 更新所有假人玩家。
+>>>> - /player renew -> 续约所有假人玩家。
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2820,15 +2820,15 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> 当玩家使用指令命令“/player renew”时，我们应该更新多长时间
+>>>> 当玩家使用指令命令“/player renew”时，我们应该续约多长时间
 >>>> 
 >>>> 
 >>>> 
->>>> 命令“/player renew”允许玩家手动更新他的所有“fake-player”。
+>>>> 命令“/player renew”允许玩家手动续约他的所有“fake-player”。
 >>>> 
 >>>> 
 >>>> 
->>>> 如果假人玩家不更新，那么它就会过期并被杀死。
+>>>> 如果假人玩家不续约，那么它就会过期并被杀死。
 >>>> 
 >>>> 
 >>>> 
@@ -2853,7 +2853,7 @@
 >>>> 
 >>>> 
 >>>> ```json
->>>> "transform_name": "_假_%名称%"
+>>>> "transform_name": "_fake_%name%"
 >>>> ```
 >>>> 
 >>>> </td></tr></table>
@@ -2884,7 +2884,7 @@
 >>>> 
 >>>> - 为“/info block”命令添加“nbt query”。
 >>>> 
->>>> - 添加命令“/info实体”。
+>>>> - 添加命令“/info entity”。
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2932,7 +2932,7 @@
 >>>> 
 >>>> 例子3
 >>>> 
->>>> 以玩家身份执行，以运行其他命令。 （类似于“/execute as ...”）:“/以玩家史蒂夫身份运行”
+>>>> 以玩家身份执行，以运行其他命令。 （类似于“/execute as ...”）:“/run as Steve ...”
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2951,7 +2951,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> 如果命令仅针对“单人玩家”，则可以使用“foreach”将其应用于“所有玩家”
+>>>> 如果命令仅针对“单个玩家”，则可以使用“foreach”将其应用于“所有玩家”
 >>>> 
 >>>> 
 >>>> 
@@ -2963,9 +2963,9 @@
 >>>> 
 >>>> - 如果你在`scheduler module`中使用`foreach`，那么你应该`escape`（用`双引号`写`%fuji:escape player:name%`而不是`%player:name%`）`placeholder` 。
 >>>> 
->>>>     这是因为调度程序模块会尝试解析占位符，而你需要对占位符进行转义，以便 foreach commnad 可以解析占位符。
+>>>>     这是因为定时器模块模块会尝试解析占位符，而你需要对占位符进行转义，以便 foreach commnad 可以解析占位符。
 >>>> 
->>>>     以下是调度程序命令列表中关于“escape”“foreach 命令”的示例:“foreach Give %fuji:escapeplayer:name%minecraft:diamond 16”
+>>>>     以下是定时器模块命令列表中关于“escape”“foreach 命令”的示例:`foreach give %fuji:escape player:name% minecraft:diamond 16`
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -3002,7 +3002,7 @@
 >>>> 
 >>>> Note:
 >>>> 
->>>> - 在原版《minecraft》中，命令的“返回值”为“失败”、“通过”和“成功”
+>>>> - 在原版minecraft中，命令的“返回值”为“失败”、“通过”和“成功”
 >>>>
 >>>> </td></tr></table>
 >>>> 
