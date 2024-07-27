@@ -60,22 +60,22 @@
 >>> 
 >>> 
 >>> 
->>> 日志级别:关闭 > 致命 > 错误 > 警告 > 信息 > 调试 > 跟踪 > 全部
+>>> 日志级别: OFF > FATAL > ERROR > WARN > INFO > DEBUG > TRACE > ALL
 >>> 
 >>> - 设置为`OFF`以禁止来自fuji的所有消息。
 >>> 
->>> - 设置为`全部`以显示来自fuji的所有消息。
+>>> - 设置为`ALL`以显示来自fuji的所有消息。
 >>> 
 >>> 
 >>> 
 >>> Note:
 >>> 
->>> - 建议至少设置`WARN`，以避免`控制台垃圾邮件`
+>>> - 建议至少设置`WARN`，以避免`控制台垃圾信息`
 >>>
 >>> 
 >>> 
 >>> ```json
->>> "logger_level": "警告"
+>>> "logger_level": "WARN"
 >>> ```
 >>> 
 >>> </td></tr></table>
@@ -176,7 +176,7 @@
 >>> 
 >>> Note:
 >>> 
->>> - 在`启用`或`禁用``模块`后，必须`重新启动`服务器。
+>>> - 在`启用`或`禁用`任何`模块`后，必须`重新启动`服务器。
 >>> 
 >>>   命令`/fuji reload`仅适用于`模块选项`。
 >>>
@@ -318,7 +318,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "regex": [{"regex":"^BV(\\w{10})","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'https://www.bilibili.com/video/BV$1'>bilibili $1</click></hover></blue></underline>"},{"regex":"(?<=^|\\s)inv(?=\\s|$)","replacement":"％fuji:inv％"},{"regex":"(?<=^|\\s)inv(?=\\s|$)","replacement":"%fuji:inv%"},{"regex":"(?<=^|\\s)ender(?=\\s|$)","replacement":"％fuji:ender％"},{"regex":"(?<=^|\\s)pos(?=\\s|$)","replacement":"％fuji:pos％"},{"regex":"((https?)://[^\\s/$.?#].\\S*)","replacement":"<下划线><蓝色><hover:show_text:'$1'><click:open_url:'$1'>$1</click></hover></blue></underline>"}]
+>>>> "regex": [{"regex":"^BV(\\w{10})","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'https://www.bilibili.com/video/BV$1'>bilibili $1</click></hover></blue></underline>"},{"regex":"(?<=^|\\s)inv(?=\\s|$)","replacement":"％fuji:inv％"},{"regex":"(?<=^|\\s)inv(?=\\s|$)","replacement":"%fuji:inv%"},{"regex":"(?<=^|\\s)ender(?=\\s|$)","replacement":"％fuji:ender％"},{"regex":"(?<=^|\\s)pos(?=\\s|$)","replacement":"％fuji:pos％"},{"regex":"((https?)://[^\\s/$.?#].\\S*)","replacement":"<underline><blue><hover:show_text:'$1'><click:open_url:'$1'>$1</click></hover></blue></underline>"}]
 >>>> ```
 >>>> 
 >>>> 
@@ -466,9 +466,9 @@
 >>> 
 >>> - %fuji:random <min> <max>% -> 获取随机数
 >>> 
->>> - %fuji:escape <placeholer-name>% -> 转义占位符。
+>>> - %fuji:escape <placeholder-name>% -> 转义占位符。
 >>> 
->>>   您可以方便地使用多级转义: `%fuji:escape player:name%` = `%fuji:escape player:name 1`
+>>>   您可以方便地使用多级转义: `%fuji:escape player:name%` = `%fuji:escape player:name 1%`
 >>> 
 >>> 
 >>> 
@@ -765,7 +765,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "format": "<灰色>[AFK] %player:displayname_visual%"
+>>> "format": "<gray>[AFK] %player:displayname_visual%"
 >>> ```
 >>> 
 >>> </td></tr></table>
@@ -843,7 +843,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "dimension": [{"dimension":"minecraft:主世界","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"minecraft:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"minecraft:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":256,"maxTryTimes":16},{"dimension":"fuji:主世界","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"fuji:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"fuji:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":0,"maxRange":48,"minY":0,"maxY":256,"maxTryTimes":16}]
+>>>> "dimension": [{"dimension":"minecraft:overworld","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"minecraft:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"minecraft:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":256,"maxTryTimes":16},{"dimension":"fuji:主世界","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":-64,"maxY":320,"maxTryTimes":16},{"dimension":"fuji:the_nether","centerX":0,"centerZ":0,"circle":false,"minRange":1000,"maxRange":5000,"minY":0,"maxY":128,"maxTryTimes":16},{"dimension":"fuji:the_end","centerX":0,"centerZ":0,"circle":false,"minRange":0,"maxRange":48,"minY":0,"maxY":256,"maxTryTimes":16}]
 >>>> ```
 >>>> 
 >>>> 
@@ -970,7 +970,7 @@
 >>> 
 >>> - /切石机
 >>> 
->>> - /铁铁砧
+>>> - /铁砧
 >>> 
 >>> - /制图
 >>> 
@@ -1193,7 +1193,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "key2value": {"multiplayer.player.left":"<dark_gray>%s leeeeeeee 退出游戏","multiplayer.disconnect.server_shutdown":"服务器关闭eeeeee","multiplayer.player.joined":"<rainbow>+ %s","multiplayer.disconnect.not_whitelisted":"<rainbow>请先申请白名单！","death.attack.explosion.player":"<rainbow>%1$s booooooom 因为 %2$s","commands.seed.success":"<rainbow> 见啊啊啊:%s"}
+>>> "key2value": {"multiplayer.player.left":"<dark_gray>%s leeeeeeee 退出游戏","multiplayer.disconnect.server_shutdown":"<rainbow>服务器关闭!","multiplayer.player.joined":"<rainbow>+ %s","multiplayer.disconnect.not_whitelisted":"<rainbow>请先申请白名单！","death.attack.explosion.player":"<rainbow>%1$s booooooom 因为 %2$s","commands.seed.success":"<rainbow> seeeeeeeeeeeed:%s"}
 >>> ```
 >>> 
 >>> </td></tr></table>
@@ -1232,7 +1232,7 @@
 >>> 
 >>>   原版minecraft使用名为`brigadier`的命令系统。
 >>> 
->>>   所有命令均由`brigadier``注册`、`解析`和`执行`。
+>>>   所有命令均由`brigadier`进行`注册`、`解析`和`执行`。
 >>> 
 >>> 
 >>> 
@@ -1264,7 +1264,7 @@
 >>> 
 >>> 
 >>> 
->>> 该模块可以将`命令节点`的`使用条件``覆盖`为前缀为`fuji.permission.<command_node_path>`的`权限`。
+>>> 该模块可以将`命令节点`的`使用条件`进行`覆盖`为前缀为`fuji.permission.<command_node_path>`的`权限`。
 >>> 
 >>> 
 >>> 
@@ -1293,7 +1293,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "regex": [{"regex":"家","replacement":"home tp default"}]
+>>> "regex": [{"regex":"home","replacement":"home tp default"}]
 >>> ```
 >>> 
 >>> 
@@ -1323,7 +1323,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "alias": [{"from":["r"],"to":["回复"]},{"from":["我","想","到","调整","聊天"],"to":["聊天","格式"]}]
+>>> "alias": [{"from":["r"],"to":["reply"]},{"from":["i","want","to","modify","chat"],"to":["chat","format"]}]
 >>> ```
 >>> 
 >>> 
@@ -1339,7 +1339,7 @@
 >>> 
 >>> 例子1
 >>> 
->>> ````
+>>> ```
 >>> 
 >>> /say %player:name%
 >>> 
@@ -1349,13 +1349,13 @@
 >>> 
 >>> line 4 empty
 >>> 
->>> ````
+>>> ```
 >>> 
 >>> 
 >>> 
 >>> 例子2
 >>> 
->>> ````
+>>> ```
 >>> 
 >>> prefix/say the first
 >>> 
@@ -1365,13 +1365,13 @@
 >>> 
 >>> /say the last
 >>> 
->>> ````
+>>> ```
 >>> 
 >>> 
 >>> 
 >>> 例子3
 >>> 
->>> ````
+>>> ```
 >>> 
 >>> prefix/say this is the
 >>> 
@@ -1381,7 +1381,7 @@
 >>> 
 >>> line 4 empty
 >>> 
->>> ````
+>>> ```
 >>> 
 >>> 
 >>> 
@@ -1900,11 +1900,11 @@
 >>> 
 >>> 您可以在玩家首次加入事件中编写命令列表
 >>> 
->>> ````
+>>> ```
 >>> 
 >>> `on_player_first_joined`:{
 >>> 
->>>   `命令列表`:[
+>>>   `command_list`:[
 >>> 
 >>>     "sendbroadcast <light_purple>欢迎新玩家%player:name%加入我们！",
 >>> 
@@ -1916,7 +1916,7 @@
 >>> 
 >>> },
 >>> 
->>> ````
+>>> ```
 >>> 
 >>> 
 >>> 
@@ -1936,7 +1936,7 @@
 >>>>> **on_player_death**
 >>>>> 
 >>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% 你就死了。"]
+>>>>> "command_list": ["sendmessage %player:name% 你死了。"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -1944,7 +1944,7 @@
 >>>>> **after_player_break_block**
 >>>>> 
 >>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% 你刚刚打破了一个方块。","经验添加%player:name%%fuji:random 2 8%"]
+>>>>> "command_list": ["sendmessage %player:name% 你刚刚打破了一个方块。","experience add %player:name% %fuji:random 2 8%"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -1952,7 +1952,7 @@
 >>>>> **after_player_place_block**
 >>>>> 
 >>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% 你刚刚放置了一个块。"]
+>>>>> "command_list": ["sendmessage %player:name% 你刚刚放置了一个方块。"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -1960,7 +1960,7 @@
 >>>>> **after_player_respawn**
 >>>>> 
 >>>>> ```json
->>>>> "command_list": ["给％玩家:名字％minecraft:苹果8"]
+>>>>> "command_list": ["give ％player:name％ minecraft:apple 8"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2042,7 +2042,7 @@
 >>> 
 >>> Note:
 >>> 
->>> - 在原版minecraft中，1 个世界包含 3 个维度（minecraft:overworld》、《minecraft:the_nether》、《minecraft:the_end）
+>>> - 在原版minecraft中，1 个世界包含 3 个维度（minecraft:overworld、minecraft:the_nether、minecraft:the_end）
 >>> 
 >>>   您可以在`world/level.dat`文件中查看`world`的`dimension`。
 >>> 
@@ -2147,7 +2147,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "list": ["minecraft:主世界","minecraft:the_nether","minecraft:the_end"]
+>>>> "list": ["minecraft:overworld","minecraft:the_nether","minecraft:the_end"]
 >>>> ```
 >>>> 
 >>>> 
@@ -2263,7 +2263,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "default_skin": {"name":"纹理","value":"eyJ0aW1lc3RhbXAiOjE1ODYzMjc4ODA1NjYsInByb2ZpbGVJZCI6ImI3MzY3YzA2MjYxYzRlYjBiN2Y3OGY3YzUxNzBiNzQ4IiwicHJvZmlsZU5hbWUiOiJFbXB0eUlyb255Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NWZmZjI1ZDY2NzIwNmYyZTQ2ZDQ0MmNmMzU4YjNmMWVjMzYxMz​​gzOTE3NTFiYTZlZGY5NjVmZmM4M2I4NjAzIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0=","signature":"PoUf4TsNx6SVHTWZJ6Iwk3acWyiDk84VeKBVcOeqimaSBAGYKfeuXRTFV8c9IBE9cjsRAVaTGC/mwRfHlcD/rmxeDDOkhsFVidr8UL+91afIO8d+EnyoBghmnbZonqpcjCv+nkxQ5SP93qTDelD3jd8xF1F AU97BBvrx0yK+QNn5rPg2RUGGoUZUg75KlEJds1dNftpHc8IyAHz/FQIywlkohu26ghOqFStjok4WPHD3ok0z7Kwcjk7u58PYf67TkEGnGbmxTUDlNbLmxUqjxCr4NshS+e3y3jRfJN0nP82 dbYh/NP2Fx8m7pSMsQtm/Ta2M​​N7JC0Pm2yvZB/APNoNHVSZZ2SOITbPF/yAkIdHrk+ieCKqDbeuc8TFs2n+6FktYdwPXcqrK266CzlSTPycVZQeyrgrOI+fqU1HwCz+MgdlcsAdAoyuFlFPaVqDesI 46YPsSJzA3C3CNhjvuebOn357U9Po82eSFAPYbtBPVNjiNgiqn5l+1x8ZVHImwpGv/toa5/fuyf MmlxijwG/C9gQ4mE+buutMn9nfE1y/AisU/2DWeFBESw3eRAICcmVVi875N8kT+Wja8WsbpDCw+ pV2wZC3x3nEdOceAdXtDEb0oy3bQPW3TSZ+Wnp68qwSxjI/aDosqVuyyqqlm+w/irUmNHGL+t7g/kD932g0Q="}
+>>> "default_skin": {"name":"textures","value":"eyJ0aW1lc3RhbXAiOjE1ODYzMjc4ODA1NjYsInByb2ZpbGVJZCI6ImI3MzY3YzA2MjYxYzRlYjBiN2Y3OGY3YzUxNzBiNzQ4IiwicHJvZmlsZU5hbWUiOiJFbXB0eUlyb255Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NWZmZjI1ZDY2NzIwNmYyZTQ2ZDQ0MmNmMzU4YjNmMWVjMzYxMz​​gzOTE3NTFiYTZlZGY5NjVmZmM4M2I4NjAzIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0=","signature":"PoUf4TsNx6SVHTWZJ6Iwk3acWyiDk84VeKBVcOeqimaSBAGYKfeuXRTFV8c9IBE9cjsRAVaTGC/mwRfHlcD/rmxeDDOkhsFVidr8UL+91afIO8d+EnyoBghmnbZonqpcjCv+nkxQ5SP93qTDelD3jd8xF1F AU97BBvrx0yK+QNn5rPg2RUGGoUZUg75KlEJds1dNftpHc8IyAHz/FQIywlkohu26ghOqFStjok4WPHD3ok0z7Kwcjk7u58PYf67TkEGnGbmxTUDlNbLmxUqjxCr4NshS+e3y3jRfJN0nP82 dbYh/NP2Fx8m7pSMsQtm/Ta2M​​N7JC0Pm2yvZB/APNoNHVSZZ2SOITbPF/yAkIdHrk+ieCKqDbeuc8TFs2n+6FktYdwPXcqrK266CzlSTPycVZQeyrgrOI+fqU1HwCz+MgdlcsAdAoyuFlFPaVqDesI 46YPsSJzA3C3CNhjvuebOn357U9Po82eSFAPYbtBPVNjiNgiqn5l+1x8ZVHImwpGv/toa5/fuyf MmlxijwG/C9gQ4mE+buutMn9nfE1y/AisU/2DWeFBESw3eRAICcmVVi875N8kT+Wja8WsbpDCw+ pV2wZC3x3nEdOceAdXtDEb0oy3bQPW3TSZ+Wnp68qwSxjI/aDosqVuyyqqlm+w/irUmNHGL+t7g/kD932g0Q="}
 >>> ```
 >>> 
 >>> </td></tr></table>
@@ -2274,7 +2274,7 @@
 >>> 
 >>> 
 >>> ```json
->>> "random_skins": [{"name":"纹理","value":"eyJ0aW1lc3RhbXAiOjE1ODYzMjc4ODA1NjYsInByb2ZpbGVJZCI6ImI3MzY3YzA2MjYxYzRlYjBiN2Y3OGY3YzUxNzBiNzQ4IiwicHJvZmlsZU5hbWUiOiJFbXB0eUlyb255Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NWZmZjI1ZDY2NzIwNmYyZTQ2ZDQ0MmNmMzU4YjNmMWVjMzYxMz​​gzOTE3NTFiYTZlZGY5NjVmZmM4M2I4NjAzIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0=","signature":"PoUf4TsNx6SVHTWZJ6Iwk3acWyiDk84VeKBVcOeqimaSBAGYKfeuXRTFV8c9IBE9cjsRAVaTGC/mwRfHlcD/rmxeDDOkhsFVidr8UL+91afIO8d+EnyoBghmnbZonqpcjCv+nkxQ5SP93qTDelD3jd8xF1F AU97BBvrx0yK+QNn5rPg2RUGGoUZUg75KlEJds1dNftpHc8IyAHz/FQIywlkohu26ghOqFStjok4WPHD3ok0z7Kwcjk7u58PYf67TkEGnGbmxTUDlNbLmxUqjxCr4NshS+e3y3jRfJN0nP82 dbYh/NP2Fx8m7pSMsQtm/Ta2M​​N7JC0Pm2yvZB/APNoNHVSZZ2SOITbPF/yAkIdHrk+ieCKqDbeuc8TFs2n+6FktYdwPXcqrK266CzlSTPycVZQeyrgrOI+fqU1HwCz+MgdlcsAdAoyuFlFPaVqDesI 46YPsSJzA3C3CNhjvuebOn357U9Po82eSFAPYbtBPVNjiNgiqn5l+1x8ZVHImwpGv/toa5/fuyf MmlxijwG/C9gQ4mE+buutMn9nfE1y/AisU/2DWeFBESw3eRAICcmVVi875N8kT+Wja8WsbpDCw+ pV2wZC3x3nEdOceAdXtDEb0oy3bQPW3TSZ+Wnp68qwSxjI/aDosqVuyyqqlm+w/irUmNHGL+t7g/kD932g0Q="},{"name":"纹理","value":"ewogICJ0aW1lc3RhbXAIDogMTYyMDIyMDc4MTQyNCwKICAicHJvZmlsZUlkIiA6ICJiYjdjY2E3MTA0MzQ0NDEyOGQzMDg5ZTEzYmRmYWI1OSISCiAgInByb2ZpbGVOYW1liiA6ICJsYXVyZW5jaW8zMD MiLAOGICJzaWduYXR1cmVSZXF1aXJlZCIGOiB0cnVLLAGICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJT iIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5ly3JhZnQubmV0L3RleHR1cmUv ZjVmMTcyMGM3ODBhNzk1OGI0MWYxNTNlNTA2OWRiNjg2MWJkMjgxYmU0MzJlN2JjNzk0MTE0YTdmN GVjNTJmZCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIia6ICJzbGltigogica gICB9CiAgICB9CiAgfQp9","signature":"olnQih89nZxKFe0UzWiXU8+wlndGBClUqXxAabwEm6j15SZH9ue7Xd2OM2kRKBiHoqbT+2TSg4xG7cBeAeapVN4vpRP5NPujERl/JI41jYNhMb+DmskreS59fh0QfZPAxOpj/rmmAJVfNN1QblxRM3wlMG aEGS5TH9HfeehgLrBaaDM8/JAgnas4Yh6L0uRoNebjXHrhqgguVBMF3xsWpvpAPCzQCYX2vjCCF3WtOEy7EEUF4u5Lo4teQhr9yfnYGBc/ktE4I0MByqTaKrLqvF45n4jOShPP0RcmLh9JpOXyrScRuaUD hQ8bd8xhkWEb94HMzwznvDLNh1/nbNybCMb5GydYf51hJVfqjU5TMWID71F8FTTBJrCZDBRESFIP+QZ3czYP+urgzmfLgDmcoPIukMaHWLU6qFpTF0QazAgF4u5Fe4J6QEZSyZz0B2kqQG3vN1d XxLgHItjQbEeceChNYNjuZFOTleXzpYkg5/4Zqy6Oek3bMSCTYY7IPBV56WiO8eGw5JYMfyDeM3iyh4ZxLEC3HDRtOTBHo7WxWPR/AUOU9HP9CdmKQbGThGAUuqlqRJzbg5XNRvKIcnngI329VZV5RMA nt+G5Vfy6uqBagpMQZ3720PXPG6H5q4SBuXmHt1ccKgJvQv9lTh20EymuIALTnCodr8qDbnRfdrI="},{"name":"纹理","value":"ewogICJ0aW1lc3RhbXAiIDogMTYzODY4MjMwMjQ3MSwKICAicHJvZmlsZUlkIiA6ICI0ZjU2ZTg2ODk2OGU0ZWEwYmNjM2M2NzRlNzQ3ODdjOCisCiAgInByb2ZpbGVOYW1LIIA6ICJDVUNGTDE1Iiw KICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE0 YjRLODI2OTJiOWRjYmY2YzEyOTJkNjJiNzMxN2MxMjRjNGMzOTQ2Y2FiMjFly2E4NDJinNDJlNzBmMGMwMjiIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCigOiAic2xpbSIKICAgICAgfQog ICAgfQogIH0KfQ==","signature":"renIrkVFQUor3+5AedYocGtUnUpdk9/i5ANWFGCBTSVZjeKQ/t5xDEe9kqwsWawR/55N2+1Db2c7lIpHpJ4cGqtG7BzTm+TZNUgSOu0rG27DwxheiuGbYSMm/lQSiNi7FvRlhLXuxsYZ0nHhXKoe G4xW5PXaE/zjXeXR1hffnfR/ROanmK/m2nIbkfPo59wjc+ZTF3nxhX+tGay+7dy/Y6xqhyZ4ZnM1a9+z8hC8ERgXzUUczfhRaDPQcv9dEdpyQhlfJyEV6r6NBSpBVVNaZ2bGs+VyxrRVtr/ nXigps1KtFXH3j+gBiNYJWu7LpDS+1DTezlP9qkbDUPSKuO1O913GDRdJxdcVn7HGYD3W6yGB0r6sDBvb7RYESMzafRIFbBjhJrJFi3/aQjxTuFSc66bUkDqNBGYQcXyUXP1wEuB22mwQABv2OZ iFdXMMRDniSZvPsxoriDdAS+umHcrAgTApu13xLyJJa8tFBD9rpGxDDoUbnNJdzZSpjrgfu38Kgpa3pW45HY21eSOubQNdz7qBTBmQwVViuVoAqH9mM/HqeIrGzwdRJaOH3GsZRofr4zh9HVc+5o0 2W72d39BskA56ae8zjGza9sF1jhkgiaW1NH/zuu7LnfujjvvMcczrddv8P1r7yqsIwUrP0ObB+ ylsCsrb6mAV5uqXuklS7e4="},{"name":"纹理","value":"ewogICJ0aW1lc3RhbXAIDogMTY0Nzg5MjUwMzUyMywKICAicHJvZmlsZUlkIiA6ICIxN2Q0ODA1ZDRmMTA0YTA5OWRiYzJmNzYzMDNjYmRkZiIsCiAgInByb2ZpbGVOYW1LIIA6ICJnaWZ0bWV0b2 5uZXMiLAOGICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAi U0tJTIGOiB7CAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5ly3JhZnQubmV0L3RleHR 1cmUvNmQ4MDU0OWEYNTJjYzI4ODJhNDUxMDc4NTUxMTNhMTg0NzJlNmI1YTVjNjE2YjI4NTc2Yj k4MjVjNDUzZGMzZSIsCiAgICAgICJtZXRhZGF0YSIIGOiB7CiAgICAgICAgIm1vZGVsIia6ICJzb GltIgogICAgICB9CiAgICB9CiAgfQp9","signature":"ltrvg/oteephxnjksqffrdfbduwuhog1p4l2piit1e7kf0uv/5bjgzfqut+mxrrmjtgqvojczzht+vfht9ul1kkmgbbwmg7rpo1kkkmmai+dpfhhhthht+vfht9ul1 6H90IT2VRK43/IBMZDSYTNMIH92WLB93BVENYX00YRCJY/M48TYECIBH6FTX6VGQK6VGQK6UGOGENVQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWX2Z4PI0XU0XU0XU0XU0XU0XU0XU0XUN6I9GCAYPRWSG6YPRWSG6Y7CVSSSTSSTSSSSSTSS 349TYM49TYM49TFENFENFENFENFENENFNER MP/8SFUBQXKAZYPATK5DMBOHZAO9WROX9NI9SADZPCGF3XACHXACHXZJRR2QK6Y0ASUKUALXMPLDWFGXNVK+ VS/FUP3MPHQJJKRTMQWOFDFJ6YXNZKSUI+QWEICRC3YSOFL6PHMN5N2MRV6616L6DTSSH6Y7VDSSH6Y7VDSSH6TSH6TSH6TSH6TSH6S6USFWLFWLFUWC0GDAPRU0CSX96AFBEBBEBBEBBEBBEBBEBBEBBEBBBEN1BBSNYBBESNYBYBERXBYBENGIJNYBIJNIJBIJNUDBIJNUDBIJWABIJNUDBIJWABIJNUDBIJWABIJNUDBIJYBIJNUDBIJIJNUDBIj G0L8JZPNY7SGE6YBWHUXPMANIIILQVNHO2NDSGSNHVLLYHZH0JUMS5AP4U​​+9FAEYYR0OPKQGZ7L6AQEV4ME9ME9ME96RRGQZMEKXJPJAS ="},{"name":"纹理","value":"eyJ0aW1lc3RhbXAiOjE1ODc4MDcxMTkyNzEsInByb2ZpbGVJZCI6IjIzZjFhNTlmNDY5YjQzZGRiZGI1MzdiZmVjMTA0NzFmIiwicHJvZmlsZU5hbWUIOiIyODA3Iiwic2lnbmF0dXJlumV xdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iMjI4MTk0OWZlZDc2M2Q3OWYwODZiNGU4MjE0ZGVj NTdiZDM4NzgzODhkOTJmYWQ4NmRjMzQxNzE2MWNkYjJkIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0=","signature":"N/b/lSK6Y3Wqm4lTj47YHbec9yVAj7XmDjfWhVAa033UNA30U8o+2pTY0aVDAzFut624iC3xjqMzBlXt7SczsT0w8EV+MnW51V6aPlanj5SQ6zVwB20TdhhAzBNvIQbvo4x4BL99ZpyBJMBRc CVEehjaD3rgshBxH6t2z7WzzYM1cij/5egedjhm8ek8DMdYYakN6DWIOWDv05VQSiWRMhitSI2sqJMTYKaJcLph7/56Ke5zRNtA2mwEcdB+GnDPkeEINzx3A0WG/vOS3iYL8L4T5Dv1GzBlq9s10R1 K4Ks5TQLhVJ4Rp2S4COLvvWsgREHQVf6NEIOG2ww4wqTi/xmHni2d6TM9K+vtLSBE7umEvLeOzp8oqbQvtD1ipa0iatR8lEXU1bcGITtwZi+i+zLeOIfx2592XevcOGwTuvhBBM53rN5suLnpcGFIT5 TuOQrFinT1+vXoE2D/UkDll8nvtGzJyqFgSSFDrvf0e6ZkbFliIQRoJGkfhnDLON2aEycOe9EcD+NiLDXQc9++j+3Kl5QFyze3xd21+ConIZRGDXKqvoEhfp1ovR7ND76IVOAoGMcDT4N+n+NWdXIilip ux3gQ5UZkALw1ocFzhEZY9pCYw9e7XGQRh27N/RYns+sSI1qXbtBbl0FCl7X5efvsJLWId0JuEag5f5RAYYYo="}]
+>>> "random_skins": [{"name":"textures","value":"eyJ0aW1lc3RhbXAiOjE1ODYzMjc4ODA1NjYsInByb2ZpbGVJZCI6ImI3MzY3YzA2MjYxYzRlYjBiN2Y3OGY3YzUxNzBiNzQ4IiwicHJvZmlsZU5hbWUiOiJFbXB0eUlyb255Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NWZmZjI1ZDY2NzIwNmYyZTQ2ZDQ0MmNmMzU4YjNmMWVjMzYxMz​​gzOTE3NTFiYTZlZGY5NjVmZmM4M2I4NjAzIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0=","signature":"PoUf4TsNx6SVHTWZJ6Iwk3acWyiDk84VeKBVcOeqimaSBAGYKfeuXRTFV8c9IBE9cjsRAVaTGC/mwRfHlcD/rmxeDDOkhsFVidr8UL+91afIO8d+EnyoBghmnbZonqpcjCv+nkxQ5SP93qTDelD3jd8xF1F AU97BBvrx0yK+QNn5rPg2RUGGoUZUg75KlEJds1dNftpHc8IyAHz/FQIywlkohu26ghOqFStjok4WPHD3ok0z7Kwcjk7u58PYf67TkEGnGbmxTUDlNbLmxUqjxCr4NshS+e3y3jRfJN0nP82 dbYh/NP2Fx8m7pSMsQtm/Ta2M​​N7JC0Pm2yvZB/APNoNHVSZZ2SOITbPF/yAkIdHrk+ieCKqDbeuc8TFs2n+6FktYdwPXcqrK266CzlSTPycVZQeyrgrOI+fqU1HwCz+MgdlcsAdAoyuFlFPaVqDesI 46YPsSJzA3C3CNhjvuebOn357U9Po82eSFAPYbtBPVNjiNgiqn5l+1x8ZVHImwpGv/toa5/fuyf MmlxijwG/C9gQ4mE+buutMn9nfE1y/AisU/2DWeFBESw3eRAICcmVVi875N8kT+Wja8WsbpDCw+ pV2wZC3x3nEdOceAdXtDEb0oy3bQPW3TSZ+Wnp68qwSxjI/aDosqVuyyqqlm+w/irUmNHGL+t7g/kD932g0Q="},{"name":"textures","value":"ewogICJ0aW1lc3RhbXAIDogMTYyMDIyMDc4MTQyNCwKICAicHJvZmlsZUlkIiA6ICJiYjdjY2E3MTA0MzQ0NDEyOGQzMDg5ZTEzYmRmYWI1OSISCiAgInByb2ZpbGVOYW1liiA6ICJsYXVyZW5jaW8zMD MiLAOGICJzaWduYXR1cmVSZXF1aXJlZCIGOiB0cnVLLAGICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJT iIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5ly3JhZnQubmV0L3RleHR1cmUv ZjVmMTcyMGM3ODBhNzk1OGI0MWYxNTNlNTA2OWRiNjg2MWJkMjgxYmU0MzJlN2JjNzk0MTE0YTdmN GVjNTJmZCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIia6ICJzbGltigogica gICB9CiAgICB9CiAgfQp9","signature":"olnQih89nZxKFe0UzWiXU8+wlndGBClUqXxAabwEm6j15SZH9ue7Xd2OM2kRKBiHoqbT+2TSg4xG7cBeAeapVN4vpRP5NPujERl/JI41jYNhMb+DmskreS59fh0QfZPAxOpj/rmmAJVfNN1QblxRM3wlMG aEGS5TH9HfeehgLrBaaDM8/JAgnas4Yh6L0uRoNebjXHrhqgguVBMF3xsWpvpAPCzQCYX2vjCCF3WtOEy7EEUF4u5Lo4teQhr9yfnYGBc/ktE4I0MByqTaKrLqvF45n4jOShPP0RcmLh9JpOXyrScRuaUD hQ8bd8xhkWEb94HMzwznvDLNh1/nbNybCMb5GydYf51hJVfqjU5TMWID71F8FTTBJrCZDBRESFIP+QZ3czYP+urgzmfLgDmcoPIukMaHWLU6qFpTF0QazAgF4u5Fe4J6QEZSyZz0B2kqQG3vN1d XxLgHItjQbEeceChNYNjuZFOTleXzpYkg5/4Zqy6Oek3bMSCTYY7IPBV56WiO8eGw5JYMfyDeM3iyh4ZxLEC3HDRtOTBHo7WxWPR/AUOU9HP9CdmKQbGThGAUuqlqRJzbg5XNRvKIcnngI329VZV5RMA nt+G5Vfy6uqBagpMQZ3720PXPG6H5q4SBuXmHt1ccKgJvQv9lTh20EymuIALTnCodr8qDbnRfdrI="},{"name":"textures","value":"ewogICJ0aW1lc3RhbXAiIDogMTYzODY4MjMwMjQ3MSwKICAicHJvZmlsZUlkIiA6ICI0ZjU2ZTg2ODk2OGU0ZWEwYmNjM2M2NzRlNzQ3ODdjOCisCiAgInByb2ZpbGVOYW1LIIA6ICJDVUNGTDE1Iiw KICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE0 YjRLODI2OTJiOWRjYmY2YzEyOTJkNjJiNzMxN2MxMjRjNGMzOTQ2Y2FiMjFly2E4NDJinNDJlNzBmMGMwMjiIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCigOiAic2xpbSIKICAgICAgfQog ICAgfQogIH0KfQ==","signature":"renIrkVFQUor3+5AedYocGtUnUpdk9/i5ANWFGCBTSVZjeKQ/t5xDEe9kqwsWawR/55N2+1Db2c7lIpHpJ4cGqtG7BzTm+TZNUgSOu0rG27DwxheiuGbYSMm/lQSiNi7FvRlhLXuxsYZ0nHhXKoe G4xW5PXaE/zjXeXR1hffnfR/ROanmK/m2nIbkfPo59wjc+ZTF3nxhX+tGay+7dy/Y6xqhyZ4ZnM1a9+z8hC8ERgXzUUczfhRaDPQcv9dEdpyQhlfJyEV6r6NBSpBVVNaZ2bGs+VyxrRVtr/ nXigps1KtFXH3j+gBiNYJWu7LpDS+1DTezlP9qkbDUPSKuO1O913GDRdJxdcVn7HGYD3W6yGB0r6sDBvb7RYESMzafRIFbBjhJrJFi3/aQjxTuFSc66bUkDqNBGYQcXyUXP1wEuB22mwQABv2OZ iFdXMMRDniSZvPsxoriDdAS+umHcrAgTApu13xLyJJa8tFBD9rpGxDDoUbnNJdzZSpjrgfu38Kgpa3pW45HY21eSOubQNdz7qBTBmQwVViuVoAqH9mM/HqeIrGzwdRJaOH3GsZRofr4zh9HVc+5o0 2W72d39BskA56ae8zjGza9sF1jhkgiaW1NH/zuu7LnfujjvvMcczrddv8P1r7yqsIwUrP0ObB+ ylsCsrb6mAV5uqXuklS7e4="},{"name":"textures","value":"ewogICJ0aW1lc3RhbXAIDogMTY0Nzg5MjUwMzUyMywKICAicHJvZmlsZUlkIiA6ICIxN2Q0ODA1ZDRmMTA0YTA5OWRiYzJmNzYzMDNjYmRkZiIsCiAgInByb2ZpbGVOYW1LIIA6ICJnaWZ0bWV0b2 5uZXMiLAOGICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAi U0tJTIGOiB7CAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5ly3JhZnQubmV0L3RleHR 1cmUvNmQ4MDU0OWEYNTJjYzI4ODJhNDUxMDc4NTUxMTNhMTg0NzJlNmI1YTVjNjE2YjI4NTc2Yj k4MjVjNDUzZGMzZSIsCiAgICAgICJtZXRhZGF0YSIIGOiB7CiAgICAgICAgIm1vZGVsIia6ICJzb GltIgogICAgICB9CiAgICB9CiAgfQp9","signature":"ltrvg/oteephxnjksqffrdfbduwuhog1p4l2piit1e7kf0uv/5bjgzfqut+mxrrmjtgqvojczzht+vfht9ul1kkmgbbwmg7rpo1kkkmmai+dpfhhhthht+vfht9ul1 6H90IT2VRK43/IBMZDSYTNMIH92WLB93BVENYX00YRCJY/M48TYECIBH6FTX6VGQK6VGQK6UGOGENVQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWX2Z4PI0XU0XU0XU0XU0XU0XU0XU0XUN6I9GCAYPRWSG6YPRWSG6Y7CVSSSTSSTSSSSSTSS 349TYM49TYM49TFENFENFENFENFENENFNER MP/8SFUBQXKAZYPATK5DMBOHZAO9WROX9NI9SADZPCGF3XACHXACHXZJRR2QK6Y0ASUKUALXMPLDWFGXNVK+ VS/FUP3MPHQJJKRTMQWOFDFJ6YXNZKSUI+QWEICRC3YSOFL6PHMN5N2MRV6616L6DTSSH6Y7VDSSH6Y7VDSSH6TSH6TSH6TSH6TSH6S6USFWLFWLFUWC0GDAPRU0CSX96AFBEBBEBBEBBEBBEBBEBBEBBEBBBEN1BBSNYBBESNYBYBERXBYBENGIJNYBIJNIJBIJNUDBIJNUDBIJWABIJNUDBIJWABIJNUDBIJWABIJNUDBIJYBIJNUDBIJIJNUDBIj G0L8JZPNY7SGE6YBWHUXPMANIIILQVNHO2NDSGSNHVLLYHZH0JUMS5AP4U​​+9FAEYYR0OPKQGZ7L6AQEV4ME9ME9ME96RRGQZMEKXJPJAS ="},{"name":"textures","value":"eyJ0aW1lc3RhbXAiOjE1ODc4MDcxMTkyNzEsInByb2ZpbGVJZCI6IjIzZjFhNTlmNDY5YjQzZGRiZGI1MzdiZmVjMTA0NzFmIiwicHJvZmlsZU5hbWUIOiIyODA3Iiwic2lnbmF0dXJlumV xdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iMjI4MTk0OWZlZDc2M2Q3OWYwODZiNGU4MjE0ZGVj NTdiZDM4NzgzODhkOTJmYWQ4NmRjMzQxNzE2MWNkYjJkIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0=","signature":"N/b/lSK6Y3Wqm4lTj47YHbec9yVAj7XmDjfWhVAa033UNA30U8o+2pTY0aVDAzFut624iC3xjqMzBlXt7SczsT0w8EV+MnW51V6aPlanj5SQ6zVwB20TdhhAzBNvIQbvo4x4BL99ZpyBJMBRc CVEehjaD3rgshBxH6t2z7WzzYM1cij/5egedjhm8ek8DMdYYakN6DWIOWDv05VQSiWRMhitSI2sqJMTYKaJcLph7/56Ke5zRNtA2mwEcdB+GnDPkeEINzx3A0WG/vOS3iYL8L4T5Dv1GzBlq9s10R1 K4Ks5TQLhVJ4Rp2S4COLvvWsgREHQVf6NEIOG2ww4wqTi/xmHni2d6TM9K+vtLSBE7umEvLeOzp8oqbQvtD1ipa0iatR8lEXU1bcGITtwZi+i+zLeOIfx2592XevcOGwTuvhBBM53rN5suLnpcGFIT5 TuOQrFinT1+vXoE2D/UkDll8nvtGzJyqFgSSFDrvf0e6ZkbFliIQRoJGkfhnDLON2aEycOe9EcD+NiLDXQc9++j+3Kl5QFyze3xd21+ConIZRGDXKqvoEhfp1ovR7ND76IVOAoGMcDT4N+n+NWdXIilip ux3gQ5UZkALw1ocFzhEZY9pCYw9e7XGQRh27N/RYns+sSI1qXbtBbl0FCl7X5efvsJLWId0JuEag5f5RAYYYo="}]
 >>> ```
 >>> 
 >>> </td></tr></table>
@@ -2973,7 +2973,7 @@
 >>>> 
 >>>>     这是因为定时器模块模块会尝试解析占位符，而你需要对占位符进行转义，以便 foreach commnad 可以解析占位符。
 >>>> 
->>>>     以下是定时器模块命令列表中关于`escape``foreach 命令`的示例:`foreach give %fuji:escape player:name% minecraft:diamond 16`
+>>>>     以下是定时器模块命令列表中关于`escape`用于`foreach 命令`的示例:`foreach give %fuji:escape player:name% minecraft:diamond 16`
 >>>>
 >>>> </td></tr></table>
 >>>> 

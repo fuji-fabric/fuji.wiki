@@ -19,7 +19,6 @@ The single-module configuration is for a `module`. Some module will generate its
 
 > [!TIP]
 > You can un-fold the `Pages` sidebar on the right of your browser to see all available configuration documentation.
-> The configuration documentation page name starts with `docs gen`
 
 ## FAQ
 ### What is the format of config files?

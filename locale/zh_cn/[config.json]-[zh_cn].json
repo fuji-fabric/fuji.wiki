@@ -4,8 +4,8 @@
     "Common@class-documentation": "该模组的通用选项，将影响`所有模块`。",
     "quartz": {
       "Quartz@class-documentation": "Fuji使用`quartz`库作为定时器模块，所有定时器都由quartz管理。\n\nQuartz 库使用一种称为`cron 语言`的语言来定义何时触发作业。\n请参阅:[cron 语言生成器](https://www.freeformatter.com/cron-expression-generator-quartz.html)",
-      "logger_level@field-documentation": "Quartz日志等级。\n\n日志级别:关闭 \u003e 致命 \u003e 错误 \u003e 警告 \u003e 信息 \u003e 调试 \u003e 跟踪 \u003e 全部\n- 设置为`OFF`以禁止来自fuji的所有消息。\n- 设置为`全部`以显示来自fuji的所有消息。\n\nNote:\n- 建议至少设置`WARN`，以避免`控制台垃圾邮件`",
-      "logger_level": "警告"
+      "logger_level@field-documentation": "Quartz日志等级。\n\n日志级别: OFF \u003e FATAL \u003e ERROR \u003e WARN \u003e INFO \u003e DEBUG \u003e TRACE \u003e ALL\n- 设置为`OFF`以禁止来自fuji的所有消息。\n- 设置为`ALL`以显示来自fuji的所有消息。\n\nNote:\n- 建议至少设置`WARN`，以避免`控制台垃圾信息`",
+      "logger_level": "WARN"
     },
     "backup": {
       "Backup@class-documentation": "Fuji 在加载任何模块之前会自动备份文件夹`config/fuji`。",
@@ -25,7 +25,7 @@
   "modules": {
     "Modules@class-documentation": "模块是指提供某种用途的独立单元。\n\n所有模块都可以独立工作，您可以根据需要启用或禁用`任何模块`。\n\n一些模块可以协同工作以实现更多目的。\n例如`placeholder module` 可以提供一些占位符供 `chat module`、`motd module` 等模块使用。\n\n问:我如何知道哪个是`模块`？\n答:所有模块都有一个名为`enable`的选项，或者您可以在字段中看到`module`标签。",
     "config": {
-      "Config@class-documentation": "该模块提供了`/fuji reload`命令，以便您可以在游戏中重新加载模块。\n\nNote:\n- 在`启用`或`禁用``模块`后，必须`重新启动`服务器。\n  命令`/fuji reload`仅适用于`模块选项`。",
+      "Config@class-documentation": "该模块提供了`/fuji reload`命令，以便您可以在游戏中重新加载模块。\n\nNote:\n- 在`启用`或`禁用`任何`模块`后，必须`重新启动`服务器。\n  命令`/fuji reload`仅适用于`模块选项`。",
       "enable": false
     },
     "language": {
@@ -63,7 +63,7 @@
           },
           {
             "regex": "((https?)://[^\\s/$.?#].\\S*)",
-            "replacement": "\u003c下划线\u003e\u003c蓝色\u003e\u003chover:show_text:\u0027$1\u0027\u003e\u003cclick:open_url:\u0027$1\u0027\u003e$1\u003c/click\u003e\u003c/hover\u003e\u003c/blue\u003e\u003c/underline\u003e"
+            "replacement": "\u003cunderline\u003e\u003cblue\u003e\u003chover:show_text:\u0027$1\u0027\u003e\u003cclick:open_url:\u0027$1\u0027\u003e$1\u003c/click\u003e\u003c/hover\u003e\u003c/blue\u003e\u003c/underline\u003e"
           }
         ]
       },
@@ -90,7 +90,7 @@
       }
     },
     "placeholder": {
-      "Placeholder@class-documentation": "该模块提供了一些额外的`占位符`。\n\n额外的占位符:\n- ％fuji:player_mined％\n- ％fuji:server_mined％\n- %fuji:player_placed%\n- ％fuji:server_placed％\n- ％fuji:player_killed％\n- ％fuji:server_killed％\n- ％fuji:player_moved％\n- ％fuji:server_moved％\n- ％fuji:player_playtime％\n- ％fuji:server_playtime％\n- %fuji:health_bar% -\u003e 显示玩家的生命条\n- %fuji:rotate hello% -\u003e 每次旋转`hello`字符串。\n- %fuji:has_permission \u003cpermission\u003e% -\u003e 检查 luckyperms 权限\n- %fuji:get_meta \u003cmeta\u003e% -\u003e 获取 luckyperms 元\n- %fuji:random_player% -\u003e 从在线玩家中随机获取一名玩家\n- %fuji:random \u003cmin\u003e \u003cmax\u003e% -\u003e 获取随机数\n- %fuji:escape \u003cplaceholer-name\u003e% -\u003e 转义占位符。\n  您可以方便地使用多级转义: `%fuji:escape player:name%` \u003d `%fuji:escape player:name 1`\n\n提示:\n- 您还可以使用[默认可用占位符](https://placeholders.pb4.eu/user/default-placeholders/)在任何地方。 （是的，您可以在`en_us.json`语言文件中使用`placeholder`，它可以工作）\n- 有一些模组还提供额外的占位符，请参阅:[提供额外占位符的其他模组](https://placeholders.pb4.eu/user/mod-placeholders/)",
+      "Placeholder@class-documentation": "该模块提供了一些额外的`占位符`。\n\n额外的占位符:\n- ％fuji:player_mined％\n- ％fuji:server_mined％\n- %fuji:player_placed%\n- ％fuji:server_placed％\n- ％fuji:player_killed％\n- ％fuji:server_killed％\n- ％fuji:player_moved％\n- ％fuji:server_moved％\n- ％fuji:player_playtime％\n- ％fuji:server_playtime％\n- %fuji:health_bar% -\u003e 显示玩家的生命条\n- %fuji:rotate hello% -\u003e 每次旋转`hello`字符串。\n- %fuji:has_permission \u003cpermission\u003e% -\u003e 检查 luckyperms 权限\n- %fuji:get_meta \u003cmeta\u003e% -\u003e 获取 luckyperms 元\n- %fuji:random_player% -\u003e 从在线玩家中随机获取一名玩家\n- %fuji:random \u003cmin\u003e \u003cmax\u003e% -\u003e 获取随机数\n- %fuji:escape \u003cplaceholder-name\u003e% -\u003e 转义占位符。\n  您可以方便地使用多级转义: `%fuji:escape player:name%` \u003d `%fuji:escape player:name 1%`\n\n提示:\n- 您还可以使用[默认可用占位符](https://placeholders.pb4.eu/user/default-placeholders/)在任何地方。 （是的，您可以在`en_us.json`语言文件中使用`placeholder`，它可以工作）\n- 有一些模组还提供额外的占位符，请参阅:[提供额外占位符的其他模组](https://placeholders.pb4.eu/user/mod-placeholders/)",
       "enable": false
     },
     "motd": {
@@ -161,7 +161,7 @@
       "Afk@class-documentation": "该模块提供afk检测。\n\n如果玩家空闲足够长的时间，他就会被标记为afk状态。\nafk 玩家将显示在`Tab列表`中。\n\n玩家可以手动向 afk 使用指令`/afk`命令。\n\nNote:\n- `afk 玩家`没有保护",
       "enable": false,
       "format@field-documentation": "玩家afk时的tab名称格式",
-      "format": "\u003c灰色\u003e[AFK] %player:displayname_visual%",
+      "format": "\u003cgray\u003e[AFK] %player:displayname_visual%",
       "afk_checker@field-documentation": "afk 检查器是一个计时器，用于检查和标记玩家最近的活跃时间。",
       "afk_checker": {
         "cron@field-documentation": "cron 定义如何触发 afk_checker。",
@@ -178,7 +178,7 @@
         "dimension@skip-walk": "列表类型",
         "dimension": [
           {
-            "dimension": "minecraft:主世界",
+            "dimension": "minecraft:overworld",
             "centerX": 0,
             "centerZ": 0,
             "circle": false,
@@ -261,7 +261,7 @@
       "enable": false
     },
     "functional": {
-      "Functional@class-documentation": "该模块提供打开`远程功能块`的命令。\n\n功能块:\n- /工作台\n- /结界\n- /磨石\n- /切石机\n- /铁铁砧\n- /制图\n- /末影箱\n- /锻造\n- /织机",
+      "Functional@class-documentation": "该模块提供打开`远程功能块`的命令。\n\n功能块:\n- /工作台\n- /结界\n- /磨石\n- /切石机\n- /铁砧\n- /制图\n- /末影箱\n- /锻造\n- /织机",
       "enable": false,
       "workbench": {
         "Workbench@class-documentation": "该模块提供`/workbench`命令。",
@@ -313,11 +313,11 @@
       "key2value@skip-walk": "地图类型",
       "key2value": {
         "multiplayer.player.left": "\u003cdark_gray\u003e%s leeeeeeee 退出游戏",
-        "multiplayer.disconnect.server_shutdown": "服务器关闭eeeeee",
+        "multiplayer.disconnect.server_shutdown": "\u003crainbow\u003e服务器关闭!",
         "multiplayer.player.joined": "\u003crainbow\u003e+ %s",
         "multiplayer.disconnect.not_whitelisted": "\u003crainbow\u003e请先申请白名单！",
         "death.attack.explosion.player": "\u003crainbow\u003e%1$s booooooom 因为 %2$s",
-        "commands.seed.success": "\u003crainbow\u003e 见啊啊啊:%s"
+        "commands.seed.success": "\u003crainbow\u003e seeeeeeeeeeeed:%s"
       }
     },
     "command_scheduler": {
@@ -325,7 +325,7 @@
       "enable": false
     },
     "command_permission": {
-      "CommandPermission@class-documentation": "背景:\n  原版minecraft使用名为`brigadier`的命令系统。\n  所有命令均由`brigadier``注册`、`解析`和`执行`。\n\n  在这个系统中，所有命令都构建成树结构。\n\n  例如，像命令`/gamemodecreativeSteve`由3个`命令节点`组成:\n  - `文字命令节点` -\u003e `游戏模式`\n  - `参数命令节点` -\u003e 有效的游戏模式\n  - `参数命令节点` -\u003e 有效玩家\n\n  而`命令节点路径`代表`树节点路径`。\n  对于`/gamemode Creative Steve`，路径是[`gamemode`，`gamemode`，`target`]。\n\n  您可以使用`/lp group defaultpermission set fuji.permission...`方式查询命令路径。\n\n  另外，每个`命令节点`都有其`使用条件`，这是检查`命令用户`是否可以使用`命令节点`的条件。\n\n该模块可以将`命令节点`的`使用条件``覆盖`为前缀为`fuji.permission.\u003ccommand_node_path\u003e`的`权限`。\n\n请参阅[权限](https://github.com/sakurawald/fuji-fabric/wiki/Permission)",
+      "CommandPermission@class-documentation": "背景:\n  原版minecraft使用名为`brigadier`的命令系统。\n  所有命令均由`brigadier`进行`注册`、`解析`和`执行`。\n\n  在这个系统中，所有命令都构建成树结构。\n\n  例如，像命令`/gamemodecreativeSteve`由3个`命令节点`组成:\n  - `文字命令节点` -\u003e `游戏模式`\n  - `参数命令节点` -\u003e 有效的游戏模式\n  - `参数命令节点` -\u003e 有效玩家\n\n  而`命令节点路径`代表`树节点路径`。\n  对于`/gamemode Creative Steve`，路径是[`gamemode`，`gamemode`，`target`]。\n\n  您可以使用`/lp group defaultpermission set fuji.permission...`方式查询命令路径。\n\n  另外，每个`命令节点`都有其`使用条件`，这是检查`命令用户`是否可以使用`命令节点`的条件。\n\n该模块可以将`命令节点`的`使用条件`进行`覆盖`为前缀为`fuji.permission.\u003ccommand_node_path\u003e`的`权限`。\n\n请参阅[权限](https://github.com/sakurawald/fuji-fabric/wiki/Permission)",
       "enable": false
     },
     "command_rewrite": {
@@ -334,7 +334,7 @@
       "regex@skip-walk": "列表类型",
       "regex": [
         {
-          "regex": "家",
+          "regex": "home",
           "replacement": "home tp default"
         }
       ]
@@ -349,26 +349,26 @@
             "r"
           ],
           "to": [
-            "回复"
+            "reply"
           ]
         },
         {
           "from": [
-            "我",
-            "想",
-            "到",
-            "调整",
-            "聊天"
+            "i",
+            "want",
+            "to",
+            "modify",
+            "chat"
           ],
           "to": [
-            "聊天",
-            "格式"
+            "chat",
+            "format"
           ]
         }
       ]
     },
     "command_interactive": {
-      "CommandInteractive@class-documentation": "该模块允许您在`告示牌`中编写命令。\n\n例子1\n````\n/say %player:name%\nline 2 empty\nline 3 empty\nline 4 empty\n````\n\n例子2\n````\nprefix/say the first\n/say the second\n/say %player:name%\n/say the last\n````\n\n例子3\n````\nprefix/say this is the\nfirst/say and\nthe second\nline 4 empty\n````\n\nNote:\n- 您需要按`shift + 右键单击`来编辑`交互式告示牌`\n- 该命令作为`控制台中的玩家`执行。 （不作为控制台执行）",
+      "CommandInteractive@class-documentation": "该模块允许您在`告示牌`中编写命令。\n\n例子1\n```\n/say %player:name%\nline 2 empty\nline 3 empty\nline 4 empty\n```\n\n例子2\n```\nprefix/say the first\n/say the second\n/say %player:name%\n/say the last\n```\n\n例子3\n```\nprefix/say this is the\nfirst/say and\nthe second\nline 4 empty\n```\n\nNote:\n- 您需要按`shift + 右键单击`来编辑`交互式告示牌`\n- 该命令作为`控制台中的玩家`执行。 （不作为控制台执行）",
       "enable": false
     },
     "command_warmup": {
@@ -494,32 +494,32 @@
       "enable": false
     },
     "command_event": {
-      "CommandEvent@class-documentation": "该模块允许`服务器`在`事件`发生后执行命令。\n\n示例1:\n假设您想要发送公告并设置新手玩家的随机生成点。\n您可以在玩家首次加入事件中编写命令列表\n````\n`on_player_first_joined`:{\n  `命令列表`:[\n    \"sendbroadcast \u003clight_purple\u003e欢迎新玩家%player:name%加入我们！\",\n    `execute as ％player:name％ run rtp`，\n    `delay 10 spawnpoint %player:name%`\n  ]\n},\n````\n\nNote:\n- 您可以使用`占位符模块`提供的占位符。",
+      "CommandEvent@class-documentation": "该模块允许`服务器`在`事件`发生后执行命令。\n\n示例1:\n假设您想要发送公告并设置新手玩家的随机生成点。\n您可以在玩家首次加入事件中编写命令列表\n```\n`on_player_first_joined`:{\n  `command_list`:[\n    \"sendbroadcast \u003clight_purple\u003e欢迎新玩家%player:name%加入我们！\",\n    `execute as ％player:name％ run rtp`，\n    `delay 10 spawnpoint %player:name%`\n  ]\n},\n```\n\nNote:\n- 您可以使用`占位符模块`提供的占位符。",
       "enable": false,
       "event": {
         "on_player_death": {
           "command_list@skip-walk": "列表类型",
           "command_list": [
-            "sendmessage %player:name% 你就死了。"
+            "sendmessage %player:name% 你死了。"
           ]
         },
         "after_player_break_block": {
           "command_list@skip-walk": "列表类型",
           "command_list": [
             "sendmessage %player:name% 你刚刚打破了一个方块。",
-            "经验添加%player:name%%fuji:random 2 8%"
+            "experience add %player:name% %fuji:random 2 8%"
           ]
         },
         "after_player_place_block": {
           "command_list@skip-walk": "列表类型",
           "command_list": [
-            "sendmessage %player:name% 你刚刚放置了一个块。"
+            "sendmessage %player:name% 你刚刚放置了一个方块。"
           ]
         },
         "after_player_respawn": {
           "command_list@skip-walk": "列表类型",
           "command_list": [
-            "给％玩家:名字％minecraft:苹果8"
+            "give ％player:name％ minecraft:apple 8"
           ]
         },
         "after_player_change_world": {
@@ -549,7 +549,7 @@
       }
     },
     "world": {
-      "World@class-documentation": "该模块允许您创建特定`维度类型`的额外`维度`。\n\n命令:/世界\n\n例子1\n要创建另一个 the_nether 世界:`/world create my_nether minecraft:the_nether`\n  - 这将创建另一个名为`fuji:my_nether`的`维度`，其`维度类型`为`minecraft:the_nether`\n\n例子2\n删除额外维度:`/world delete fuji:my_nether`\n\n例子3\n使用随机种子重置额外维度:`/world reset fuji:my_nether`\n\n提示:\n- `/world tp` 命令使用 `rtp module` 定义的 `setup` 列表。\n- 如果你想自动运行`/world reset ...`命令，只需使用`命令定时器模块模块`\n\nNote:\n- 在原版minecraft中，1 个世界包含 3 个维度（minecraft:overworld》、《minecraft:the_nether》、《minecraft:the_end）\n  您可以在`world/level.dat`文件中查看`world`的`dimension`。\n- `dimension type` 用于创建 `dimension`，原版 Minecraft 中有 4 个 `dimension type`:`minecraft:overworld`、`minecraft:overworld_caves`、`minecraft:the_nether` 和 `minecraft:the_end`\n- 为了创建`维度类型`的额外维度，您需要至少存在该维度类型的一个维度。\n- fuji 不会将数据写入文件`world/level.dat`，而是动态加载游戏中的额外维度。\n- 文件`server.properties`用于额外维度的默认`世界属性`",
+      "World@class-documentation": "该模块允许您创建特定`维度类型`的额外`维度`。\n\n命令:/世界\n\n例子1\n要创建另一个 the_nether 世界:`/world create my_nether minecraft:the_nether`\n  - 这将创建另一个名为`fuji:my_nether`的`维度`，其`维度类型`为`minecraft:the_nether`\n\n例子2\n删除额外维度:`/world delete fuji:my_nether`\n\n例子3\n使用随机种子重置额外维度:`/world reset fuji:my_nether`\n\n提示:\n- `/world tp` 命令使用 `rtp module` 定义的 `setup` 列表。\n- 如果你想自动运行`/world reset ...`命令，只需使用`命令定时器模块模块`\n\nNote:\n- 在原版minecraft中，1 个世界包含 3 个维度（minecraft:overworld、minecraft:the_nether、minecraft:the_end）\n  您可以在`world/level.dat`文件中查看`world`的`dimension`。\n- `dimension type` 用于创建 `dimension`，原版 Minecraft 中有 4 个 `dimension type`:`minecraft:overworld`、`minecraft:overworld_caves`、`minecraft:the_nether` 和 `minecraft:the_end`\n- 为了创建`维度类型`的额外维度，您需要至少存在该维度类型的一个维度。\n- fuji 不会将数据写入文件`world/level.dat`，而是动态加载游戏中的额外维度。\n- 文件`server.properties`用于额外维度的默认`世界属性`",
       "enable": false,
       "blacklist": {
         "Blacklist@class-documentation": "`黑名单`中的维度不会被该模块操作。\n\n使用`黑名单`避免误操作。",
@@ -572,7 +572,7 @@
         "Dimension@class-documentation": "只允许采用以下维度。\n\nNote:\n  - 其他一些模组会添加额外的`维度`（例如模组`the-bumblezone-fabric`）。他们的维度传送门将以不同的方式工作，因此`传送预热模块`可能与这些模组不兼容。\n\n    在默认选项中，我们只允许在`vanilla miencraft`维度中进行传送预热。",
         "list@skip-walk": "设定类型",
         "list": [
-          "minecraft:主世界",
+          "minecraft:overworld",
           "minecraft:the_nether",
           "minecraft:the_end"
         ]
@@ -657,7 +657,7 @@
       "default_skin@field-documentation": "`默认皮肤`用于没有设置皮肤的玩家。",
       "default_skin@skip-walk": "莫江类型",
       "default_skin": {
-        "name": "纹理",
+        "name": "textures",
         "value": "eyJ0aW1lc3RhbXAiOjE1ODYzMjc4ODA1NjYsInByb2ZpbGVJZCI6ImI3MzY3YzA2MjYxYzRlYjBiN2Y3OGY3YzUxNzBiNzQ4IiwicHJvZmlsZU5hbWUiOiJFbXB0eUlyb255Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NWZmZjI1ZDY2NzIwNmYyZTQ2ZDQ0MmNmMzU4YjNmMWVjMzYxMz​​gzOTE3NTFiYTZlZGY5NjVmZmM4M2I4NjAzIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0\u003d",
         "signature": "PoUf4TsNx6SVHTWZJ6Iwk3acWyiDk84VeKBVcOeqimaSBAGYKfeuXRTFV8c9IBE9cjsRAVaTGC/mwRfHlcD/rmxeDDOkhsFVidr8UL+91afIO8d+EnyoBghmnbZonqpcjCv+nkxQ5SP93qTDelD3jd8xF1F AU97BBvrx0yK+QNn5rPg2RUGGoUZUg75KlEJds1dNftpHc8IyAHz/FQIywlkohu26ghOqFStjok4WPHD3ok0z7Kwcjk7u58PYf67TkEGnGbmxTUDlNbLmxUqjxCr4NshS+e3y3jRfJN0nP82 dbYh/NP2Fx8m7pSMsQtm/Ta2M​​N7JC0Pm2yvZB/APNoNHVSZZ2SOITbPF/yAkIdHrk+ieCKqDbeuc8TFs2n+6FktYdwPXcqrK266CzlSTPycVZQeyrgrOI+fqU1HwCz+MgdlcsAdAoyuFlFPaVqDesI 46YPsSJzA3C3CNhjvuebOn357U9Po82eSFAPYbtBPVNjiNgiqn5l+1x8ZVHImwpGv/toa5/fuyf MmlxijwG/C9gQ4mE+buutMn9nfE1y/AisU/2DWeFBESw3eRAICcmVVi875N8kT+Wja8WsbpDCw+ pV2wZC3x3nEdOceAdXtDEb0oy3bQPW3TSZ+Wnp68qwSxjI/aDosqVuyyqqlm+w/irUmNHGL+t7g/kD932g0Q\u003d"
       },
@@ -665,27 +665,27 @@
       "random_skins@skip-walk": "列表类型",
       "random_skins": [
         {
-          "name": "纹理",
+          "name": "textures",
           "value": "eyJ0aW1lc3RhbXAiOjE1ODYzMjc4ODA1NjYsInByb2ZpbGVJZCI6ImI3MzY3YzA2MjYxYzRlYjBiN2Y3OGY3YzUxNzBiNzQ4IiwicHJvZmlsZU5hbWUiOiJFbXB0eUlyb255Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NWZmZjI1ZDY2NzIwNmYyZTQ2ZDQ0MmNmMzU4YjNmMWVjMzYxMz​​gzOTE3NTFiYTZlZGY5NjVmZmM4M2I4NjAzIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0\u003d",
           "signature": "PoUf4TsNx6SVHTWZJ6Iwk3acWyiDk84VeKBVcOeqimaSBAGYKfeuXRTFV8c9IBE9cjsRAVaTGC/mwRfHlcD/rmxeDDOkhsFVidr8UL+91afIO8d+EnyoBghmnbZonqpcjCv+nkxQ5SP93qTDelD3jd8xF1F AU97BBvrx0yK+QNn5rPg2RUGGoUZUg75KlEJds1dNftpHc8IyAHz/FQIywlkohu26ghOqFStjok4WPHD3ok0z7Kwcjk7u58PYf67TkEGnGbmxTUDlNbLmxUqjxCr4NshS+e3y3jRfJN0nP82 dbYh/NP2Fx8m7pSMsQtm/Ta2M​​N7JC0Pm2yvZB/APNoNHVSZZ2SOITbPF/yAkIdHrk+ieCKqDbeuc8TFs2n+6FktYdwPXcqrK266CzlSTPycVZQeyrgrOI+fqU1HwCz+MgdlcsAdAoyuFlFPaVqDesI 46YPsSJzA3C3CNhjvuebOn357U9Po82eSFAPYbtBPVNjiNgiqn5l+1x8ZVHImwpGv/toa5/fuyf MmlxijwG/C9gQ4mE+buutMn9nfE1y/AisU/2DWeFBESw3eRAICcmVVi875N8kT+Wja8WsbpDCw+ pV2wZC3x3nEdOceAdXtDEb0oy3bQPW3TSZ+Wnp68qwSxjI/aDosqVuyyqqlm+w/irUmNHGL+t7g/kD932g0Q\u003d"
         },
         {
-          "name": "纹理",
+          "name": "textures",
           "value": "ewogICJ0aW1lc3RhbXAIDogMTYyMDIyMDc4MTQyNCwKICAicHJvZmlsZUlkIiA6ICJiYjdjY2E3MTA0MzQ0NDEyOGQzMDg5ZTEzYmRmYWI1OSISCiAgInByb2ZpbGVOYW1liiA6ICJsYXVyZW5jaW8zMD MiLAOGICJzaWduYXR1cmVSZXF1aXJlZCIGOiB0cnVLLAGICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJT iIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5ly3JhZnQubmV0L3RleHR1cmUv ZjVmMTcyMGM3ODBhNzk1OGI0MWYxNTNlNTA2OWRiNjg2MWJkMjgxYmU0MzJlN2JjNzk0MTE0YTdmN GVjNTJmZCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIia6ICJzbGltigogica gICB9CiAgICB9CiAgfQp9",
           "signature": "olnQih89nZxKFe0UzWiXU8+wlndGBClUqXxAabwEm6j15SZH9ue7Xd2OM2kRKBiHoqbT+2TSg4xG7cBeAeapVN4vpRP5NPujERl/JI41jYNhMb+DmskreS59fh0QfZPAxOpj/rmmAJVfNN1QblxRM3wlMG aEGS5TH9HfeehgLrBaaDM8/JAgnas4Yh6L0uRoNebjXHrhqgguVBMF3xsWpvpAPCzQCYX2vjCCF3WtOEy7EEUF4u5Lo4teQhr9yfnYGBc/ktE4I0MByqTaKrLqvF45n4jOShPP0RcmLh9JpOXyrScRuaUD hQ8bd8xhkWEb94HMzwznvDLNh1/nbNybCMb5GydYf51hJVfqjU5TMWID71F8FTTBJrCZDBRESFIP+QZ3czYP+urgzmfLgDmcoPIukMaHWLU6qFpTF0QazAgF4u5Fe4J6QEZSyZz0B2kqQG3vN1d XxLgHItjQbEeceChNYNjuZFOTleXzpYkg5/4Zqy6Oek3bMSCTYY7IPBV56WiO8eGw5JYMfyDeM3iyh4ZxLEC3HDRtOTBHo7WxWPR/AUOU9HP9CdmKQbGThGAUuqlqRJzbg5XNRvKIcnngI329VZV5RMA nt+G5Vfy6uqBagpMQZ3720PXPG6H5q4SBuXmHt1ccKgJvQv9lTh20EymuIALTnCodr8qDbnRfdrI\u003d"
         },
         {
-          "name": "纹理",
+          "name": "textures",
           "value": "ewogICJ0aW1lc3RhbXAiIDogMTYzODY4MjMwMjQ3MSwKICAicHJvZmlsZUlkIiA6ICI0ZjU2ZTg2ODk2OGU0ZWEwYmNjM2M2NzRlNzQ3ODdjOCisCiAgInByb2ZpbGVOYW1LIIA6ICJDVUNGTDE1Iiw KICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE0 YjRLODI2OTJiOWRjYmY2YzEyOTJkNjJiNzMxN2MxMjRjNGMzOTQ2Y2FiMjFly2E4NDJinNDJlNzBmMGMwMjiIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCigOiAic2xpbSIKICAgICAgfQog ICAgfQogIH0KfQ\u003d\u003d",
           "signature": "renIrkVFQUor3+5AedYocGtUnUpdk9/i5ANWFGCBTSVZjeKQ/t5xDEe9kqwsWawR/55N2+1Db2c7lIpHpJ4cGqtG7BzTm+TZNUgSOu0rG27DwxheiuGbYSMm/lQSiNi7FvRlhLXuxsYZ0nHhXKoe G4xW5PXaE/zjXeXR1hffnfR/ROanmK/m2nIbkfPo59wjc+ZTF3nxhX+tGay+7dy/Y6xqhyZ4ZnM1a9+z8hC8ERgXzUUczfhRaDPQcv9dEdpyQhlfJyEV6r6NBSpBVVNaZ2bGs+VyxrRVtr/ nXigps1KtFXH3j+gBiNYJWu7LpDS+1DTezlP9qkbDUPSKuO1O913GDRdJxdcVn7HGYD3W6yGB0r6sDBvb7RYESMzafRIFbBjhJrJFi3/aQjxTuFSc66bUkDqNBGYQcXyUXP1wEuB22mwQABv2OZ iFdXMMRDniSZvPsxoriDdAS+umHcrAgTApu13xLyJJa8tFBD9rpGxDDoUbnNJdzZSpjrgfu38Kgpa3pW45HY21eSOubQNdz7qBTBmQwVViuVoAqH9mM/HqeIrGzwdRJaOH3GsZRofr4zh9HVc+5o0 2W72d39BskA56ae8zjGza9sF1jhkgiaW1NH/zuu7LnfujjvvMcczrddv8P1r7yqsIwUrP0ObB+ ylsCsrb6mAV5uqXuklS7e4\u003d"
         },
         {
-          "name": "纹理",
+          "name": "textures",
           "value": "ewogICJ0aW1lc3RhbXAIDogMTY0Nzg5MjUwMzUyMywKICAicHJvZmlsZUlkIiA6ICIxN2Q0ODA1ZDRmMTA0YTA5OWRiYzJmNzYzMDNjYmRkZiIsCiAgInByb2ZpbGVOYW1LIIA6ICJnaWZ0bWV0b2 5uZXMiLAOGICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAi U0tJTIGOiB7CAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5ly3JhZnQubmV0L3RleHR 1cmUvNmQ4MDU0OWEYNTJjYzI4ODJhNDUxMDc4NTUxMTNhMTg0NzJlNmI1YTVjNjE2YjI4NTc2Yj k4MjVjNDUzZGMzZSIsCiAgICAgICJtZXRhZGF0YSIIGOiB7CiAgICAgICAgIm1vZGVsIia6ICJzb GltIgogICAgICB9CiAgICB9CiAgfQp9",
           "signature": "ltrvg/oteephxnjksqffrdfbduwuhog1p4l2piit1e7kf0uv/5bjgzfqut+mxrrmjtgqvojczzht+vfht9ul1kkmgbbwmg7rpo1kkkmmai+dpfhhhthht+vfht9ul1 6H90IT2VRK43/IBMZDSYTNMIH92WLB93BVENYX00YRCJY/M48TYECIBH6FTX6VGQK6VGQK6UGOGENVQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWQWX2Z4PI0XU0XU0XU0XU0XU0XU0XU0XUN6I9GCAYPRWSG6YPRWSG6Y7CVSSSTSSTSSSSSTSS 349TYM49TYM49TFENFENFENFENFENENFNER MP/8SFUBQXKAZYPATK5DMBOHZAO9WROX9NI9SADZPCGF3XACHXACHXZJRR2QK6Y0ASUKUALXMPLDWFGXNVK+ VS/FUP3MPHQJJKRTMQWOFDFJ6YXNZKSUI+QWEICRC3YSOFL6PHMN5N2MRV6616L6DTSSH6Y7VDSSH6Y7VDSSH6TSH6TSH6TSH6TSH6S6USFWLFWLFUWC0GDAPRU0CSX96AFBEBBEBBEBBEBBEBBEBBEBBEBBBEN1BBSNYBBESNYBYBERXBYBENGIJNYBIJNIJBIJNUDBIJNUDBIJWABIJNUDBIJWABIJNUDBIJWABIJNUDBIJYBIJNUDBIJIJNUDBIj G0L8JZPNY7SGE6YBWHUXPMANIIILQVNHO2NDSGSNHVLLYHZH0JUMS5AP4U​​+9FAEYYR0OPKQGZ7L6AQEV4ME9ME9ME96RRGQZMEKXJPJAS \u003d"
         },
         {
-          "name": "纹理",
+          "name": "textures",
           "value": "eyJ0aW1lc3RhbXAiOjE1ODc4MDcxMTkyNzEsInByb2ZpbGVJZCI6IjIzZjFhNTlmNDY5YjQzZGRiZGI1MzdiZmVjMTA0NzFmIiwicHJvZmlsZU5hbWUIOiIyODA3Iiwic2lnbmF0dXJlumV xdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iMjI4MTk0OWZlZDc2M2Q3OWYwODZiNGU4MjE0ZGVj NTdiZDM4NzgzODhkOTJmYWQ4NmRjMzQxNzE2MWNkYjJkIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0\u003d",
           "signature": "N/b/lSK6Y3Wqm4lTj47YHbec9yVAj7XmDjfWhVAa033UNA30U8o+2pTY0aVDAzFut624iC3xjqMzBlXt7SczsT0w8EV+MnW51V6aPlanj5SQ6zVwB20TdhhAzBNvIQbvo4x4BL99ZpyBJMBRc CVEehjaD3rgshBxH6t2z7WzzYM1cij/5egedjhm8ek8DMdYYakN6DWIOWDv05VQSiWRMhitSI2sqJMTYKaJcLph7/56Ke5zRNtA2mwEcdB+GnDPkeEINzx3A0WG/vOS3iYL8L4T5Dv1GzBlq9s10R1 K4Ks5TQLhVJ4Rp2S4COLvvWsgREHQVf6NEIOG2ww4wqTi/xmHni2d6TM9K+vtLSBE7umEvLeOzp8oqbQvtD1ipa0iatR8lEXU1bcGITtwZi+i+zLeOIfx2592XevcOGwTuvhBBM53rN5suLnpcGFIT5 TuOQrFinT1+vXoE2D/UkDll8nvtGzJyqFgSSFDrvf0e6ZkbFliIQRoJGkfhnDLON2aEycOe9EcD+NiLDXQc9++j+3Kl5QFyze3xd21+ConIZRGDXKqvoEhfp1ovR7ND76IVOAoGMcDT4N+n+NWdXIilip ux3gQ5UZkALw1ocFzhEZY9pCYw9e7XGQRh27N/RYns+sSI1qXbtBbl0FCl7X5efvsJLWId0JuEag5f5RAYYYo\u003d"
         }
@@ -831,7 +831,7 @@
         "enable": true
       },
       "for_each": {
-        "ForEach@class-documentation": "该模块提供`/foreach`命令。\n\n如果命令仅针对`单个玩家`，则可以使用`foreach`将其应用于`所有玩家`\n\n示例 1:`/foreach say hello %player:name%`\n\nNote:\n- 如果你在`scheduler module`中使用`foreach`，那么你应该`escape`（用`双引号`写`%fuji:escape player:name%`而不是`%player:name%`）`placeholder` 。\n    这是因为定时器模块模块会尝试解析占位符，而你需要对占位符进行转义，以便 foreach commnad 可以解析占位符。\n    以下是定时器模块命令列表中关于`escape``foreach 命令`的示例:`foreach give %fuji:escape player:name% minecraft:diamond 16`",
+        "ForEach@class-documentation": "该模块提供`/foreach`命令。\n\n如果命令仅针对`单个玩家`，则可以使用`foreach`将其应用于`所有玩家`\n\n示例 1:`/foreach say hello %player:name%`\n\nNote:\n- 如果你在`scheduler module`中使用`foreach`，那么你应该`escape`（用`双引号`写`%fuji:escape player:name%`而不是`%player:name%`）`placeholder` 。\n    这是因为定时器模块模块会尝试解析占位符，而你需要对占位符进行转义，以便 foreach commnad 可以解析占位符。\n    以下是定时器模块命令列表中关于`escape`用于`foreach 命令`的示例:`foreach give %fuji:escape player:name% minecraft:diamond 16`",
         "enable": true
       },
       "chain": {
