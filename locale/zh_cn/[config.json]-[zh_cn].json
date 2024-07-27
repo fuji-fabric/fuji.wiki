@@ -1,10 +1,10 @@
 {
-  "ConfigModel@class-documentation": "**提示: 该文档由机器翻译提供，经由人工润色。若文档中有任何错误，或文档过期，请参阅最新的英文版文档。**\n\n\n\n\n欢迎来到 fuji-fabric 的官方文档。\n\n提示:\n- 浏览器左侧的`引号栏`\u003d结构嵌套级别。您可以看到您处于哪个级别。\n- 您可以按键盘上的`CTRL + F`键，然后搜索您想知道的任何`配置键`。\n- 如果有任何不清楚的地方，请在 github 中创建issue。\n\nNote:\n- 大多数配置文件使用`.json`文件格式，因此您可能需要使用更好的`文本编辑器`来高亮显示该文件。\n  一个很好的 json 编辑器是`Visual Studio Code`:[Visual Studio Code - Web 在线编辑器](https://vscode.dev/)",
+  "ConfigModel@class-documentation": "**提示: 该文档由机器翻译提供，经由人工润色。若文档中有任何错误，或文档过期，请参阅最新的英文版文档。**\n\n\n\n\n欢迎来到 fuji-fabric 的官方文档。\n\n提示:\n- 浏览器左侧的`引号栏`\u003d结构嵌套级别。您可以看到您处于哪个级别。\n- 您可以按键盘上的`CTRL + F`键，然后搜索您想知道的任何`配置键`。\n- 如果有任何不清楚的地方，请在 github 中创建issue。\n\n说明:\n- 大多数配置文件使用`.json`文件格式，因此您可能需要使用更好的`文本编辑器`来高亮显示该文件。\n  一个很好的 json 编辑器是`Visual Studio Code`:[Visual Studio Code - Web 在线编辑器](https://vscode.dev/)",
   "common": {
     "Common@class-documentation": "该模组的通用选项，将影响`所有模块`。",
     "quartz": {
       "Quartz@class-documentation": "Fuji使用`quartz`库作为定时器模块，所有定时器都由quartz管理。\n\nQuartz 库使用一种称为`cron 语言`的语言来定义何时触发作业。\n请参阅:[cron 语言生成器](https://www.freeformatter.com/cron-expression-generator-quartz.html)",
-      "logger_level@field-documentation": "Quartz日志等级。\n\n日志级别: OFF \u003e FATAL \u003e ERROR \u003e WARN \u003e INFO \u003e DEBUG \u003e TRACE \u003e ALL\n- 设置为`OFF`以禁止来自fuji的所有消息。\n- 设置为`ALL`以显示来自fuji的所有消息。\n\nNote:\n- 建议至少设置`WARN`，以避免`控制台垃圾信息`",
+      "logger_level@field-documentation": "Quartz日志等级。\n\n日志级别: OFF \u003e FATAL \u003e ERROR \u003e WARN \u003e INFO \u003e DEBUG \u003e TRACE \u003e ALL\n- 设置为`OFF`以禁止来自fuji的所有消息。\n- 设置为`ALL`以显示来自fuji的所有消息。\n\n说明:\n- 建议至少设置`WARN`，以避免`控制台垃圾信息`",
       "logger_level": "WARN"
     },
     "backup": {
@@ -25,7 +25,7 @@
   "modules": {
     "Modules@class-documentation": "模块是指提供某种用途的独立单元。\n\n所有模块都可以独立工作，您可以根据需要启用或禁用`任何模块`。\n\n一些模块可以协同工作以实现更多目的。\n例如`placeholder module` 可以提供一些占位符供 `chat module`、`motd module` 等模块使用。\n\n问:我如何知道哪个是`模块`？\n答:所有模块都有一个名为`enable`的选项，或者您可以在字段中看到`module`标签。",
     "config": {
-      "Config@class-documentation": "该模块提供了`/fuji reload`命令，以便您可以在游戏中重新加载模块。\n\nNote:\n- 在`启用`或`禁用`任何`模块`后，必须`重新启动`服务器。\n  命令`/fuji reload`仅适用于`模块选项`。",
+      "Config@class-documentation": "该模块提供了`/fuji reload`命令，以便您可以在游戏中重新加载模块。\n\n说明:\n- 在`启用`或`禁用`任何`模块`后，必须`重新启动`服务器。\n  命令`/fuji reload`仅适用于`模块选项`。",
       "enable": false
     },
     "language": {
@@ -125,7 +125,7 @@
         ]
       },
       "sort": {
-        "Sort@class-documentation": "如果启用此模块，`Tab列表`中的`玩家姓名`将按`权重`排序。\n\n您可以使用`/lp group default meta set fuji.tab_list.sort.weight 1`为组设置排序`权重`，将权重设置为1。\n您可以使用`/lp user Steve meta set fuji.tab_list.sort.weight 2`为玩家设置排序`权重`\n\n默认权重为0，权重范围为[0, 675]，即最多可以设置676个排序组。\n\n问题:\n- `Tab列表`排序方法由客户端决定。因此，解决方法是将虚拟播放器条目发送到客户端，并隐藏客户端Tab列表中的真实条目。\n  在这种情况下，客户端会发现，所有的`命令目标选择器`都会显示虚拟条目。\n  您可以在客户端的`玩家报告`用户界面中看到虚拟条目。\n- 为玩家设置新的`权重`后，`Tab列表`将临时复制该条目。 （重新连接服务器即可解决）\n\nNote:\n- 虚拟条目只是`Tab列表`中列出的条目，当客户端询问服务器Tab列表时，服务器会使用虚拟条目列表。\n  服务器端没有真正的玩家实体，因此没有额外的性能问题。",
+        "Sort@class-documentation": "如果启用此模块，`Tab列表`中的`玩家姓名`将按`权重`排序。\n\n您可以使用`/lp group default meta set fuji.tab_list.sort.weight 1`为组设置排序`权重`，将权重设置为1。\n您可以使用`/lp user Steve meta set fuji.tab_list.sort.weight 2`为玩家设置排序`权重`\n\n默认权重为0，权重范围为[0, 675]，即最多可以设置676个排序组。\n\n问题:\n- `Tab列表`排序方法由客户端决定。因此，解决方法是将虚拟播放器条目发送到客户端，并隐藏客户端Tab列表中的真实条目。\n  在这种情况下，客户端会发现，所有的`命令目标选择器`都会显示虚拟条目。\n  您可以在客户端的`玩家报告`用户界面中看到虚拟条目。\n- 为玩家设置新的`权重`后，`Tab列表`将临时复制该条目。 （重新连接服务器即可解决）\n\n说明:\n- 虚拟条目只是`Tab列表`中列出的条目，当客户端询问服务器Tab列表时，服务器会使用虚拟条目列表。\n  服务器端没有真正的玩家实体，因此没有额外的性能问题。",
         "enable": false,
         "sync_cron": "* * * ？ **"
       },
@@ -158,7 +158,7 @@
       "enable": false
     },
     "afk": {
-      "Afk@class-documentation": "该模块提供afk检测。\n\n如果玩家空闲足够长的时间，他就会被标记为afk状态。\nafk 玩家将显示在`Tab列表`中。\n\n玩家可以手动向 afk 使用指令`/afk`命令。\n\nNote:\n- `afk 玩家`没有保护",
+      "Afk@class-documentation": "该模块提供afk检测。\n\n如果玩家空闲足够长的时间，他就会被标记为afk状态。\nafk 玩家将显示在`Tab列表`中。\n\n玩家可以手动向 afk 使用指令`/afk`命令。\n\n说明:\n- `afk 玩家`没有保护",
       "enable": false,
       "format@field-documentation": "玩家afk时的tab名称格式",
       "format": "\u003cgray\u003e[AFK] %player:displayname_visual%",
@@ -171,7 +171,7 @@
       }
     },
     "rtp": {
-      "Rtp@class-documentation": "命令:/rtp\n\n特征:\n- 每个维度可配置。\n- 忽略流体块（水、熔岩......）。\n- 忽略动力雪\n\nNote:\n- 强烈建议预先生成世界块。在rtp过程中生成一个新的块大约需要2~10秒。\n  如果一个块是预生成的，那么它会很快。\n- 如果你在the_end中使用rtp，并且没有生成块，那么它会非常非常慢。\n  如果是这样，您可以将 the_end 的范围调整为一个较小的数字。",
+      "Rtp@class-documentation": "命令:/rtp\n\n特征:\n- 每个维度可配置。\n- 忽略流体块（水、熔岩......）。\n- 忽略动力雪\n\n说明:\n- 强烈建议预先生成世界块。在rtp过程中生成一个新的块大约需要2~10秒。\n  如果一个块是预生成的，那么它会很快。\n- 如果你在the_end中使用rtp，并且没有生成块，那么它会非常非常慢。\n  如果是这样，您可以将 the_end 的范围调整为一个较小的数字。",
       "enable": false,
       "setup": {
         "Setup@class-documentation": "每个维度的传送设置。不在列表中的维度将禁用 rtp。",
@@ -247,7 +247,7 @@
       }
     },
     "works": {
-      "Works@class-documentation": "该模块提供`/works`命令。\n\n`作品`是指由玩家制作的工程（建筑物、红石装置……）。\n\n`工作`类型:\n- `非生产工作`:该工程不生产任何资源（例如骨头、绳子、煤炭）。\n- `生产工作`:工程生产一些资源。\n     对于生产工作，fuji提供`生产样品`来计算`漏斗`和`矿车漏斗`\n\nNote:\n- 您可以使用`生产工作`提供的`生产计数器`对输出进行采样。\n- 该模块与`carpet-fabric`的`漏斗计数器`配合使用。您可以同时使用它们。\n- 该模块提供的漏斗计数器不会`销毁该物品`。",
+      "Works@class-documentation": "该模块提供`/works`命令。\n\n`作品`是指由玩家制作的工程（建筑物、红石装置……）。\n\n`工作`类型:\n- `非生产工作`:该工程不生产任何资源（例如骨头、绳子、煤炭）。\n- `生产工作`:工程生产一些资源。\n     对于生产工作，fuji提供`生产样品`来计算`漏斗`和`矿车漏斗`\n\n说明:\n- 您可以使用`生产工作`提供的`生产计数器`对输出进行采样。\n- 该模块与`carpet-fabric`的`漏斗计数器`配合使用。您可以同时使用它们。\n- 该模块提供的漏斗计数器不会`销毁该物品`。",
       "enable": false,
       "sample_time_ms@field-documentation": "对于一个生产作品，我们应该多长时间进行采样？",
       "sample_time_ms": 3600000,
@@ -307,7 +307,7 @@
       }
     },
     "system_message": {
-      "SystemMessage@class-documentation": "该模块允许您自定义 mojang 在 `./assets/minecraft/lang/en_us.json` 中定义的每个系统消息\n\nmojang 官方 en_us.json 文件可能如下所示: [minecraft 1.21 的 en_us.json](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json)\n\n系统消息包括:\n- 玩家加入和离开服务器消息\n- 玩家加入消息\n- 玩家死亡消息\n- 玩家命令反馈\n- 玩家白名单消息\n- ...（以及更多其他系统消息）\n\nNote:\n- `en_us.json` 中的一些消息仅在客户端使用，因此您可能对以 `multiplayer` 开头的键更感兴趣。",
+      "SystemMessage@class-documentation": "该模块允许您自定义 mojang 在 `./assets/minecraft/lang/en_us.json` 中定义的每个系统消息\n\nmojang 官方 en_us.json 文件可能如下所示: [minecraft 1.21 的 en_us.json](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json)\n\n系统消息包括:\n- 玩家加入和离开服务器消息\n- 玩家加入消息\n- 玩家死亡消息\n- 玩家命令反馈\n- 玩家白名单消息\n- ...（以及更多其他系统消息）\n\n说明:\n- `en_us.json` 中的一些消息仅在客户端使用，因此您可能对以 `multiplayer` 开头的键更感兴趣。",
       "enable": false,
       "key2value@field-documentation": "要修改的语言键。",
       "key2value@skip-walk": "地图类型",
@@ -368,11 +368,11 @@
       ]
     },
     "command_interactive": {
-      "CommandInteractive@class-documentation": "该模块允许您在`告示牌`中编写命令。\n\n例子1\n```\n/say %player:name%\nline 2 empty\nline 3 empty\nline 4 empty\n```\n\n例子2\n```\nprefix/say the first\n/say the second\n/say %player:name%\n/say the last\n```\n\n例子3\n```\nprefix/say this is the\nfirst/say and\nthe second\nline 4 empty\n```\n\nNote:\n- 您需要按`shift + 右键单击`来编辑`交互式告示牌`\n- 该命令作为`控制台中的玩家`执行。 （不作为控制台执行）",
+      "CommandInteractive@class-documentation": "该模块允许您在`告示牌`中编写命令。\n\n例子1\n```\n/say %player:name%\nline 2 empty\nline 3 empty\nline 4 empty\n```\n\n例子2\n```\nprefix/say the first\n/say the second\n/say %player:name%\n/say the last\n```\n\n例子3\n```\nprefix/say this is the\nfirst/say and\nthe second\nline 4 empty\n```\n\n说明:\n- 您需要按`shift + 右键单击`来编辑`交互式告示牌`\n- 该命令作为`控制台中的玩家`执行。 （不作为控制台执行）",
       "enable": false
     },
     "command_warmup": {
-      "CommandWarmup@class-documentation": "该模块为`命令使用`提供`预热`。\n\nNote:\n- `命令预热`在`命令使用`之前，而`命令冷却`在`命令使用`之后。",
+      "CommandWarmup@class-documentation": "该模块为`命令使用`提供`预热`。\n\n说明:\n- `命令预热`在`命令使用`之前，而`命令冷却`在`命令使用`之后。",
       "enable": false,
       "regex2ms@field-documentation": "请参阅`command_cooldown 模块`",
       "regex2ms@skip-walk": "地图类型",
@@ -383,7 +383,7 @@
     "command_cooldown": {
       "CommandCooldown@class-documentation": "该模块提供命令使用的冷却时间。\n\n用例:使用此模块可以避免一些成本高昂的命令。",
       "enable": false,
-      "regex2ms@field-documentation": "使用`正则表达式语言`定义使用指令的命令冷却时间。\n\nNote:\n- 对于每个玩家来说，每个命令都有其冷却时间。\n- 您可能想使用一些`正则表达式语言`编辑器。\n    请参阅正则表达式编辑器 https://regexr.com/\n    请参阅正则表达式编辑器 https://regex101.com/",
+      "regex2ms@field-documentation": "使用`正则表达式语言`定义使用指令的命令冷却时间。\n\n说明:\n- 对于每个玩家来说，每个命令都有其冷却时间。\n- 您可能想使用一些`正则表达式语言`编辑器。\n    请参阅正则表达式编辑器 https://regexr.com/\n    请参阅正则表达式编辑器 https://regex101.com/",
       "regex2ms@skip-walk": "地图类型",
       "regex2ms": {
         "download\\s*": 120000,
@@ -494,7 +494,7 @@
       "enable": false
     },
     "command_event": {
-      "CommandEvent@class-documentation": "该模块允许`服务器`在`事件`发生后执行命令。\n\n示例1:\n假设您想要发送公告并设置新手玩家的随机生成点。\n您可以在玩家首次加入事件中编写命令列表\n```\n`on_player_first_joined`:{\n  `command_list`:[\n    \"sendbroadcast \u003clight_purple\u003e欢迎新玩家%player:name%加入我们！\",\n    `execute as ％player:name％ run rtp`，\n    `delay 10 spawnpoint %player:name%`\n  ]\n},\n```\n\nNote:\n- 您可以使用`占位符模块`提供的占位符。",
+      "CommandEvent@class-documentation": "该模块允许`服务器`在`事件`发生后执行命令。\n\n示例1:\n假设您想要发送公告并设置新手玩家的随机生成点。\n您可以在玩家首次加入事件中编写命令列表\n```\n\"on_player_first_joined\":{\n  \"command_list\":[\n    \"sendbroadcast \u003clight_purple\u003e欢迎新玩家%player:name%加入我们！\",\n    \"execute as ％player:name％ run rtp\"，\n    \"delay 10 spawnpoint %player:name%\"\n  ]\n},\n```\n\n说明:\n- 您可以使用`占位符模块`提供的占位符。",
       "enable": false,
       "event": {
         "on_player_death": {
@@ -549,7 +549,7 @@
       }
     },
     "world": {
-      "World@class-documentation": "该模块允许您创建特定`维度类型`的额外`维度`。\n\n命令:/世界\n\n例子1\n要创建另一个 the_nether 世界:`/world create my_nether minecraft:the_nether`\n  - 这将创建另一个名为`fuji:my_nether`的`维度`，其`维度类型`为`minecraft:the_nether`\n\n例子2\n删除额外维度:`/world delete fuji:my_nether`\n\n例子3\n使用随机种子重置额外维度:`/world reset fuji:my_nether`\n\n提示:\n- `/world tp` 命令使用 `rtp module` 定义的 `setup` 列表。\n- 如果你想自动运行`/world reset ...`命令，只需使用`命令定时器模块模块`\n\nNote:\n- 在原版minecraft中，1 个世界包含 3 个维度（minecraft:overworld、minecraft:the_nether、minecraft:the_end）\n  您可以在`world/level.dat`文件中查看`world`的`dimension`。\n- `dimension type` 用于创建 `dimension`，原版 Minecraft 中有 4 个 `dimension type`:`minecraft:overworld`、`minecraft:overworld_caves`、`minecraft:the_nether` 和 `minecraft:the_end`\n- 为了创建`维度类型`的额外维度，您需要至少存在该维度类型的一个维度。\n- fuji 不会将数据写入文件`world/level.dat`，而是动态加载游戏中的额外维度。\n- 文件`server.properties`用于额外维度的默认`世界属性`",
+      "World@class-documentation": "该模块允许您创建特定`维度类型`的额外`维度`。\n\n命令:/世界\n\n例子1\n要创建另一个 the_nether 世界:`/world create my_nether minecraft:the_nether`\n  - 这将创建另一个名为`fuji:my_nether`的`维度`，其`维度类型`为`minecraft:the_nether`\n\n例子2\n删除额外维度:`/world delete fuji:my_nether`\n\n例子3\n使用随机种子重置额外维度:`/world reset fuji:my_nether`\n\n提示:\n- `/world tp` 命令使用 `rtp module` 定义的 `setup` 列表。\n- 如果你想自动运行`/world reset ...`命令，只需使用`命令定时器模块模块`\n\n说明:\n- 在原版minecraft中，1 个世界包含 3 个维度（minecraft:overworld、minecraft:the_nether、minecraft:the_end）\n  您可以在`world/level.dat`文件中查看`world`的`dimension`。\n- `dimension type` 用于创建 `dimension`，原版 Minecraft 中有 4 个 `dimension type`:`minecraft:overworld`、`minecraft:overworld_caves`、`minecraft:the_nether` 和 `minecraft:the_end`\n- 为了创建`维度类型`的额外维度，您需要至少存在该维度类型的一个维度。\n- fuji 不会将数据写入文件`world/level.dat`，而是动态加载游戏中的额外维度。\n- 文件`server.properties`用于额外维度的默认`世界属性`",
       "enable": false,
       "blacklist": {
         "Blacklist@class-documentation": "`黑名单`中的维度不会被该模块操作。\n\n使用`黑名单`避免误操作。",
@@ -569,7 +569,7 @@
       "interrupt_distance@field-documentation": "我们应该取消传送多远。",
       "interrupt_distance": 1,
       "dimension": {
-        "Dimension@class-documentation": "只允许采用以下维度。\n\nNote:\n  - 其他一些模组会添加额外的`维度`（例如模组`the-bumblezone-fabric`）。他们的维度传送门将以不同的方式工作，因此`传送预热模块`可能与这些模组不兼容。\n\n    在默认选项中，我们只允许在`vanilla miencraft`维度中进行传送预热。",
+        "Dimension@class-documentation": "只允许采用以下维度。\n\n说明:\n  - 其他一些模组会添加额外的`维度`（例如模组`the-bumblezone-fabric`）。他们的维度传送门将以不同的方式工作，因此`传送预热模块`可能与这些模组不兼容。\n\n    在默认选项中，我们只允许在`vanilla miencraft`维度中进行传送预热。",
         "list@skip-walk": "设定类型",
         "list": [
           "minecraft:overworld",
@@ -831,11 +831,11 @@
         "enable": true
       },
       "for_each": {
-        "ForEach@class-documentation": "该模块提供`/foreach`命令。\n\n如果命令仅针对`单个玩家`，则可以使用`foreach`将其应用于`所有玩家`\n\n示例 1:`/foreach say hello %player:name%`\n\nNote:\n- 如果你在`scheduler module`中使用`foreach`，那么你应该`escape`（用`双引号`写`%fuji:escape player:name%`而不是`%player:name%`）`placeholder` 。\n    这是因为定时器模块模块会尝试解析占位符，而你需要对占位符进行转义，以便 foreach commnad 可以解析占位符。\n    以下是定时器模块命令列表中关于`escape`用于`foreach 命令`的示例:`foreach give %fuji:escape player:name% minecraft:diamond 16`",
+        "ForEach@class-documentation": "该模块提供`/foreach`命令。\n\n如果命令仅针对`单个玩家`，则可以使用`foreach`将其应用于`所有玩家`\n\n示例 1:`/foreach say hello %player:name%`\n\n说明:\n- 如果你在`scheduler module`中使用`foreach`，那么你应该`escape`（用`双引号`写`%fuji:escape player:name%`而不是`%player:name%`）`placeholder` 。\n    这是因为定时器模块模块会尝试解析占位符，而你需要对占位符进行转义，以便 foreach commnad 可以解析占位符。\n    以下是定时器模块命令列表中关于`escape`用于`foreach 命令`的示例:`foreach give %fuji:escape player:name% minecraft:diamond 16`",
         "enable": true
       },
       "chain": {
-        "Chain@class-documentation": "链命令允许您运行另外 2 个命令，第一个是任意命令，第二个是链命令。\n\n示例1:\n该命令将被一一执行。\n`/chain say 1 chain say 2 chain say 3`\n\n示例2:\n如果前一个命令`失败`，该链将`断裂`。\n`/chain here is bad command chain say 2`\n\nNote:\n- 在原版minecraft中，命令的`返回值`为`失败`、`通过`和`成功`",
+        "Chain@class-documentation": "链命令允许您运行另外 2 个命令，第一个是任意命令，第二个是链命令。\n\n示例1:\n该命令将被一一执行。\n`/chain say 1 chain say 2 chain say 3`\n\n示例2:\n如果前一个命令`失败`，该链将`断裂`。\n`/chain here is bad command chain say 2`\n\n说明:\n- 在原版minecraft中，命令的`返回值`为`失败`、`通过`和`成功`",
         "enable": true
       },
       "delay": {
