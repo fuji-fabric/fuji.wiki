@@ -337,7 +337,7 @@
         "block.minecraft.cobblestone": 1200
       },
       "ignore": {
-        "Ignore@class-documentation": "Entities match the `ignore list` will not be `cleaned`.\n\nThe `cleaner` will always ignore the following types:\n- player\n- any block attached entity (e.g. leash_knot)\n- any vehicle entity (e.g. minecart, boat ...)\n\nNote:\n- The `item entity` \u003d item stack dropped in the ground\n- The `living entity` \u003d pig, sheep, zombie, villager ...\n\n",
+        "Ignore@class-documentation": "\nEntities match the `ignore list` will not be `cleaned`.\n\nThe `cleaner` will always ignore the following types:\n- player\n- any block attached entity (e.g. leash_knot)\n- any vehicle entity (e.g. minecart, boat ...)\n\nNote:\n- The `item entity` \u003d item stack dropped in the ground\n- The `living entity` \u003d pig, sheep, zombie, villager ...\n\n",
         "ignoreItemEntity": false,
         "ignoreLivingEntity": true,
         "ignoreNamedEntity": true,
