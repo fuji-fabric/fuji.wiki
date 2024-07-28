@@ -29,7 +29,7 @@
       "enable": false
     },
     "language": {
-      "Language@class-documentation": "This module provides multi-language support for your players.\n\nDifference:\n- Disable this module: all the players use the `default_language`\n- Enable this module: will try to respect the player\u0027s client-side language, if the server-side supports its language\n\nFeature:\n- Respect the player\u0027s client-side language-setting.\n- If the player\u0027s client-side language-setting is not supported, then use the default language.\n- Lazy-load support, which means if a language is not required, then it will not be loaded.\n- Dynamic-reload support, you need to enable `ConfigModule` to use reload command.\n\n",
+      "Language@class-documentation": "This module provides multi-language support for your players.\n\nDifference:\n- Disable this module: all the players use the `default_language`\n- Enable this module: will try to respect the player\u0027s client-side language, if the server-side supports its language\n\nFeature:\n- Respect the player\u0027s client-side language-setting.\n- If the player\u0027s client-side language-setting is not supported, then use the default language.\n- Lazy-load support, which means if a language is not required, then it will not be loaded.\n- Lazy-reload support, you need to enable `ConfigModule` to use reload command.\n\n",
       "enable": false
     },
     "chat": {
@@ -87,6 +87,9 @@
         "History@class-documentation": "New joined players can see the historical chat messages.\n",
         "buffer_size@field-documentation": "How many chat messages should we save, so that we can send for a new-joined player.",
         "buffer_size": 50
+      },
+      "spy": {
+        "output_unparsed_message_into_console": false
       }
     },
     "placeholder": {
@@ -318,6 +321,30 @@
         "multiplayer.disconnect.not_whitelisted": "\u003crainbow\u003ePlease apply a whitelist first!",
         "death.attack.explosion.player": "\u003crainbow\u003e%1$s booooooom because of %2$s",
         "commands.seed.success": "\u003crainbow\u003e Seeeeeeeeeeed: %s"
+      }
+    },
+    "cleaner": {
+      "Cleaner@class-documentation": "The cleaner to clean `item` and `entity` automatically.\n\nSince the vanilla minecraft also has a `cleaner` to remove the item stack in the ground, so it\u0027s recommended to only use this module to `clean` some `weak-loading entities`, like: the sand item stack ...\n\n",
+      "enable": false,
+      "cron@field-documentation": "The job used to trigger `/cleaner clean`.\n\n- The `cleaner clean` will only be triggered by the job.\n\n",
+      "cron": "0 * * ? * * *",
+      "key2age@field-documentation": "The `key` is `translatable key`, which you can query in [en_us.json language file in minecraft 1.21](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json).\n  - The translable key of `entity` starts with `entity.minecraft`\n  - The translable key of `item` starts with `item.minecraft` and `block.minecraft`\n\nThe `age` is the existence time of the `entity`, the unit of `age` is `game tick`, which means `20 age` \u003d `20 ticks` \u003d `1 second`\n\nExample 1: If you want to clean the `sand` item which exsits more than 60 seconds, you can write `\"block.minecraft.sand\": 1200`\n\nNote:\n- The `cleaner` will only `remove` the `entities` whose `translatable key` equals `key`, and `age` \u003e\u003d `the defined age`. (And the `entity` must not in the `ignore` list)\n- Hover your mosue on the `cleaner broadcast`, you can see waht is been removed.\n\n",
+      "key2age@skip-walk": "map type",
+      "key2age": {
+        "block.minecraft.sand": 1200,
+        "item.minecraft.ender_pearl": 1200,
+        "block.minecraft.white_carpet": 1200,
+        "block.minecraft.cobblestone": 1200
+      },
+      "ignore": {
+        "Ignore@class-documentation": "Entities match the `ignore list` will not be `cleaned`.\n\nThe `cleaner` will always ignore the following types:\n- player\n- any block attached entity (e.g. leash_knot)\n- any vehicle entity (e.g. minecart, boat ...)\n\nNote:\n- The `item entity` \u003d item stack dropped in the ground\n- The `living entity` \u003d pig, sheep, zombie, villager ...\n\n",
+        "ignoreItemEntity": false,
+        "ignoreLivingEntity": true,
+        "ignoreNamedEntity": true,
+        "ignoreEntityWithVehicle": true,
+        "ignoreEntityWithPassengers": true,
+        "ignoreGlowingEntity": true,
+        "ignoreLeashedEntity": true
       }
     },
     "command_scheduler": {

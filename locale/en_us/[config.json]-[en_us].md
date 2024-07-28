@@ -203,7 +203,7 @@
 >>> 
 >>> - Lazy-load support, which means if a language is not required, then it will not be loaded.
 >>> 
->>> - Dynamic-reload support, you need to enable `ConfigModule` to use reload command.
+>>> - Lazy-reload support, you need to enable `ConfigModule` to use reload command.
 >>>
 >>> </td></tr></table>
 >>> 
@@ -410,6 +410,14 @@
 >>>> ```
 >>>> 
 >>>> </td></tr></table>
+>>>> 
+>>> 
+>>>> **spy**
+>>>> 
+>>>> ```json
+>>>> "output_unparsed_message_into_console": false
+>>>> ```
+>>>> 
 >>>> 
 >>> 
 >> 
@@ -1187,6 +1195,134 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>> 
+>>> **cleaner**
+>>>  `module`
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> The cleaner to clean `item` and `entity` automatically.
+>>> 
+>>> 
+>>> 
+>>> Since the vanilla minecraft also has a `cleaner` to remove the item stack in the ground, so it's recommended to only use this module to `clean` some `weak-loading entities`, like: the sand item stack ...
+>>>
+>>> </td></tr></table>
+>>> 
+>>> ```json
+>>> "enable": false
+>>> ```
+>>> 
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> The job used to trigger `/cleaner clean`.
+>>> 
+>>> 
+>>> 
+>>> - The `cleaner clean` will only be triggered by the job.
+>>>
+>>> 
+>>> 
+>>> ```json
+>>> "cron": "0 * * ? * * *"
+>>> ```
+>>> 
+>>> </td></tr></table>
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> The `key` is `translatable key`, which you can query in [en_us.json language file in minecraft 1.21](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json).
+>>> 
+>>>   - The translable key of `entity` starts with `entity.minecraft`
+>>> 
+>>>   - The translable key of `item` starts with `item.minecraft` and `block.minecraft`
+>>> 
+>>> 
+>>> 
+>>> The `age` is the existence time of the `entity`, the unit of `age` is `game tick`, which means `20 age` = `20 ticks` = `1 second`
+>>> 
+>>> 
+>>> 
+>>> Example 1: If you want to clean the `sand` item which exsits more than 60 seconds, you can write `"block.minecraft.sand": 1200`
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - The `cleaner` will only `remove` the `entities` whose `translatable key` equals `key`, and `age` >= `the defined age`. (And the `entity` must not in the `ignore` list)
+>>> 
+>>> - Hover your mosue on the `cleaner broadcast`, you can see waht is been removed.
+>>>
+>>> 
+>>> 
+>>> ```json
+>>> "key2age": {"block.minecraft.sand":1200,"item.minecraft.ender_pearl":1200,"block.minecraft.white_carpet":1200,"block.minecraft.cobblestone":1200}
+>>> ```
+>>> 
+>>> </td></tr></table>
+>>>> **ignore**
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Entities match the `ignore list` will not be `cleaned`.
+>>>> 
+>>>> 
+>>>> 
+>>>> The `cleaner` will always ignore the following types:
+>>>> 
+>>>> - player
+>>>> 
+>>>> - any block attached entity (e.g. leash_knot)
+>>>> 
+>>>> - any vehicle entity (e.g. minecart, boat ...)
+>>>> 
+>>>> 
+>>>> 
+>>>> Note:
+>>>> 
+>>>> - The `item entity` = item stack dropped in the ground
+>>>> 
+>>>> - The `living entity` = pig, sheep, zombie, villager ...
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "ignoreItemEntity": false
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "ignoreLivingEntity": true
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "ignoreNamedEntity": true
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "ignoreEntityWithVehicle": true
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "ignoreEntityWithPassengers": true
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "ignoreGlowingEntity": true
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "ignoreLeashedEntity": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
 >> 
 >>> **command_scheduler**
 >>>  `module`
