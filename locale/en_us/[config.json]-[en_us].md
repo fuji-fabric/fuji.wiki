@@ -70,6 +70,7 @@
 >>> 
 >>> </td></tr></table>
 >>> 
+>>> 
 >> 
 >>> **backup**
 >>> 
@@ -91,6 +92,7 @@
 >>> 
 >>> </td></tr></table>
 >>> 
+>>> 
 >>> <table><tr><td>
 >>> 
 >>> The list of `path resolver` to skip in backup.
@@ -106,6 +108,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >>> 
 >> 
 >>> **language**
@@ -295,6 +298,7 @@
 >>> 
 >>> </td></tr></table>
 >>> 
+>>> 
 >>>> **rewrite**
 >>>> 
 >>>> <table><tr><td>
@@ -333,6 +337,7 @@
 >>>> 
 >>>> </td></tr></table>
 >>>> 
+>>>> 
 >>>> ```json
 >>>> "volume": 100.0
 >>>> ```
@@ -355,6 +360,7 @@
 >>>> 
 >>>> </td></tr></table>
 >>>> 
+>>>> 
 >>>> <table><tr><td>
 >>>> 
 >>>> The interval between each repeat.
@@ -366,6 +372,7 @@
 >>>> ```
 >>>> 
 >>>> </td></tr></table>
+>>>> 
 >>>> 
 >>> 
 >>>> **display**
@@ -390,6 +397,7 @@
 >>>> 
 >>>> </td></tr></table>
 >>>> 
+>>>> 
 >>> 
 >>>> **history**
 >>>> 
@@ -410,6 +418,7 @@
 >>>> ```
 >>>> 
 >>>> </td></tr></table>
+>>>> 
 >>>> 
 >>> 
 >>>> **spy**
@@ -515,6 +524,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >>> 
 >>>> **icon**
 >>>>  `module`
@@ -662,6 +672,7 @@
 >>> 
 >>> </td></tr></table>
 >>> 
+>>> 
 >> 
 >>> **back**
 >>>  `module`
@@ -688,6 +699,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >>> 
 >> 
 >>> **home**
@@ -768,6 +780,7 @@
 >>> 
 >>> </td></tr></table>
 >>> 
+>>> 
 >>>> **afk_checker**
 >>>> 
 >>>> <table><tr><td>
@@ -782,6 +795,7 @@
 >>>> 
 >>>> </td></tr></table>
 >>>> 
+>>>> 
 >>>> <table><tr><td>
 >>>> 
 >>>> Should we kick a player if he is afk ?
@@ -793,6 +807,7 @@
 >>>> ```
 >>>> 
 >>>> </td></tr></table>
+>>>> 
 >>>> 
 >>> 
 >> 
@@ -897,6 +912,7 @@
 >>> 
 >>> </td></tr></table>
 >>> 
+>>> 
 >>> <table><tr><td>
 >>> 
 >>> For a production-work, how large the radius should we considered as the work's production
@@ -909,6 +925,7 @@
 >>> 
 >>> </td></tr></table>
 >>> 
+>>> 
 >>> <table><tr><td>
 >>> 
 >>> For a production-work, we only display the topN output items
@@ -920,6 +937,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >>> 
 >> 
 >>> **deathlog**
@@ -1035,6 +1053,7 @@
 >>>>> ```
 >>>>> 
 >>>>> </td></tr></table>
+>>>>> 
 >>>>> 
 >>>> 
 >>> 
@@ -1195,6 +1214,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >> 
 >>> **cleaner**
 >>>  `module`
@@ -1230,21 +1250,22 @@
 >>> 
 >>> </td></tr></table>
 >>> 
+>>> 
 >>> <table><tr><td>
 >>> 
 >>> The `key` is `translatable key`, which you can query in [en_us.json language file in minecraft 1.21](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json).
 >>> 
->>>   - The translable key of `entity` starts with `entity.minecraft`
+>>>   - The translable key of `entity` starts with `entity.minecraft`.
 >>> 
->>>   - The translable key of `item` starts with `item.minecraft` and `block.minecraft`
->>> 
->>> 
->>> 
->>> The `age` is the existence time of the `entity`, the unit of `age` is `game tick`, which means `20 age` = `20 ticks` = `1 second`
+>>>   - The translable key of `item` starts with `item.minecraft` and `block.minecraft`.
 >>> 
 >>> 
 >>> 
->>> Example 1: If you want to clean the `sand` item which exsits more than 60 seconds, you can write `"block.minecraft.sand": 1200`
+>>> The `age` is the existence time of the `entity`, the unit of `age` is `game tick`, which means `20 age` = `20 ticks` = `1 second`.
+>>> 
+>>> 
+>>> 
+>>> Example 1: If you want to clean the `sand` item which exsits more than 60 seconds, you can write `"block.minecraft.sand": 1200`.
 >>> 
 >>> 
 >>> 
@@ -1261,11 +1282,10 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >>>> **ignore**
 >>>> 
 >>>> <table><tr><td>
->>>> 
->>>> 
 >>>> 
 >>>> Entities match the `ignore list` will not be `cleaned`.
 >>>> 
@@ -1560,6 +1580,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >> 
 >>> **command_cooldown**
 >>>  `module`
@@ -1602,6 +1623,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >> 
 >>> **command_toolbox**
 >>>  `module`
@@ -2246,6 +2268,7 @@
 >>> 
 >>> </td></tr></table>
 >>> 
+>>> 
 >>> <table><tr><td>
 >>> 
 >>> How far should we cancel the teleportation.
@@ -2257,6 +2280,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >>> 
 >>>> **dimension**
 >>>> 
@@ -2332,6 +2356,7 @@
 >>> 
 >>> </td></tr></table>
 >>> 
+>>> 
 >>> <table><tr><td>
 >>> 
 >>> Should we hide the chunk-position for a laggy-chunk?
@@ -2347,6 +2372,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >>> 
 >>> <table><tr><td>
 >>> 
@@ -2371,6 +2397,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >> 
 >>> **skin**
 >>>  `module`
@@ -2397,6 +2424,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >>> <table><tr><td>
 >>> 
 >>> Random skin for fake-player, if you enable the local skin for fake-player. See: FakePlayerManagerModule
@@ -2408,6 +2436,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >>> 
 >> 
 >>> **world_downloader**
@@ -2446,6 +2475,7 @@
 >>> 
 >>> </td></tr></table>
 >>> 
+>>> 
 >>> ```json
 >>> "port": 22222
 >>> ```
@@ -2463,6 +2493,7 @@
 >>> 
 >>> </td></tr></table>
 >>> 
+>>> 
 >>> <table><tr><td>
 >>> 
 >>> Max download request allowed in the memory at the same time.
@@ -2474,6 +2505,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >>> 
 >> 
 >>> **multi_obsidian_platform**
@@ -2519,6 +2551,7 @@
 >>> ```
 >>> 
 >>> </td></tr></table>
+>>> 
 >>> 
 >> 
 >>> **whitelist**
@@ -2958,6 +2991,7 @@
 >>>> 
 >>>> </td></tr></table>
 >>>> 
+>>>> 
 >>>> <table><tr><td>
 >>>> 
 >>>> How long should we renew when a player issue command `/player renew`
@@ -2982,6 +3016,7 @@
 >>>> 
 >>>> </td></tr></table>
 >>>> 
+>>>> 
 >>>> <table><tr><td>
 >>>> 
 >>>> The rule to transform the name of fake-player.
@@ -2997,6 +3032,7 @@
 >>>> ```
 >>>> 
 >>>> </td></tr></table>
+>>>> 
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -3015,6 +3051,7 @@
 >>>> ```
 >>>> 
 >>>> </td></tr></table>
+>>>> 
 >>>> 
 >>> 
 >>>> **better_info**

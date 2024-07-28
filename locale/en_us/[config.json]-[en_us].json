@@ -328,7 +328,7 @@
       "enable": false,
       "cron@field-documentation": "The job used to trigger `/cleaner clean`.\n\n- The `cleaner clean` will only be triggered by the job.\n\n",
       "cron": "0 * * ? * * *",
-      "key2age@field-documentation": "The `key` is `translatable key`, which you can query in [en_us.json language file in minecraft 1.21](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json).\n  - The translable key of `entity` starts with `entity.minecraft`\n  - The translable key of `item` starts with `item.minecraft` and `block.minecraft`\n\nThe `age` is the existence time of the `entity`, the unit of `age` is `game tick`, which means `20 age` \u003d `20 ticks` \u003d `1 second`\n\nExample 1: If you want to clean the `sand` item which exsits more than 60 seconds, you can write `\"block.minecraft.sand\": 1200`\n\nNote:\n- The `cleaner` will only `remove` the `entities` whose `translatable key` equals `key`, and `age` \u003e\u003d `the defined age`. (And the `entity` must not in the `ignore` list)\n- Hover your mosue on the `cleaner broadcast`, you can see waht is been removed.\n\n",
+      "key2age@field-documentation": "The `key` is `translatable key`, which you can query in [en_us.json language file in minecraft 1.21](https://github.com/sakurawald/fuji-fabric/blob/dev/.github/files/en_us.json).\n  - The translable key of `entity` starts with `entity.minecraft`.\n  - The translable key of `item` starts with `item.minecraft` and `block.minecraft`.\n\nThe `age` is the existence time of the `entity`, the unit of `age` is `game tick`, which means `20 age` \u003d `20 ticks` \u003d `1 second`.\n\nExample 1: If you want to clean the `sand` item which exsits more than 60 seconds, you can write `\"block.minecraft.sand\": 1200`.\n\nNote:\n- The `cleaner` will only `remove` the `entities` whose `translatable key` equals `key`, and `age` \u003e\u003d `the defined age`. (And the `entity` must not in the `ignore` list)\n- Hover your mosue on the `cleaner broadcast`, you can see waht is been removed.\n\n",
       "key2age@skip-walk": "map type",
       "key2age": {
         "block.minecraft.sand": 1200,
@@ -337,7 +337,7 @@
         "block.minecraft.cobblestone": 1200
       },
       "ignore": {
-        "Ignore@class-documentation": "\nEntities match the `ignore list` will not be `cleaned`.\n\nThe `cleaner` will always ignore the following types:\n- player\n- any block attached entity (e.g. leash_knot)\n- any vehicle entity (e.g. minecart, boat ...)\n\nNote:\n- The `item entity` \u003d item stack dropped in the ground\n- The `living entity` \u003d pig, sheep, zombie, villager ...\n\n",
+        "Ignore@class-documentation": "Entities match the `ignore list` will not be `cleaned`.\n\nThe `cleaner` will always ignore the following types:\n- player\n- any block attached entity (e.g. leash_knot)\n- any vehicle entity (e.g. minecart, boat ...)\n\nNote:\n- The `item entity` \u003d item stack dropped in the ground\n- The `living entity` \u003d pig, sheep, zombie, villager ...\n\n",
         "ignoreItemEntity": false,
         "ignoreLivingEntity": true,
         "ignoreNamedEntity": true,
