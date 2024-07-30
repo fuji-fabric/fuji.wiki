@@ -338,10 +338,15 @@
       },
       "ignore": {
         "Ignore@class-documentation": "Entities match the `ignore list` will not be `cleaned`.\n\nThe `cleaner` will always ignore the following types:\n- player\n- any block attached entity (e.g. leash_knot)\n- any vehicle entity (e.g. minecart, boat ...)\n\nNote:\n- The `item entity` \u003d item stack dropped in the ground\n- The `living entity` \u003d pig, sheep, zombie, villager ...\n\n",
+        "ignoreItemEntity@field-documentation": "Should we ignore all `item entity`.",
         "ignoreItemEntity": false,
+        "ignoreLivingEntity@field-documentation": "Should we ignore all `living entity`.\nIf you want the `cleaner` to remove `monster` or `animals`, you should enable this option.\n",
         "ignoreLivingEntity": true,
+        "ignoreNamedEntity@field-documentation": "Should we ignore named entity. (With name tag, or name changed by anvil.)\n",
         "ignoreNamedEntity": true,
+        "ignoreEntityWithVehicle@field-documentation": "Like entity riding in some other entity, e.g. minecraft, pig or spider",
         "ignoreEntityWithVehicle": true,
+        "ignoreEntityWithPassengers@field-documentation": "Contrary to above.",
         "ignoreEntityWithPassengers": true,
         "ignoreGlowingEntity": true,
         "ignoreLeashedEntity": true
@@ -521,7 +526,7 @@
       "enable": false
     },
     "command_event": {
-      "CommandEvent@class-documentation": "This module allows the `server` to execute commands after an `event` occurs.\n\nExample 1:\nLet\u0027s say you want to send broadcast and set random spawnpoint of a newbie player.\nYou can write the command list in player first join event\n```\n\"on_player_first_joined\": {\n  \"command_list\": [\n    \"sendbroadcast \u003clight_purple\u003eWelcome new player %player:name% to join us!\",\n    \"execute as %player:name% run rtp\",\n    \"delay 10 spawnpoint %player:name%\"\n  ]\n},\n```\n\nNote:\n- You can use placeholders provided by `placeholder module`.\n\n",
+      "CommandEvent@class-documentation": "This module allows the `server` to execute commands after an `event` occurs.\n\nExample 1:\nLet\u0027s say you want to send broadcast and set random spawnpoint of a newbie player.\nYou can write the command list in player first join event\n```\n\"on_player_first_joined\": {\n  \"command_list\": [\n    \"sendbroadcast \u003clight_purple\u003eWelcome new player %player:name% to join us!\",\n    \"execute as %player:name% run rtp\",\n    \"delay 10 spawnpoint %player:name%\"\n  ]\n},\n```\n\nExample 2:\nYou want to give a `kit` to a newbie player.\n```\n\"on_player_first_joined\": {\n  \"command_list\": [\n    \"kit give %player:name% \u003ckit-name\u003e\"\n  ]\n},\n```\n\nNote:\n- You can use placeholders provided by `placeholder module`.\n\n",
       "enable": false,
       "event": {
         "on_player_death": {
@@ -576,7 +581,7 @@
       }
     },
     "world": {
-      "World@class-documentation": "This module allows you to create extra `dimension` of a specific `dimension type`.\n\nCommand: /world\n\nExample 1\nTo create another the_nether world: `/world create my_nether minecraft:the_nether`\n  - This will create anohter `dimension` named `fuji:my_nether`, whose `dimension type` is `minecraft:the_nether`\n\nExample 2\nDelete the extra dimension: `/world delete fuji:my_nether`\n\nExample 3\nReset the extra dimension with random seed: `/world reset fuji:my_nether`\n\nTips:\n- The `/world tp` command use the `setup` list defined by `rtp module`.\n- If you want to run `/world reset ...` command automatically, just use `command scheduler module`\n\nNote:\n- In vanilla minecraft, 1 world contains 3 dimensions (minecraft:overworld, minecraft:the_nether, minecraft:the_end)\n  You can see the `dimension` of a `world` in `world/level.dat` file.\n- `dimension type` is used to create `dimension`, there are 4 `dimension type` in vanilla minecraft: `minecraft:overworld`, `minecraft:overworld_caves`, `minecraft:the_nether` and `minecraft:the_end`\n- In order to create extra dimensions of a `dimension type`, you need to at least exist one dimension of that dimension type.\n- Instead of writing data into the file `world/level.dat`, fuji will load the extra dimensions in game dynamically.\n- The file `server.properties` is used for the default `world properties` of extra dimensions\n\n",
+      "World@class-documentation": "This module allows you to create extra `dimension` of a specific `dimension type`.\n\nCommand: /world\n\nExample 1\nTo create another the_nether world: `/world create my_nether minecraft:the_nether`\n  - This will create anohter `dimension` named `fuji:my_nether`, whose `dimension type` is `minecraft:the_nether`\n\nExample 2\nDelete the extra dimension: `/world delete fuji:my_nether`\n\nExample 3\nReset the extra dimension with random seed: `/world reset fuji:my_nether`\n\nTips:\n- The `/world tp` command use the `setup` list defined by `rtp module`.\n- If you want to run `/world reset ...` command automatically, just use `command scheduler module`\n\nNote:\n- What is the difference between `world`, `dimension` and `dimension type` ?\n  Well, in the early stage of minecraft, it only support single-dimension, which means `1 world` only contains `1 dimension`.\n  And now, `1 world` can support `multi dimension`. Sometimes, you will see `world` and `dimension` means the same thing.\n  But clearer, we say: 1 `world` can contains 1 or more `dimension`, and each `dimension` has its `dimension type`.\n\n  Usually, you can say a mod adds `extra dimension type` and `create extra dimension with that dimension type`  instead of `extra world`\n  See also: https://minecraft.wiki/w/Dimension_definition\n  See also: https://minecraft.wiki/w/Dimension_type\n\n- In vanilla minecraft, 1 world contains 3 dimensions (minecraft:overworld, minecraft:the_nether, minecraft:the_end)\n  You can see the `dimension` of a `world` in `world/level.dat` file.\n- `dimension type` is used to create `dimension`, there are 4 `dimension type` in vanilla minecraft: `minecraft:overworld`, `minecraft:overworld_caves`, `minecraft:the_nether` and `minecraft:the_end`\n- In order to create extra dimensions of a `dimension type`, you need to at least exist one dimension of that dimension type.\n- Instead of writing data into the file `world/level.dat`, fuji will load the extra dimensions in game dynamically.\n- The file `server.properties` is used for the default `world properties` of extra dimensions\n\n",
       "enable": false,
       "blacklist": {
         "Blacklist@class-documentation": "The dimensions in the `blacklist` will not be operated by this module.\n\nUse `blacklist` to avoid mis-operation.\n",
@@ -729,12 +734,6 @@
       "context_cache_size@field-documentation": "Max download request allowed in the memory at the same time.",
       "context_cache_size": 5
     },
-    "multi_obsidian_platform": {
-      "MultiObsidianPlatform@class-documentation": "In vanilla minecraft, each `ender-portal` links to `the only one obsidian platform`.\nThis module makes each `ender-portal` links to its own `obsidian platform`.\n\nmakes every EnderPortal generate its own Obsidian Platform (Up to 128 in survival-mode.\nYou can even use creative-mode to build more Ender Portal and more ObsidianPlatform.\n\nPlease note that: all the obsidian-platform are vanilla-respect, which means they have the same chunk-layout and the same behaviour as vanilla obsidian-platform which locates in (100,50,0))\n\nUse-case: you want more `obsidian platform` for your redstone-struture.\n",
-      "enable": false,
-      "factor@field-documentation": "The coordination-convertion factor between overworld and the_end.\nIn vanilla minecraft, the factor between overworld and the_nether is 8.",
-      "factor": 4.0
-    },
     "whitelist": {
       "Whitelist@class-documentation": "for `offline-mode` whitelist, this makes whitelist `only` compare the username and `ignore` UUID!\n",
       "enable": false
@@ -823,33 +822,6 @@
       "Kit@class-documentation": "\nCommand: /kit\n\n",
       "enable": false
     },
-    "carpet": {
-      "Carpet@class-documentation": "This module provides some purpose about `carpet-fabric` mod.\n",
-      "enable": false,
-      "fake_player_manager": {
-        "FakePlayerManager@class-documentation": "Enable this module requires `carpet-fabric` mod installed.\n\nThis module provides some management for `fake-player`.\n\nCommand:\n- /player who -\u003e query the owner of the fake-player.\n- /player renew -\u003e renew all of your fake-players.\n",
-        "enable": true,
-        "caps_limit_rule@field-documentation": "How many fake-player can each player spawn (in different time)?\n\nThe tuple means (day_of_week, minutes_of_the_day, max_fake_player_per_player).\nThe range of day_of_week is [1,7].\nThe range of minutes_of_the_day is [0, 1440].\n\nFor example: (1, 0, 2) means if the days_of_week \u003e\u003d 1, and minutes_of_the_day \u003e\u003d 0, then the max_fake_player_per_player now is 2.\n\nBesides, you can add multi rules, the rules are checked from up to down.\nThe first rule that matches current time will be used to decide the max_fake_player_per_player.\n\nYou can issue `/player who` to see the owner of the fake-player.\nOnly the owner can operates the fake-player. (Op can bypass this limit)\n\n",
-        "caps_limit_rule@skip-walk": "list type",
-        "caps_limit_rule": [
-          [
-            1,
-            0,
-            2
-          ]
-        ],
-        "renew_duration_ms@field-documentation": "How long should we renew when a player issue command `/player renew`\n\nThe command `/player renew` allows the player to manually renew all of his `fake-player`.\n\nIf a fake-player don\u0027t gets renew, then it will expired and get killed.\n\nUse-case: to avoid some long-term alive fake-player.\n",
-        "renew_duration_ms": 43200000,
-        "transform_name@field-documentation": "The rule to transform the name of fake-player.\n\nUse-case: add prefix or suffix for fake-player.\n",
-        "transform_name": "_fake_%name%",
-        "use_local_random_skins_for_fake_player@field-documentation": "Should we use local skin for fake-player?\n\nEnable this can prevent fetching skins from mojang official server each time the fake-player is spawned.\nThis is mainly used in some network siatuation if your network to mojang official server is bad.\n",
-        "use_local_random_skins_for_fake_player": true
-      },
-      "better_info": {
-        "BetterInfo@class-documentation": "- Add `nbt query` for `/info block` command.\n- Add the command `/info entity`.\n",
-        "enable": true
-      }
-    },
     "command_meta": {
       "CommandMeta@class-documentation": "This module provides commands to run commands to run commands to run commands...\n\n",
       "enable": false,
@@ -873,6 +845,42 @@
         "Shell@class-documentation": "This module provides `/shell` command, which executes `command line` in your `host shell`.\n\nThis module is a powerful and **`dangerous`** module, **not recommended to enable it**.\n\nExmaple 1: `/shell touch %player:name%.dangerous` (Create a file using placeholder)\n\nExmaple 2: `/shell emacs` (Execute a program in the host os)\n\nExample 3: `/shell ...` (Possible to download a virus from Internet and execute it!)\n\n",
         "enable_warning": "ENABLE THIS MODULE IS POTENTIAL TO HARM YOUR COMPUTER! YOU NEED TO CHANGE THIS FIELD INTO `CONFIRM` TO ENABLE THIS MODULE",
         "enable": false
+      }
+    },
+    "gameplay": {
+      "enable": false,
+      "multi_obsidian_platform": {
+        "MultiObsidianPlatform@class-documentation": "In vanilla minecraft, each `ender-portal` links to `the only one obsidian platform`.\nThis module makes each `ender-portal` links to its own `obsidian platform`.\n\nmakes every EnderPortal generate its own Obsidian Platform (Up to 128 in survival-mode.\nYou can even use creative-mode to build more Ender Portal and more ObsidianPlatform.\n\nPlease note that: all the obsidian-platform are vanilla-respect, which means they have the same chunk-layout and the same behaviour as vanilla obsidian-platform which locates in (100,50,0))\n\nUse-case: you want more `obsidian platform` for your redstone-struture.\n",
+        "enable": false,
+        "factor@field-documentation": "The coordination-convertion factor between overworld and the_end.\nIn vanilla minecraft, the factor between overworld and the_nether is 8.",
+        "factor": 4.0
+      },
+      "carpet": {
+        "Carpet@class-documentation": "This module provides some purpose about `carpet-fabric` mod.\n",
+        "enable": false,
+        "fake_player_manager": {
+          "FakePlayerManager@class-documentation": "Enable this module requires `carpet-fabric` mod installed.\n\nThis module provides some management for `fake-player`.\n\nCommand:\n- /player who -\u003e query the owner of the fake-player.\n- /player renew -\u003e renew all of your fake-players.\n",
+          "enable": true,
+          "caps_limit_rule@field-documentation": "How many fake-player can each player spawn (in different time)?\n\nThe tuple means (day_of_week, minutes_of_the_day, max_fake_player_per_player).\nThe range of day_of_week is [1,7].\nThe range of minutes_of_the_day is [0, 1440].\n\nFor example: (1, 0, 2) means if the days_of_week \u003e\u003d 1, and minutes_of_the_day \u003e\u003d 0, then the max_fake_player_per_player now is 2.\n\nBesides, you can add multi rules, the rules are checked from up to down.\nThe first rule that matches current time will be used to decide the max_fake_player_per_player.\n\nYou can issue `/player who` to see the owner of the fake-player.\nOnly the owner can operates the fake-player. (Op can bypass this limit)\n\n",
+          "caps_limit_rule@skip-walk": "list type",
+          "caps_limit_rule": [
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "renew_duration_ms@field-documentation": "How long should we renew when a player issue command `/player renew`\n\nThe command `/player renew` allows the player to manually renew all of his `fake-player`.\n\nIf a fake-player don\u0027t gets renew, then it will expired and get killed.\n\nUse-case: to avoid some long-term alive fake-player.\n",
+          "renew_duration_ms": 43200000,
+          "transform_name@field-documentation": "The rule to transform the name of fake-player.\n\nUse-case: add prefix or suffix for fake-player.\n",
+          "transform_name": "_fake_%name%",
+          "use_local_random_skins_for_fake_player@field-documentation": "Should we use local skin for fake-player?\n\nEnable this can prevent fetching skins from mojang official server each time the fake-player is spawned.\nThis is mainly used in some network siatuation if your network to mojang official server is bad.\n",
+          "use_local_random_skins_for_fake_player": true
+        },
+        "better_info": {
+          "BetterInfo@class-documentation": "- Add `nbt query` for `/info block` command.\n- Add the command `/info entity`.\n",
+          "enable": true
+        }
       }
     }
   }

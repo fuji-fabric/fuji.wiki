@@ -1315,29 +1315,71 @@
 >>>>
 >>>> </td></tr></table>
 >>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Should we ignore all `item entity`.
+>>>>
+>>>> 
+>>>> 
 >>>> ```json
 >>>> "ignoreItemEntity": false
 >>>> ```
+>>>> 
+>>>> </td></tr></table>
+>>>> 
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Should we ignore all `living entity`.
+>>>> 
+>>>> If you want the `cleaner` to remove `monster` or `animals`, you should enable this option.
+>>>>
 >>>> 
 >>>> 
 >>>> ```json
 >>>> "ignoreLivingEntity": true
 >>>> ```
 >>>> 
+>>>> </td></tr></table>
+>>>> 
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Should we ignore named entity. (With name tag, or name changed by anvil.)
+>>>>
+>>>> 
 >>>> 
 >>>> ```json
 >>>> "ignoreNamedEntity": true
 >>>> ```
+>>>> 
+>>>> </td></tr></table>
+>>>> 
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Like entity riding in some other entity, e.g. minecraft, pig or spider
+>>>>
 >>>> 
 >>>> 
 >>>> ```json
 >>>> "ignoreEntityWithVehicle": true
 >>>> ```
 >>>> 
+>>>> </td></tr></table>
+>>>> 
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Contrary to above.
+>>>>
+>>>> 
 >>>> 
 >>>> ```json
 >>>> "ignoreEntityWithPassengers": true
 >>>> ```
+>>>> 
+>>>> </td></tr></table>
 >>>> 
 >>>> 
 >>>> ```json
@@ -2078,6 +2120,26 @@
 >>> 
 >>> 
 >>> 
+>>> Example 2:
+>>> 
+>>> You want to give a `kit` to a newbie player.
+>>> 
+>>> ```
+>>> 
+>>> "on_player_first_joined": {
+>>> 
+>>>   "command_list": [
+>>> 
+>>>     "kit give %player:name% <kit-name>"
+>>> 
+>>>   ]
+>>> 
+>>> },
+>>> 
+>>> ```
+>>> 
+>>> 
+>>> 
 >>> Note:
 >>> 
 >>> - You can use placeholders provided by `placeholder module`.
@@ -2199,6 +2261,24 @@
 >>> 
 >>> 
 >>> Note:
+>>> 
+>>> - What is the difference between `world`, `dimension` and `dimension type` ?
+>>> 
+>>>   Well, in the early stage of minecraft, it only support single-dimension, which means `1 world` only contains `1 dimension`.
+>>> 
+>>>   And now, `1 world` can support `multi dimension`. Sometimes, you will see `world` and `dimension` means the same thing.
+>>> 
+>>>   But clearer, we say: 1 `world` can contains 1 or more `dimension`, and each `dimension` has its `dimension type`.
+>>> 
+>>> 
+>>> 
+>>>   Usually, you can say a mod adds `extra dimension type` and `create extra dimension with that dimension type`  instead of `extra world`
+>>> 
+>>>   See also: https://minecraft.wiki/w/Dimension_definition
+>>> 
+>>>   See also: https://minecraft.wiki/w/Dimension_type
+>>> 
+>>> 
 >>> 
 >>> - In vanilla minecraft, 1 world contains 3 dimensions (minecraft:overworld, minecraft:the_nether, minecraft:the_end)
 >>> 
@@ -2508,52 +2588,6 @@
 >>> 
 >>> ```json
 >>> "context_cache_size": 5
->>> ```
->>> 
->>> </td></tr></table>
->>> 
->>> 
->> 
->>> **multi_obsidian_platform**
->>>  `module`
->>> 
->>> <table><tr><td>
->>> 
->>> In vanilla minecraft, each `ender-portal` links to `the only one obsidian platform`.
->>> 
->>> This module makes each `ender-portal` links to its own `obsidian platform`.
->>> 
->>> 
->>> 
->>> makes every EnderPortal generate its own Obsidian Platform (Up to 128 in survival-mode.
->>> 
->>> You can even use creative-mode to build more Ender Portal and more ObsidianPlatform.
->>> 
->>> 
->>> 
->>> Please note that: all the obsidian-platform are vanilla-respect, which means they have the same chunk-layout and the same behaviour as vanilla obsidian-platform which locates in (100,50,0))
->>> 
->>> 
->>> 
->>> Use-case: you want more `obsidian platform` for your redstone-struture.
->>>
->>> </td></tr></table>
->>> 
->>> ```json
->>> "enable": false
->>> ```
->>> 
->>> 
->>> <table><tr><td>
->>> 
->>> The coordination-convertion factor between overworld and the_end.
->>> 
->>> In vanilla minecraft, the factor between overworld and the_nether is 8.
->>>
->>> 
->>> 
->>> ```json
->>> "factor": 4.0
 >>> ```
 >>> 
 >>> </td></tr></table>
@@ -2921,163 +2955,6 @@
 >>> 
 >>> 
 >> 
->>> **carpet**
->>>  `module`
->>> 
->>> <table><tr><td>
->>> 
->>> This module provides some purpose about `carpet-fabric` mod.
->>>
->>> </td></tr></table>
->>> 
->>> ```json
->>> "enable": false
->>> ```
->>> 
->>> 
->>>> **fake_player_manager**
->>>>  `module`
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> Enable this module requires `carpet-fabric` mod installed.
->>>> 
->>>> 
->>>> 
->>>> This module provides some management for `fake-player`.
->>>> 
->>>> 
->>>> 
->>>> Command:
->>>> 
->>>> - /player who -> query the owner of the fake-player.
->>>> 
->>>> - /player renew -> renew all of your fake-players.
->>>>
->>>> </td></tr></table>
->>>> 
->>>> ```json
->>>> "enable": true
->>>> ```
->>>> 
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> How many fake-player can each player spawn (in different time)?
->>>> 
->>>> 
->>>> 
->>>> The tuple means (day_of_week, minutes_of_the_day, max_fake_player_per_player).
->>>> 
->>>> The range of day_of_week is [1,7].
->>>> 
->>>> The range of minutes_of_the_day is [0, 1440].
->>>> 
->>>> 
->>>> 
->>>> For example: (1, 0, 2) means if the days_of_week >= 1, and minutes_of_the_day >= 0, then the max_fake_player_per_player now is 2.
->>>> 
->>>> 
->>>> 
->>>> Besides, you can add multi rules, the rules are checked from up to down.
->>>> 
->>>> The first rule that matches current time will be used to decide the max_fake_player_per_player.
->>>> 
->>>> 
->>>> 
->>>> You can issue `/player who` to see the owner of the fake-player.
->>>> 
->>>> Only the owner can operates the fake-player. (Op can bypass this limit)
->>>>
->>>> 
->>>> 
->>>> ```json
->>>> "caps_limit_rule": [[1,0,2]]
->>>> ```
->>>> 
->>>> </td></tr></table>
->>>> 
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> How long should we renew when a player issue command `/player renew`
->>>> 
->>>> 
->>>> 
->>>> The command `/player renew` allows the player to manually renew all of his `fake-player`.
->>>> 
->>>> 
->>>> 
->>>> If a fake-player don't gets renew, then it will expired and get killed.
->>>> 
->>>> 
->>>> 
->>>> Use-case: to avoid some long-term alive fake-player.
->>>>
->>>> 
->>>> 
->>>> ```json
->>>> "renew_duration_ms": 43200000
->>>> ```
->>>> 
->>>> </td></tr></table>
->>>> 
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> The rule to transform the name of fake-player.
->>>> 
->>>> 
->>>> 
->>>> Use-case: add prefix or suffix for fake-player.
->>>>
->>>> 
->>>> 
->>>> ```json
->>>> "transform_name": "_fake_%name%"
->>>> ```
->>>> 
->>>> </td></tr></table>
->>>> 
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> Should we use local skin for fake-player?
->>>> 
->>>> 
->>>> 
->>>> Enable this can prevent fetching skins from mojang official server each time the fake-player is spawned.
->>>> 
->>>> This is mainly used in some network siatuation if your network to mojang official server is bad.
->>>>
->>>> 
->>>> 
->>>> ```json
->>>> "use_local_random_skins_for_fake_player": true
->>>> ```
->>>> 
->>>> </td></tr></table>
->>>> 
->>>> 
->>> 
->>>> **better_info**
->>>>  `module`
->>>> 
->>>> <table><tr><td>
->>>> 
->>>> - Add `nbt query` for `/info block` command.
->>>> 
->>>> - Add the command `/info entity`.
->>>>
->>>> </td></tr></table>
->>>> 
->>>> ```json
->>>> "enable": true
->>>> ```
->>>> 
->>>> 
->>> 
->> 
 >>> **command_meta**
 >>>  `module`
 >>> 
@@ -3252,6 +3129,218 @@
 >>>> "enable": false
 >>>> ```
 >>>> 
+>>>> 
+>>> 
+>> 
+>>> **gameplay**
+>>>  `module`
+>>> 
+>>> ```json
+>>> "enable": false
+>>> ```
+>>> 
+>>> 
+>>>> **multi_obsidian_platform**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> In vanilla minecraft, each `ender-portal` links to `the only one obsidian platform`.
+>>>> 
+>>>> This module makes each `ender-portal` links to its own `obsidian platform`.
+>>>> 
+>>>> 
+>>>> 
+>>>> makes every EnderPortal generate its own Obsidian Platform (Up to 128 in survival-mode.
+>>>> 
+>>>> You can even use creative-mode to build more Ender Portal and more ObsidianPlatform.
+>>>> 
+>>>> 
+>>>> 
+>>>> Please note that: all the obsidian-platform are vanilla-respect, which means they have the same chunk-layout and the same behaviour as vanilla obsidian-platform which locates in (100,50,0))
+>>>> 
+>>>> 
+>>>> 
+>>>> Use-case: you want more `obsidian platform` for your redstone-struture.
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": false
+>>>> ```
+>>>> 
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> The coordination-convertion factor between overworld and the_end.
+>>>> 
+>>>> In vanilla minecraft, the factor between overworld and the_nether is 8.
+>>>>
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "factor": 4.0
+>>>> ```
+>>>> 
+>>>> </td></tr></table>
+>>>> 
+>>>> 
+>>> 
+>>>> **carpet**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> This module provides some purpose about `carpet-fabric` mod.
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": false
+>>>> ```
+>>>> 
+>>>> 
+>>>>> **fake_player_manager**
+>>>>>  `module`
+>>>>> 
+>>>>> <table><tr><td>
+>>>>> 
+>>>>> Enable this module requires `carpet-fabric` mod installed.
+>>>>> 
+>>>>> 
+>>>>> 
+>>>>> This module provides some management for `fake-player`.
+>>>>> 
+>>>>> 
+>>>>> 
+>>>>> Command:
+>>>>> 
+>>>>> - /player who -> query the owner of the fake-player.
+>>>>> 
+>>>>> - /player renew -> renew all of your fake-players.
+>>>>>
+>>>>> </td></tr></table>
+>>>>> 
+>>>>> ```json
+>>>>> "enable": true
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>>> <table><tr><td>
+>>>>> 
+>>>>> How many fake-player can each player spawn (in different time)?
+>>>>> 
+>>>>> 
+>>>>> 
+>>>>> The tuple means (day_of_week, minutes_of_the_day, max_fake_player_per_player).
+>>>>> 
+>>>>> The range of day_of_week is [1,7].
+>>>>> 
+>>>>> The range of minutes_of_the_day is [0, 1440].
+>>>>> 
+>>>>> 
+>>>>> 
+>>>>> For example: (1, 0, 2) means if the days_of_week >= 1, and minutes_of_the_day >= 0, then the max_fake_player_per_player now is 2.
+>>>>> 
+>>>>> 
+>>>>> 
+>>>>> Besides, you can add multi rules, the rules are checked from up to down.
+>>>>> 
+>>>>> The first rule that matches current time will be used to decide the max_fake_player_per_player.
+>>>>> 
+>>>>> 
+>>>>> 
+>>>>> You can issue `/player who` to see the owner of the fake-player.
+>>>>> 
+>>>>> Only the owner can operates the fake-player. (Op can bypass this limit)
+>>>>>
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "caps_limit_rule": [[1,0,2]]
+>>>>> ```
+>>>>> 
+>>>>> </td></tr></table>
+>>>>> 
+>>>>> 
+>>>>> <table><tr><td>
+>>>>> 
+>>>>> How long should we renew when a player issue command `/player renew`
+>>>>> 
+>>>>> 
+>>>>> 
+>>>>> The command `/player renew` allows the player to manually renew all of his `fake-player`.
+>>>>> 
+>>>>> 
+>>>>> 
+>>>>> If a fake-player don't gets renew, then it will expired and get killed.
+>>>>> 
+>>>>> 
+>>>>> 
+>>>>> Use-case: to avoid some long-term alive fake-player.
+>>>>>
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "renew_duration_ms": 43200000
+>>>>> ```
+>>>>> 
+>>>>> </td></tr></table>
+>>>>> 
+>>>>> 
+>>>>> <table><tr><td>
+>>>>> 
+>>>>> The rule to transform the name of fake-player.
+>>>>> 
+>>>>> 
+>>>>> 
+>>>>> Use-case: add prefix or suffix for fake-player.
+>>>>>
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "transform_name": "_fake_%name%"
+>>>>> ```
+>>>>> 
+>>>>> </td></tr></table>
+>>>>> 
+>>>>> 
+>>>>> <table><tr><td>
+>>>>> 
+>>>>> Should we use local skin for fake-player?
+>>>>> 
+>>>>> 
+>>>>> 
+>>>>> Enable this can prevent fetching skins from mojang official server each time the fake-player is spawned.
+>>>>> 
+>>>>> This is mainly used in some network siatuation if your network to mojang official server is bad.
+>>>>>
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "use_local_random_skins_for_fake_player": true
+>>>>> ```
+>>>>> 
+>>>>> </td></tr></table>
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **better_info**
+>>>>>  `module`
+>>>>> 
+>>>>> <table><tr><td>
+>>>>> 
+>>>>> - Add `nbt query` for `/info block` command.
+>>>>> 
+>>>>> - Add the command `/info entity`.
+>>>>>
+>>>>> </td></tr></table>
+>>>>> 
+>>>>> ```json
+>>>>> "enable": true
+>>>>> ```
+>>>>> 
+>>>>> 
 >>>> 
 >>> 
 >> 
