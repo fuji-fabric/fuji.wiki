@@ -174,7 +174,7 @@
       }
     },
     "rtp": {
-      "Rtp@class-documentation": "Command: /rtp\n\nFeature:\n- Per dimension configurable.\n- Ignore flulid blocks (water, lava...).\n- Ignore powered snow\n\nNote:\n- It\u0027s highly recommended to pre-gen the world chunks. To gen a new chunk during rtp rquires about 2~10 seconds.\n  If a chunk is pre-gen, then it will be fast.\n- If you are using rtp in the_end, and the chunks are not generated, then it will be very very slow.\n  If it\u0027s so, you can adjust the range of the_end to a small number.\n\n",
+      "Rtp@class-documentation": "Command: /rtp\n\nFeature:\n- Per dimension configurable.\n- Ignore flulid blocks (water, lava...).\n- Ignore powered snow\n\nArgument:\n- --dimension: target dimension\n\nNote:\n- It\u0027s highly recommended to pre-gen the world chunks. To gen a new chunk during rtp rquires about 2~10 seconds.\n  If a chunk is pre-gen, then it will be fast.\n- If you are using rtp in the_end, and the chunks are not generated, then it will be very very slow.\n  If it\u0027s so, you can adjust the range of the_end to a small number.\n\n",
       "enable": false,
       "setup": {
         "Setup@class-documentation": "Teleport setup per dimension. Dimensions that are not in the list will be disabled to rtp.\n",
