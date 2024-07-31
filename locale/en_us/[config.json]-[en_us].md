@@ -1791,7 +1791,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": false
+>>>> "enable": true
 >>>> ```
 >>>> 
 >>>> 
@@ -1927,7 +1927,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": false
+>>>> "enable": true
 >>>> ```
 >>>> 
 >>>> 
@@ -2066,7 +2066,64 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": false
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **tppos**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> The unified teleport command.
+>>>> 
+>>>> 
+>>>> 
+>>>> Argument:
+>>>> 
+>>>> - --dimension: target dimension
+>>>> 
+>>>> - --x: target x
+>>>> 
+>>>> - --y: target y
+>>>> 
+>>>> - --z: target z
+>>>> 
+>>>> - --yaw: target yaw
+>>>> 
+>>>> - --pitch: target pitch
+>>>> 
+>>>> - --centerX: centerX for rtp
+>>>> 
+>>>> - --centerY: centerY for rtp
+>>>> 
+>>>> - --circle: rtp shape, circle or rectangle
+>>>> 
+>>>> - --minRange: rtp min range
+>>>> 
+>>>> - --maxRange: rtp max range
+>>>> 
+>>>> - --minY: rtp min Y
+>>>> 
+>>>> - --maxY: rtp max Y
+>>>> 
+>>>> - --maxTryTimes: rtp max try times.
+>>>> 
+>>>> 
+>>>> 
+>>>> Note:
+>>>> 
+>>>> - If you specify the `--x`, `--y` or `--z` argument, then the command will teleport to a `fix position`, or else to `random position`.
+>>>> 
+>>>> 
+>>>> 
+>>>> Command: /tppos
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
 >>>> ```
 >>>> 
 >>>> 

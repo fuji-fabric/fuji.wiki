@@ -452,7 +452,7 @@
       },
       "sit": {
         "Sit@class-documentation": "This module provides `/sit` command, and the ability to sit by right-click any chair.\n",
-        "enable": false,
+        "enable": true,
         "allow_right_click_sit": true,
         "max_distance_to_sit": -1,
         "must_be_stairs": true,
@@ -482,7 +482,7 @@
       },
       "nickname": {
         "Nickname@class-documentation": "This module provides `/nickname` command.\n\nTips:\n- You can query real name using `realname module`\n- To show the `nickname`, you need to use `%player:displayname%` or `%player:displayname_visual%` placeholders.\n\n",
-        "enable": false
+        "enable": true
       },
       "repair": {
         "Repair@class-documentation": "This module provides `/repair` command.",
@@ -518,7 +518,11 @@
       },
       "trashcan": {
         "TrashCan@class-documentation": "Command: /trashcan",
-        "enable": false
+        "enable": true
+      },
+      "tppos": {
+        "Tppos@class-documentation": "The unified teleport command.\n\nArgument:\n- --dimension: target dimension\n- --x: target x\n- --y: target y\n- --z: target z\n- --yaw: target yaw\n- --pitch: target pitch\n- --centerX: centerX for rtp\n- --centerY: centerY for rtp\n- --circle: rtp shape, circle or rectangle\n- --minRange: rtp min range\n- --maxRange: rtp max range\n- --minY: rtp min Y\n- --maxY: rtp max Y\n- --maxTryTimes: rtp max try times.\n\nNote:\n- If you specify the `--x`, `--y` or `--z` argument, then the command will teleport to a `fix position`, or else to `random position`.\n\nCommand: /tppos\n",
+        "enable": true
       }
     },
     "command_spy": {
