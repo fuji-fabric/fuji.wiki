@@ -2138,6 +2138,21 @@
 >>>> 
 >>>> 
 >>> 
+>>>> **warp**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Command: /warp
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
 >> 
 >>> **command_spy**
 >>>  `module`

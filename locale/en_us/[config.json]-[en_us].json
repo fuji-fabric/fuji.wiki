@@ -523,6 +523,10 @@
       "tppos": {
         "Tppos@class-documentation": "The unified teleport command.\n\nArgument:\n- --dimension: target dimension\n- --x: target x\n- --y: target y\n- --z: target z\n- --yaw: target yaw\n- --pitch: target pitch\n- --centerX: centerX for rtp\n- --centerY: centerY for rtp\n- --circle: rtp shape, circle or rectangle\n- --minRange: rtp min range\n- --maxRange: rtp max range\n- --minY: rtp min Y\n- --maxY: rtp max Y\n- --maxTryTimes: rtp max try times.\n\nNote:\n- If you specify the `--x`, `--y` or `--z` argument, then the command will teleport to a `fix position`, or else to `random position`.\n\nCommand: /tppos\n",
         "enable": true
+      },
+      "warp": {
+        "Warp@class-documentation": "Command: /warp",
+        "enable": true
       }
     },
     "command_spy": {
