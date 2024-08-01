@@ -1806,32 +1806,32 @@
 >>>> 
 >>>> 
 >>>> ```json
+>>>> "require_stairs_to_sit": true
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
 >>>> "allow_right_click_sit": true
 >>>> ```
 >>>> 
 >>>> 
 >>>> ```json
+>>>> "allow_sneaking_to_sit": false
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "require_empty_hand_to_sit": false
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "require_no_opaque_block_above_to_sit": false
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
 >>>> "max_distance_to_sit": -1
->>>> ```
->>>> 
->>>> 
->>>> ```json
->>>> "must_be_stairs": true
->>>> ```
->>>> 
->>>> 
->>>> ```json
->>>> "required_empty_hand": false
->>>> ```
->>>> 
->>>> 
->>>> ```json
->>>> "allow_sneaking": false
->>>> ```
->>>> 
->>>> 
->>>> ```json
->>>> "no_opaque_block_above": false
 >>>> ```
 >>>> 
 >>>> 

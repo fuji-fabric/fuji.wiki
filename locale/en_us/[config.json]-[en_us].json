@@ -453,12 +453,12 @@
       "sit": {
         "Sit@class-documentation": "This module provides `/sit` command, and the ability to sit by right-click any chair.\n",
         "enable": true,
+        "require_stairs_to_sit": true,
         "allow_right_click_sit": true,
-        "max_distance_to_sit": -1,
-        "must_be_stairs": true,
-        "required_empty_hand": false,
-        "allow_sneaking": false,
-        "no_opaque_block_above": false
+        "allow_sneaking_to_sit": false,
+        "require_empty_hand_to_sit": false,
+        "require_no_opaque_block_above_to_sit": false,
+        "max_distance_to_sit": -1
       },
       "heal": {
         "Heal@class-documentation": "This module provides `/heal` command.",
