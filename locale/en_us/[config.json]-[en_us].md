@@ -1475,6 +1475,10 @@
 >>> 
 >>> 
 >>> See [permission](https://github.com/sakurawald/fuji-fabric/wiki/Permission)
+>>> 
+>>> 
+>>> 
+>>> Example 1: let everyone use `/op` -> `/lp group default permission set fuji.permission.op true`
 >>>
 >>> </td></tr></table>
 >>> 
