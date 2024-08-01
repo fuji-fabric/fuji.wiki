@@ -34,9 +34,9 @@ that you don't need to figure out some annoy things like where the damning confi
 ### How to update to a new version?
 
 > [!TIP]
-> It's a good habit to always `backup` and `test ` before you put new things into the `production environment`. Here we will illustrate how to upgrade your mod versions in a standard way.
+> It's a good habit to always `backup` and `test` before you put new things into the `production environment`. Here we will illustrate how to upgrade your mod versions in a standard way.
 > 
-> Although at most case, you can just put the new version of fuji into the `/mods` folder in your production-environment, but that's not a good habit. Don't do that, not only for fuji, but for all the mods.
+> Although at most case, you can just put the new version of fuji into the `/mods` folder in your production-environment, but that's not a good habit. Don't do that, not only for fuji, but for all other mods.
 
 #### Backup the data
 You should back up the folder `config/fuji`.
