@@ -79,12 +79,14 @@
         "interval_ms": 1000
       },
       "display": {
-        "Display@class-documentation": "You can insert `item`, `inv` and `ender` in message to `display` something with other players.\n",
+        "Display@class-documentation": "You can insert `item`, `inv` and `ender` in message to `display` something with other players.\n\nPlaceholder:\n- %fuji:item%\n- %fuji:inv%\n- %fuji:ender%\n\n",
+        "enable": true,
         "expiration_duration_s@field-documentation": "For each display data, how long should we save in the memory.\nNote that if a player shares its inventory items, then fuji will save a copy of his inventory data in the memory.\n",
         "expiration_duration_s": 3600
       },
       "history": {
         "History@class-documentation": "New joined players can see the historical chat messages.\n",
+        "enable": true,
         "buffer_size@field-documentation": "How many chat messages should we save, so that we can send for a new-joined player.",
         "buffer_size": 50
       },
@@ -128,9 +130,11 @@
         ]
       },
       "sort": {
-        "Sort@class-documentation": "If enable this moudle, the `player names` in `tab list` will be sorted by `weight`.\n\nYou can set sort `weight` for a group using `/lp group default meta set fuji.tab_list.sort.weight 1` to set weight to 1.\nYou can set sort `weight` for a player using `/lp user Steve meta set fuji.tab_list.sort.weight 2`\n\nThe default weight is 0, the range of weight is [0, 675], which means you can set at most 676 sort groups.\n\nIssue:\n- The `tab list` sort method is client-side decided. So the workaround is to send dummy-player entry to the client-side, and hide the real entry in client-side\u0027s tablist.\n  In this case, the client-side will find that, all `command target selector` will display the dummy-entry.\n  And you can see the dummy-entry in client-side\u0027s `Player Reporting` UI.\n- After you set a new `weight` for a player, the `tab list` will temporary dupe the entry. (Re-connect the server to sovle this)\n\nNote:\n- The dummy-entry is just an entry listed in `tab list`, when the client ask the server tab list, the server lie with the dummy-entry list.\n  There is not a real player entity in the server side, so no extra performance problem.\n\n",
+        "Sort@class-documentation": "If enable this moudle, the `player names` in `tab list` will be sorted by `weight`.\n\nYou can set sort `weight` for a group using `/lp group default meta set fuji.tab_list.sort.weight 1` to set weight to 1.\nYou can set sort `weight` for a player using `/lp user Steve meta set fuji.tab_list.sort.weight 2`\nThe default weight is 0, the range of weight is [0, 675], which means you can set at most 676 sort groups.\n\nAfter you set a new `weight`, you should issue `/fuji reload` or re-connect the server.\n\nIssue:\n- The `tab list` sort method is client-side decided. So the workaround is to send dummy-player entry to the client-side, and hide the real entry in client-side\u0027s tablist.\n  In this case, the client-side will find that, all `command target selector` will display the dummy-entry.\n  And you can see the dummy-entry in client-side\u0027s `Player Reporting` UI.\n\nNote:\n- The dummy-entry is just an entry listed in `tab list`, when the client ask the server tab list, the server lie with the dummy-entry list.\n  There is not a real player entity in the server side, so no extra performance problem.\n- The sync method is event-based, and cached, so the performance is good.\n\n",
         "enable": false,
-        "sync_cron": "* * * ? * *"
+        "sync_game_profile": {
+          "enable": true
+        }
       },
       "faker": {
         "enable": false,
@@ -415,7 +419,7 @@
     "command_cooldown": {
       "CommandCooldown@class-documentation": "This module provides a cooldown for command usage.\n\nUse-case: use this module to avoid some heavy cost commands.\n",
       "enable": false,
-      "regex2ms@field-documentation": "Use `regex language` to define issued command cooldown.\n\nNote:\n- For each player, each command has its cooldown.\n- You may want to use some editor for `regex language`.\n    See regex editor https://regexr.com/\n    See regex editor https://regex101.com/\n",
+      "regex2ms@field-documentation": "Use `regex language` to define issued command cooldown.\n\nNote:\n- For each player, each command has its cooldown.\n- Some other useful information about `regex language`.\n    See regex editor:\n    - https://regexr.com/\n    - https://regex101.com/\n\n    See regex tutorial:\n    - https://www.youtube.com/watch?v\u003dsXQxhojSdZM\n    - https://www.youtube.com/watch?v\u003drhzKDrUiJVk\n\n",
       "regex2ms@skip-walk": "map type",
       "regex2ms": {
         "download\\s*": 120000,
@@ -451,9 +455,8 @@
         "enable": true
       },
       "sit": {
-        "Sit@class-documentation": "This module provides `/sit` command, and the ability to sit by right-click any chair.\n",
+        "Sit@class-documentation": "This module provides `/sit` command, and the ability to sit by right-click any chair.\n\nNote:\n- You can only right-click to sit on the ChairBlock/SlabBlock.\n- You can sit on any block using `/sit` command.\n\n",
         "enable": true,
-        "require_stairs_to_sit": true,
         "allow_right_click_sit": true,
         "allow_sneaking_to_sit": false,
         "require_empty_hand_to_sit": false,
@@ -465,7 +468,7 @@
         "enable": true
       },
       "lore": {
-        "Lore@class-documentation": "Allows you to custom lore in your hand.\n\nCommand: /lore\n\nExample 1: `/lore set \u003crainbow\u003ethe first line\u003cnewline\u003e\u003cbold\u003e\u003cgreen\u003ethe second`\n\n\n\n",
+        "Lore@class-documentation": "Allows you to custom lore in your hand.\n\nCommand: /lore\n\nExample 1: `/lore set \u003crainbow\u003ethe first line\u003cnewline\u003e\u003cbold\u003e\u003cgreen\u003ethe second`\n\n\n",
         "enable": true
       },
       "more": {

@@ -374,12 +374,28 @@
 >>>> 
 >>> 
 >>>> **display**
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
 >>>> You can insert `item`, `inv` and `ender` in message to `display` something with other players.
+>>>> 
+>>>> 
+>>>> 
+>>>> Placeholder:
+>>>> 
+>>>> - %fuji:item%
+>>>> 
+>>>> - %fuji:inv%
+>>>> 
+>>>> - %fuji:ender%
 >>>>
 >>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -398,12 +414,18 @@
 >>>> 
 >>> 
 >>>> **history**
+>>>>  `module`
 >>>> 
 >>>> <table><tr><td>
 >>>> 
 >>>> New joined players can see the historical chat messages.
 >>>>
 >>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
 >>>> 
 >>>> <table><tr><td>
 >>>> 
@@ -588,9 +610,11 @@
 >>>> 
 >>>> You can set sort `weight` for a player using `/lp user Steve meta set fuji.tab_list.sort.weight 2`
 >>>> 
->>>> 
->>>> 
 >>>> The default weight is 0, the range of weight is [0, 675], which means you can set at most 676 sort groups.
+>>>> 
+>>>> 
+>>>> 
+>>>> After you set a new `weight`, you should issue `/fuji reload` or re-connect the server.
 >>>> 
 >>>> 
 >>>> 
@@ -602,8 +626,6 @@
 >>>> 
 >>>>   And you can see the dummy-entry in client-side's `Player Reporting` UI.
 >>>> 
->>>> - After you set a new `weight` for a player, the `tab list` will temporary dupe the entry. (Re-connect the server to sovle this)
->>>> 
 >>>> 
 >>>> 
 >>>> Note:
@@ -611,6 +633,8 @@
 >>>> - The dummy-entry is just an entry listed in `tab list`, when the client ask the server tab list, the server lie with the dummy-entry list.
 >>>> 
 >>>>   There is not a real player entity in the server side, so no extra performance problem.
+>>>> 
+>>>> - The sync method is event-based, and cached, so the performance is good.
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -619,10 +643,14 @@
 >>>> ```
 >>>> 
 >>>> 
->>>> ```json
->>>> "sync_cron": "* * * ? * *"
->>>> ```
->>>> 
+>>>>> **sync_game_profile**
+>>>>>  `module`
+>>>>> 
+>>>>> ```json
+>>>>> "enable": true
+>>>>> ```
+>>>>> 
+>>>>> 
 >>>> 
 >>> 
 >>>> **faker**
@@ -1670,11 +1698,21 @@
 >>> 
 >>> - For each player, each command has its cooldown.
 >>> 
->>> - You may want to use some editor for `regex language`.
+>>> - Some other useful information about `regex language`.
 >>> 
->>>     See regex editor https://regexr.com/
+>>>     See regex editor:
 >>> 
->>>     See regex editor https://regex101.com/
+>>>     - https://regexr.com/
+>>> 
+>>>     - https://regex101.com/
+>>> 
+>>> 
+>>> 
+>>>     See regex tutorial:
+>>> 
+>>>     - https://www.youtube.com/watch?v=sXQxhojSdZM
+>>> 
+>>>     - https://www.youtube.com/watch?v=rhzKDrUiJVk
 >>>
 >>> 
 >>> 
@@ -1797,16 +1835,19 @@
 >>>> <table><tr><td>
 >>>> 
 >>>> This module provides `/sit` command, and the ability to sit by right-click any chair.
+>>>> 
+>>>> 
+>>>> 
+>>>> Note:
+>>>> 
+>>>> - You can only right-click to sit on the ChairBlock/SlabBlock.
+>>>> 
+>>>> - You can sit on any block using `/sit` command.
 >>>>
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
 >>>> "enable": true
->>>> ```
->>>> 
->>>> 
->>>> ```json
->>>> "require_stairs_to_sit": true
 >>>> ```
 >>>> 
 >>>> 
