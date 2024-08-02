@@ -19,6 +19,9 @@ $ ./gradlew build
 ## Package organization
 All the packages are ordered `by feature` at first, and `by role` at second.
 
+> See also: [Package by feature, not layer](http://www.javapractices.com/topic/TopicAction.do?Id=205)
+
+
 For example, you will see the structure like:
 ```
 - B module
