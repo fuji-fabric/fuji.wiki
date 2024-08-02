@@ -2106,7 +2106,7 @@
 >>>> 
 >>>> - --centerX: centerX for rtp
 >>>> 
->>>> - --centerY: centerY for rtp
+>>>> - --centerZ: centerZ for rtp
 >>>> 
 >>>> - --circle: rtp shape, circle or rectangle
 >>>> 
