@@ -13,8 +13,6 @@ However, if you really want to define `permission` for each `command`, you can u
 
 **In short, the `CommandPermissionModule` is used to `override` the `required permission of the command`.**
 
-> Please note that, some modules support `meta`, see also: [meta](https://github.com/sakurawald/fuji-fabric/wiki/Meta)
-
 ### Example
 #### Example 1
 
@@ -52,4 +50,4 @@ You can grant a `meta` for a `player` or `group` in a similar way.
 #### Example 1
 
 The `Home` module supports the meta `fuji.home.home_limit`, which controls how many homes a player can create.
-Let's say you want to limit the max homes to 3: `/lp group default meta set fuji.home.home_limit`
+Let's say you want to limit the max homes to 3: `/lp group default meta set fuji.home.home_limit 3`
