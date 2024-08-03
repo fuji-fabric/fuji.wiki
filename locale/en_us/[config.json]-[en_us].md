@@ -612,9 +612,7 @@
 >>>> 
 >>>> The default weight is 0, the range of weight is [0, 675], which means you can set at most 676 sort groups.
 >>>> 
->>>> 
->>>> 
->>>> After you set a new `weight`, you should issue `/fuji reload` or re-connect the server.
+>>>> After you set a new `weight`, you should issue `/fuji reload` or re-connect to refresh the tab-list.
 >>>> 
 >>>> 
 >>>> 
@@ -1842,7 +1840,7 @@
 >>>> 
 >>>> - You can only right-click to sit on the ChairBlock/SlabBlock.
 >>>> 
->>>> - You can sit on any block using `/sit` command.
+>>>> - You can sit on any block using `/sit` command, like, sitting on the bed...
 >>>>
 >>>> </td></tr></table>
 >>>> 

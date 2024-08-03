@@ -130,7 +130,7 @@
         ]
       },
       "sort": {
-        "Sort@class-documentation": "If enable this moudle, the `player names` in `tab list` will be sorted by `weight`.\n\nYou can set sort `weight` for a group using `/lp group default meta set fuji.tab_list.sort.weight 1` to set weight to 1.\nYou can set sort `weight` for a player using `/lp user Steve meta set fuji.tab_list.sort.weight 2`\nThe default weight is 0, the range of weight is [0, 675], which means you can set at most 676 sort groups.\n\nAfter you set a new `weight`, you should issue `/fuji reload` or re-connect the server.\n\nIssue:\n- The `tab list` sort method is client-side decided. So the workaround is to send dummy-player entry to the client-side, and hide the real entry in client-side\u0027s tablist.\n  In this case, the client-side will find that, all `command target selector` will display the dummy-entry.\n  And you can see the dummy-entry in client-side\u0027s `Player Reporting` UI.\n\nNote:\n- The dummy-entry is just an entry listed in `tab list`, when the client ask the server tab list, the server lie with the dummy-entry list.\n  There is not a real player entity in the server side, so no extra performance problem.\n- The sync method is event-based, and cached, so the performance is good.\n\n",
+        "Sort@class-documentation": "If enable this moudle, the `player names` in `tab list` will be sorted by `weight`.\n\nYou can set sort `weight` for a group using `/lp group default meta set fuji.tab_list.sort.weight 1` to set weight to 1.\nYou can set sort `weight` for a player using `/lp user Steve meta set fuji.tab_list.sort.weight 2`\nThe default weight is 0, the range of weight is [0, 675], which means you can set at most 676 sort groups.\nAfter you set a new `weight`, you should issue `/fuji reload` or re-connect to refresh the tab-list.\n\nIssue:\n- The `tab list` sort method is client-side decided. So the workaround is to send dummy-player entry to the client-side, and hide the real entry in client-side\u0027s tablist.\n  In this case, the client-side will find that, all `command target selector` will display the dummy-entry.\n  And you can see the dummy-entry in client-side\u0027s `Player Reporting` UI.\n\nNote:\n- The dummy-entry is just an entry listed in `tab list`, when the client ask the server tab list, the server lie with the dummy-entry list.\n  There is not a real player entity in the server side, so no extra performance problem.\n- The sync method is event-based, and cached, so the performance is good.\n\n",
         "enable": false,
         "sync_game_profile": {
           "enable": true
@@ -455,7 +455,7 @@
         "enable": true
       },
       "sit": {
-        "Sit@class-documentation": "This module provides `/sit` command, and the ability to sit by right-click any chair.\n\nNote:\n- You can only right-click to sit on the ChairBlock/SlabBlock.\n- You can sit on any block using `/sit` command.\n\n",
+        "Sit@class-documentation": "This module provides `/sit` command, and the ability to sit by right-click any chair.\n\nNote:\n- You can only right-click to sit on the ChairBlock/SlabBlock.\n- You can sit on any block using `/sit` command, like, sitting on the bed...\n\n",
         "enable": true,
         "allow_right_click_sit": true,
         "allow_sneaking_to_sit": false,
