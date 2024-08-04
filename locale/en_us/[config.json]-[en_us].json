@@ -357,7 +357,7 @@
       }
     },
     "command_scheduler": {
-      "CommandScheduler@class-documentation": "This module provides scheduler for auto-run jobs.\n\nYou can add schedule jobs by `cron expression`, set the random command-list to be executed.\n\nCommand:\n- /scheduler\n\n",
+      "CommandScheduler@class-documentation": "This module provides scheduler for auto-run jobs.\n\nYou can add schedule jobs by `cron expression`, set the random command-list to be executed.\n\nCommand:\n- /command-scheduler\n\n",
       "enable": false
     },
     "command_permission": {
@@ -402,6 +402,10 @@
           ]
         }
       ]
+    },
+    "command_attachment": {
+      "CommandAttachment@class-documentation": "Allows you to `attch` commands to `item stack` !\n\nCommand: /command-attachment\n\nArgument:\n- --interactType\n- --maxUseTimes\n- --executeAsConsole\n- --destroyItem\n\nExample 1:\nCreate a magic-stick, which will heal the player when left-click/right-click it.\n```\nHold a `stick` item in your main hand.\nIssue command: /command-attachment attach-one heal\n```\n\nExample 2:\nCreate a magic-stick, give you dimaond when left click (with use limit 3 times), give you gold when right click (with use limit 5 times).\n```\nHold a `stick` item in your main hand.\nIssue command: /command-attachment attach-one --maxUseTimes 3 --interactType LEFT give %player:name% minecraft:diamond 1\nIssue command: /command-attachment attach-one --maxUseTimes 5 --interactType RIGHT give %player:name% minecraft:gold_ingot 1\n```\n\nExample 3: query the `attached commands` in the mainhand item.\n\nExample 4: a magic-stick, each click gives you an apple, don\u0027t destory if run out the times.\n```\nIssue command: /command-attachment attach-one --maxUseTimes 3 --destroyItem false give %player:name% minecraft:apple 1\n```\n\nExample 5: a magic-stick, which teleports the player to a specific destination.\n```\nIssue command: /command-attachment attach-one execute in minecraft:overworld run teleport %player:name% 0 64 0\n```\n\nTips:\n- You can sue `attached commands` to create some `magic items`: give player items, teleport player to target destination, execute routine commands, and more...\n\n\nNote:\n- If you hold `stick * 64` in your mainhand, then all the sticks share the same `attached commands`.\n\n",
+      "enable": true
     },
     "command_interactive": {
       "CommandInteractive@class-documentation": "This module allows you to write commands in `sign block`.\n\nExample 1\n```\n/say hi %player:name%\nline 2 empty\nline 3 empty\nline 4 epmty\n```\n\nExample 2\n```\nprefix /say first\n/say the second\n/say hi %player:name%\n/say the last command\n```\n\nExample 3\n```\nprefix /say this is\nthe first /say and the\nsecond\nline 4 empty\n```\n\nNote:\n- You need to press `shift + right click` to edit an `interactive sign`\n- The command is executed as `the player in the console`. (Not executed as the console)\n\n",
@@ -854,6 +858,10 @@
       },
       "json": {
         "Json@class-documentation": "Provides a unified `json editor`.\n\nExample 1: `/json read \"config/fuji/config.json\" \"$.common.quartz.logger_level\"`\n\nExample 2: `/json read \"config/fuji/config.json\" \"$.modules.keys()\"`\n\nExample 3: `/json write \"config/fuji/config.json\" \"$.common.quartz.logger_level\"` NULL null\n\nNote:\n- You can see more about `json path`: https://goessner.net/articles/JsonPath/\n\nCommand: /json\n\n",
+        "enable": true
+      },
+      "attachment": {
+        "Attachment@class-documentation": "Provides a unified `attachment` facility, which can attach any `data` to any `object`.\n\nExample 1: `/attachment set news today hello world`\n\nExample 2: `/attachment get news today`\n\nCommand: /attachment\n\n",
         "enable": true
       },
       "shell": {

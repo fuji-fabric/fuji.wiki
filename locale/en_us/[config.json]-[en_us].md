@@ -1443,7 +1443,7 @@
 >>> 
 >>> Command:
 >>> 
->>> - /scheduler
+>>> - /command-scheduler
 >>>
 >>> </td></tr></table>
 >>> 
@@ -1560,6 +1560,105 @@
 >>> 
 >>> ```json
 >>> "alias": [{"from":["r"],"to":["reply"]},{"from":["i","want","to","modify","chat"],"to":["chat","format"]}]
+>>> ```
+>>> 
+>>> 
+>> 
+>>> **command_attachment**
+>>>  `module`
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> Allows you to `attch` commands to `item stack` !
+>>> 
+>>> 
+>>> 
+>>> Command: /command-attachment
+>>> 
+>>> 
+>>> 
+>>> Argument:
+>>> 
+>>> - --interactType
+>>> 
+>>> - --maxUseTimes
+>>> 
+>>> - --executeAsConsole
+>>> 
+>>> - --destroyItem
+>>> 
+>>> 
+>>> 
+>>> Example 1:
+>>> 
+>>> Create a magic-stick, which will heal the player when left-click/right-click it.
+>>> 
+>>> ```
+>>> 
+>>> Hold a `stick` item in your main hand.
+>>> 
+>>> Issue command: /command-attachment attach-one heal
+>>> 
+>>> ```
+>>> 
+>>> 
+>>> 
+>>> Example 2:
+>>> 
+>>> Create a magic-stick, give you dimaond when left click (with use limit 3 times), give you gold when right click (with use limit 5 times).
+>>> 
+>>> ```
+>>> 
+>>> Hold a `stick` item in your main hand.
+>>> 
+>>> Issue command: /command-attachment attach-one --maxUseTimes 3 --interactType LEFT give %player:name% minecraft:diamond 1
+>>> 
+>>> Issue command: /command-attachment attach-one --maxUseTimes 5 --interactType RIGHT give %player:name% minecraft:gold_ingot 1
+>>> 
+>>> ```
+>>> 
+>>> 
+>>> 
+>>> Example 3: query the `attached commands` in the mainhand item.
+>>> 
+>>> 
+>>> 
+>>> Example 4: a magic-stick, each click gives you an apple, don't destory if run out the times.
+>>> 
+>>> ```
+>>> 
+>>> Issue command: /command-attachment attach-one --maxUseTimes 3 --destroyItem false give %player:name% minecraft:apple 1
+>>> 
+>>> ```
+>>> 
+>>> 
+>>> 
+>>> Example 5: a magic-stick, which teleports the player to a specific destination.
+>>> 
+>>> ```
+>>> 
+>>> Issue command: /command-attachment attach-one execute in minecraft:overworld run teleport %player:name% 0 64 0
+>>> 
+>>> ```
+>>> 
+>>> 
+>>> 
+>>> Tips:
+>>> 
+>>> - You can sue `attached commands` to create some `magic items`: give player items, teleport player to target destination, execute routine commands, and more...
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - If you hold `stick * 64` in your mainhand, then all the sticks share the same `attached commands`.
+>>>
+>>> </td></tr></table>
+>>> 
+>>> ```json
+>>> "enable": true
 >>> ```
 >>> 
 >>> 
@@ -3246,6 +3345,33 @@
 >>>> 
 >>>> 
 >>>> Command: /json
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **attachment**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Provides a unified `attachment` facility, which can attach any `data` to any `object`.
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 1: `/attachment set news today hello world`
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 2: `/attachment get news today`
+>>>> 
+>>>> 
+>>>> 
+>>>> Command: /attachment
 >>>>
 >>>> </td></tr></table>
 >>>> 
