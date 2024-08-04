@@ -852,6 +852,10 @@
         "Delay@class-documentation": "Delay command allows you to ............................ execute a command.\n\nExample 1: `/delay 3 say three seconds passed`\n\nExample 2: `/delay 1 delay 2 delay 3 say 6 seconds passed.`\n\n",
         "enable": true
       },
+      "json": {
+        "Json@class-documentation": "Provides a unified `json editor`.\n\nExample 1: `/json read \"config/fuji/config.json\" \"$.common.quartz.logger_level\"`\n\nExample 2: `/json read \"config/fuji/config.json\" \"$.modules.keys()\"`\n\nExample 3: `/json write \"config/fuji/config.json\" \"$.common.quartz.logger_level\"` NULL null\n\nNote:\n- You can see more about `json path`: https://goessner.net/articles/JsonPath/\n\nCommand: /json\n\n",
+        "enable": true
+      },
       "shell": {
         "Shell@class-documentation": "This module provides `/shell` command, which executes `command line` in your `host shell`.\n\nThis module is a powerful and **`dangerous`** module, **not recommended to enable it**.\n\nExmaple 1: `/shell touch %player:name%.dangerous` (Create a file using placeholder)\n\nExmaple 2: `/shell emacs` (Execute a program in the host os)\n\nExample 3: `/shell ...` (Possible to download a virus from Internet and execute it!)\n\n",
         "enable_warning": "ENABLE THIS MODULE IS POTENTIAL TO HARM YOUR COMPUTER! YOU NEED TO CHANGE THIS FIELD INTO `CONFIRM` TO ENABLE THIS MODULE",

@@ -3218,6 +3218,43 @@
 >>>> 
 >>>> 
 >>> 
+>>>> **json**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Provides a unified `json editor`.
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 1: `/json read "config/fuji/config.json" "$.common.quartz.logger_level"`
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 2: `/json read "config/fuji/config.json" "$.modules.keys()"`
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 3: `/json write "config/fuji/config.json" "$.common.quartz.logger_level"` NULL null
+>>>> 
+>>>> 
+>>>> 
+>>>> Note:
+>>>> 
+>>>> - You can see more about `json path`: https://goessner.net/articles/JsonPath/
+>>>> 
+>>>> 
+>>>> 
+>>>> Command: /json
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
 >>>> **shell**
 >>>>  `module`
 >>>> 
