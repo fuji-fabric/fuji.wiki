@@ -14,9 +14,8 @@ The following commands can be transformed:
 - `/findbiome` -> `/locate biome`
 - `/tempfly` -> use `luckperms permission context` to set temporal permission
 - `/flyspeed` -> `/attribute <player> minecraft:generic.flying_speed`
-- `/walkspeed` -> `/attribute <player> minecraft:generic.movement-speed`
+- `/walkspeed` -> `/attribute <player> minecraft:generic.movement_speed`
 - `/maxhealth` -> `/attribute <player> minecraft:generic.max_heath`
-- `/playercollision` -> `/attribute <player> minecraft:generic.max_heath`
 - `/groundclean` -> `kill @e[type=...]`
 - `/spawner` -> interact `spawner` block with `spawn egg`
 - `/spawnmob` -> `/summon`
