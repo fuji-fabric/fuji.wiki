@@ -679,7 +679,15 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> This module provides `/tpa`, `/tpahere`, `/tpaacept` and `/tpadeny` commands.
+>>> Command:
+>>> 
+>>> - /tpa
+>>> 
+>>> - /tpahere
+>>> 
+>>> - /tpaacept
+>>> 
+>>> - /tpadeny
 >>>
 >>> </td></tr></table>
 >>> 
@@ -707,7 +715,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> This module provides `/back` command.
+>>> Command: /back
 >>>
 >>> </td></tr></table>
 >>> 
@@ -735,7 +743,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> This module provides `/home` command.
+>>> Command: /home
 >>> 
 >>> 
 >>> 
@@ -756,7 +764,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> This module provides `/pvp` command.
+>>> Command: /pvp
 >>>
 >>> </td></tr></table>
 >>> 
@@ -782,6 +790,10 @@
 >>> 
 >>> 
 >>> A player can issue `/afk` command to afk manually.
+>>> 
+>>> 
+>>> 
+>>> Command: /afk
 >>> 
 >>> 
 >>> 
@@ -901,7 +913,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> This module provides `/works` command.
+>>> Command: /works
 >>> 
 >>> 
 >>> 
@@ -979,7 +991,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> This module provides `/deathlog` command.
+>>> Command: /deathlog
 >>> 
 >>> 
 >>> 
@@ -1042,7 +1054,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/workbench` command.
+>>>> Command: /workbenc
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1057,7 +1069,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/enchantment` command.
+>>>> Command: /enchantment
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1096,7 +1108,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/grindstone` command.
+>>>> Command: /grindstone
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1111,7 +1123,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/stonecutter` command.
+>>>> Command: /stonecutter
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1126,7 +1138,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/anvil` command.
+>>>> Command: /anvil
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1141,7 +1153,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/cartography` command.
+>>>> Command: /cartography
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1156,7 +1168,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/enderchest` command.
+>>>> Command: /enderchest
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1171,7 +1183,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/smithing` command.
+>>>> Command: /smithing
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1186,7 +1198,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/loom` command.
+>>>> Command: /loom
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1856,7 +1868,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/extinguish` command.
+>>>> Command: /extinguish
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1871,7 +1883,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/feed` command.
+>>>> Command: /feed
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1886,7 +1898,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/fly` command.
+>>>> Command: /fly
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1901,7 +1913,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/god` command.
+>>>> Command: /god
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1916,7 +1928,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/hat` command.
+>>>> Command: /had
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -1932,6 +1944,10 @@
 >>>> <table><tr><td>
 >>>> 
 >>>> This module provides `/sit` command, and the ability to sit by right-click any chair.
+>>>> 
+>>>> 
+>>>> 
+>>>> Command: /sit
 >>>> 
 >>>> 
 >>>> 
@@ -1979,7 +1995,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/heal` command.
+>>>> Command: /heal
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2017,7 +2033,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/more` command.
+>>>> Command: /more
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2032,7 +2048,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/ping` command.
+>>>> Command: /ping
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2047,7 +2063,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/realname` command.
+>>>> Command: /realname
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2062,7 +2078,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/nickname` command.
+>>>> Command: /nickname
 >>>> 
 >>>> 
 >>>> 
@@ -2085,7 +2101,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/repair` command.
+>>>> Command: /repair
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2115,7 +2131,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/seen` command.
+>>>> Command: /seen
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2130,7 +2146,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/suicide` command.
+>>>> Command: /suicide
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2145,7 +2161,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/top` command.
+>>>> Command: /top
 >>>> 
 >>>> 
 >>>> 
@@ -2164,7 +2180,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/send-message` command.
+>>>> Command: /send-message
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2179,7 +2195,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/send-broadcast` command.
+>>>> Command: /send-broadcast
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2194,7 +2210,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/send-actionbar` command.
+>>>> Command: /send-actionbar
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2210,6 +2226,20 @@
 >>>> <table><tr><td>
 >>>> 
 >>>> Command: /send-title
+>>>> 
+>>>> 
+>>>> 
+>>>> Argument:
+>>>> 
+>>>> - --mainTitle
+>>>> 
+>>>> - --subTitle
+>>>> 
+>>>> - --fadeInTicks
+>>>> 
+>>>> - --stayTicks
+>>>> 
+>>>> - --fadeOutTIcks
 >>>> 
 >>>> 
 >>>> 
@@ -2233,6 +2263,14 @@
 >>>> <table><tr><td>
 >>>> 
 >>>> Command: /send-toast
+>>>> 
+>>>> 
+>>>> 
+>>>> Argument:
+>>>> 
+>>>> - --icon
+>>>> 
+>>>> - --toastType
 >>>> 
 >>>> 
 >>>> 
@@ -2737,6 +2775,10 @@
 >>> 
 >>> <table><tr><td>
 >>> 
+>>> Command: /chunks
+>>> 
+>>> 
+>>> 
 >>> This module provides the `/chunks` command, which shows the `top laggy chunks` in the server.
 >>> 
 >>> 
@@ -2830,6 +2872,10 @@
 >>> <table><tr><td>
 >>> 
 >>> This module provides player skin management.
+>>> 
+>>> 
+>>> 
+>>> Command: /skin
 >>>
 >>> </td></tr></table>
 >>> 
@@ -2869,7 +2915,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> This module provides `/download` command.
+>>> Command: /download
 >>> 
 >>> 
 >>> 
@@ -2953,7 +2999,7 @@
 >>> 
 >>> <table><tr><td>
 >>> 
->>> This module provides `/head` command, so that players can buy custom-head.
+>>> Command: /head
 >>>
 >>> </td></tr></table>
 >>> 
@@ -2972,7 +3018,11 @@
 >>> 
 >>> 
 >>> 
->>> This module provides `/profiler` command to show server health status (including os, vm, cpu, ram, tps, mspt and gc)
+>>> This module shows server health status (including os, vm, cpu, ram, tps, mspt and gc)
+>>> 
+>>> 
+>>> 
+>>> Command: /profiler
 >>>
 >>> </td></tr></table>
 >>> 
@@ -3483,6 +3533,10 @@
 >>>> <table><tr><td>
 >>>> 
 >>>> Provides a unified `attachment` facility, which can attach any `data` to any `object`.
+>>>> 
+>>>> 
+>>>> 
+>>>> Command: /attachment
 >>>> 
 >>>> 
 >>>> 

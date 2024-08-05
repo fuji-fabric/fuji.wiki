@@ -145,27 +145,27 @@
       }
     },
     "tpa": {
-      "Tpa@class-documentation": "This module provides `/tpa`, `/tpahere`, `/tpaacept` and `/tpadeny` commands.\n",
+      "Tpa@class-documentation": "Command:\n- /tpa\n- /tpahere\n- /tpaacept\n- /tpadeny\n\n",
       "enable": false,
       "timeout@field-documentation": "Tpa request expiration duration. unit is second",
       "timeout": 300
     },
     "back": {
-      "Back@class-documentation": "This module provides `/back` command.\n",
+      "Back@class-documentation": "Command: /back\n",
       "enable": false,
       "ignore_distance@field-documentation": "If the player\u0027s teleportation destination is close enough, we ignore this telepotation.",
       "ignore_distance": 32.0
     },
     "home": {
-      "Home@class-documentation": "This module provides `/home` command.\n\nMeta:\n- Integer `fuji.home.home_limit` # The home number per player limit.\n",
+      "Home@class-documentation": "Command: /home\n\nMeta:\n- Integer `fuji.home.home_limit` # The home number per player limit.\n",
       "enable": false
     },
     "pvp": {
-      "Pvp@class-documentation": "This module provides `/pvp` command.\n",
+      "Pvp@class-documentation": "Command: /pvp\n",
       "enable": false
     },
     "afk": {
-      "Afk@class-documentation": "This module provides afk detection.\n\nIf a player is idle long enough, he will be marked as afk state.\nA afk player will display in `tab list`.\n\nA player can issue `/afk` command to afk manually.\n\nNote:\n- There is no protect for a `afk player`\n\n",
+      "Afk@class-documentation": "This module provides afk detection.\n\nIf a player is idle long enough, he will be marked as afk state.\nA afk player will display in `tab list`.\n\nA player can issue `/afk` command to afk manually.\n\nCommand: /afk\n\nNote:\n- There is no protect for a `afk player`\n\n",
       "enable": false,
       "format@field-documentation": "The tab-name format when a player is afk",
       "format": "\u003cgray\u003e[AFK] %player:displayname_visual%",
@@ -254,7 +254,7 @@
       }
     },
     "works": {
-      "Works@class-documentation": "This module provides `/works` command.\n\nA `work` means a project (a building, a red-stone device ...) that crafted by a player.\n\n`work` types:\n- `Non-production work`: the project don\u0027t produce any resource (e.g. bone, string, coal).\n- `Production work`: the project produce some resource.\n     For a production-work, fuji provides the `production sample` to count the `hopper` and `minecart-hopper`\n\nNote:\n- You can use the `production counter` provided by `production work` to sample the output.\n- This module works with `carpet-fabric`\u0027s `hopper counter`. You can use both of them at the same time.\n- The hopper counter provided by this module will not `destroy the item`.\n\n",
+      "Works@class-documentation": "Command: /works\n\nA `work` means a project (a building, a red-stone device ...) that crafted by a player.\n\n`work` types:\n- `Non-production work`: the project don\u0027t produce any resource (e.g. bone, string, coal).\n- `Production work`: the project produce some resource.\n     For a production-work, fuji provides the `production sample` to count the `hopper` and `minecart-hopper`\n\nNote:\n- You can use the `production counter` provided by `production work` to sample the output.\n- This module works with `carpet-fabric`\u0027s `hopper counter`. You can use both of them at the same time.\n- The hopper counter provided by this module will not `destroy the item`.\n\n",
       "enable": false,
       "sample_time_ms@field-documentation": "For a production-work, how long should we sample it ?",
       "sample_time_ms": 3600000,
@@ -264,18 +264,18 @@
       "sample_counter_top_n": 20
     },
     "deathlog": {
-      "DeathLog@class-documentation": "This module provides `/deathlog` command.\n\nLog player\u0027s inventory when he die, so that we can restore his inventory later.\n\nUsage:\n- If you want to query the death logs for player `Steve`: `/deathlog view Steve`\n- If you want to restore **the death log indexed 0 from `Steve`** for player `Steve`: `/deathlog restore Steve 0 Steve`\n\n",
+      "DeathLog@class-documentation": "Command: /deathlog\n\nLog player\u0027s inventory when he die, so that we can restore his inventory later.\n\nUsage:\n- If you want to query the death logs for player `Steve`: `/deathlog view Steve`\n- If you want to restore **the death log indexed 0 from `Steve`** for player `Steve`: `/deathlog restore Steve 0 Steve`\n\n",
       "enable": false
     },
     "functional": {
       "Functional@class-documentation": "This module provides commands to open `remote functional blocks`.\n\nFunctional blocks:\n- /workbench\n- /enchantment\n- /grindstone\n- /stonecutter\n- /anvil\n- /cartography\n- /enderchest\n- /smithing\n- /loom\n\n",
       "enable": false,
       "workbench": {
-        "Workbench@class-documentation": "This module provides `/workbench` command.",
+        "Workbench@class-documentation": "Command: /workbenc",
         "enable": true
       },
       "enchantment": {
-        "Enchantment@class-documentation": "This module provides `/enchantment` command.",
+        "Enchantment@class-documentation": "Command: /enchantment",
         "enable": true,
         "override_power@field-documentation": "Should we override the power of proviers for the opened enchant table?",
         "override_power": {
@@ -285,31 +285,31 @@
         }
       },
       "grindstone": {
-        "GrindStone@class-documentation": "This module provides `/grindstone` command.",
+        "GrindStone@class-documentation": "Command: /grindstone",
         "enable": true
       },
       "stonecutter": {
-        "StoneCutter@class-documentation": "This module provides `/stonecutter` command.",
+        "StoneCutter@class-documentation": "Command: /stonecutter",
         "enable": true
       },
       "anvil": {
-        "Anvil@class-documentation": "This module provides `/anvil` command.",
+        "Anvil@class-documentation": "Command: /anvil",
         "enable": true
       },
       "cartography": {
-        "Cartography@class-documentation": "This module provides `/cartography` command.",
+        "Cartography@class-documentation": "Command: /cartography",
         "enable": true
       },
       "enderchest": {
-        "EnderChest@class-documentation": "This module provides `/enderchest` command.",
+        "EnderChest@class-documentation": "Command: /enderchest",
         "enable": true
       },
       "smithing": {
-        "Smithing@class-documentation": "This module provides `/smithing` command.",
+        "Smithing@class-documentation": "Command: /smithing",
         "enable": true
       },
       "loom": {
-        "Loom@class-documentation": "This module provides `/loom` command.",
+        "Loom@class-documentation": "Command: /loom",
         "enable": true
       }
     },
@@ -439,27 +439,27 @@
         "enable": true
       },
       "extinguish": {
-        "Extinguish@class-documentation": "This module provides `/extinguish` command.",
+        "Extinguish@class-documentation": "Command: /extinguish",
         "enable": true
       },
       "feed": {
-        "Feed@class-documentation": "This module provides `/feed` command.",
+        "Feed@class-documentation": "Command: /feed",
         "enable": true
       },
       "fly": {
-        "Fly@class-documentation": "This module provides `/fly` command.",
+        "Fly@class-documentation": "Command: /fly",
         "enable": true
       },
       "god": {
-        "God@class-documentation": "This module provides `/god` command.",
+        "God@class-documentation": "Command: /god",
         "enable": true
       },
       "hat": {
-        "Hat@class-documentation": "This module provides `/hat` command.",
+        "Hat@class-documentation": "Command: /had",
         "enable": true
       },
       "sit": {
-        "Sit@class-documentation": "This module provides `/sit` command, and the ability to sit by right-click any chair.\n\nNote:\n- You can only right-click to sit on the ChairBlock/SlabBlock.\n- You can sit on any block using `/sit` command, like, sitting on the bed...\n\n",
+        "Sit@class-documentation": "This module provides `/sit` command, and the ability to sit by right-click any chair.\n\nCommand: /sit\n\nNote:\n- You can only right-click to sit on the ChairBlock/SlabBlock.\n- You can sit on any block using `/sit` command, like, sitting on the bed...\n\n",
         "enable": true,
         "allow_right_click_sit": true,
         "allow_sneaking_to_sit": false,
@@ -468,7 +468,7 @@
         "max_distance_to_sit": -1
       },
       "heal": {
-        "Heal@class-documentation": "This module provides `/heal` command.",
+        "Heal@class-documentation": "Command: /heal",
         "enable": true
       },
       "lore": {
@@ -476,23 +476,23 @@
         "enable": true
       },
       "more": {
-        "More@class-documentation": "This module provides `/more` command.",
+        "More@class-documentation": "Command: /more",
         "enable": true
       },
       "ping": {
-        "Ping@class-documentation": "This module provides `/ping` command.",
+        "Ping@class-documentation": "Command: /ping",
         "enable": true
       },
       "realname": {
-        "Realname@class-documentation": "This module provides `/realname` command.",
+        "Realname@class-documentation": "Command: /realname",
         "enable": true
       },
       "nickname": {
-        "Nickname@class-documentation": "This module provides `/nickname` command.\n\nTips:\n- You can query real name using `realname module`\n- To show the `nickname`, you need to use `%player:displayname%` or `%player:displayname_visual%` placeholders.\n\n",
+        "Nickname@class-documentation": "Command: /nickname\n\nTips:\n- You can query real name using `realname module`\n- To show the `nickname`, you need to use `%player:displayname%` or `%player:displayname_visual%` placeholders.\n\n",
         "enable": true
       },
       "repair": {
-        "Repair@class-documentation": "This module provides `/repair` command.",
+        "Repair@class-documentation": "Command: /repair",
         "enable": true
       },
       "reply": {
@@ -500,35 +500,35 @@
         "enable": true
       },
       "seen": {
-        "Seen@class-documentation": "This module provides `/seen` command.",
+        "Seen@class-documentation": "Command: /seen",
         "enable": true
       },
       "suicide": {
-        "Suicide@class-documentation": "This module provides `/suicide` command.",
+        "Suicide@class-documentation": "Command: /suicide",
         "enable": true
       },
       "top": {
-        "Top@class-documentation": "This module provides `/top` command.\n\nGo up to the ground conveniently !\n",
+        "Top@class-documentation": "Command: /top\n\nGo up to the ground conveniently !\n",
         "enable": true
       },
       "send_message": {
-        "SendMessage@class-documentation": "This module provides `/send-message` command.\n",
+        "SendMessage@class-documentation": "Command: /send-message\n",
         "enable": true
       },
       "send_broadcast": {
-        "SendBroadcast@class-documentation": "This module provides `/send-broadcast` command.\n",
+        "SendBroadcast@class-documentation": "Command: /send-broadcast\n",
         "enable": true
       },
       "send_actionbar": {
-        "SendActionBar@class-documentation": "This module provides `/send-actionbar` command.\n",
+        "SendActionBar@class-documentation": "Command: /send-actionbar\n",
         "enable": true
       },
       "send_title": {
-        "SendTitle@class-documentation": "Command: /send-title\n\nExample 1: `/send-title SakuraWald --mainTitle \"\u003crainbow\u003eHello\" --subTitle \"\u003cblue\u003eWorld\" --fadeInTicks 60 --stayTicks 60 --fadeOutTicks 60`\n\nExample 2: `/foreach send-title SakuraWald --mainTitle \"\u003crainbow\u003eHello %player:name%\"`\n\n",
+        "SendTitle@class-documentation": "Command: /send-title\n\nArgument:\n- --mainTitle\n- --subTitle\n- --fadeInTicks\n- --stayTicks\n- --fadeOutTIcks\n\nExample 1: `/send-title SakuraWald --mainTitle \"\u003crainbow\u003eHello\" --subTitle \"\u003cblue\u003eWorld\" --fadeInTicks 60 --stayTicks 60 --fadeOutTicks 60`\n\nExample 2: `/foreach send-title SakuraWald --mainTitle \"\u003crainbow\u003eHello %player:name%\"`\n\n",
         "enable": true
       },
       "send_toast": {
-        "SendToast@class-documentation": "Command: /send-toast\n\nExample 1: `/send-toast Steve --icon minecraft:golden_axe --toastType GOAL \u003crainbow\u003e hello %player:name%`\n\n",
+        "SendToast@class-documentation": "Command: /send-toast\n\nArgument:\n- --icon\n- --toastType\n\nExample 1: `/send-toast Steve --icon minecraft:golden_axe --toastType GOAL \u003crainbow\u003e hello %player:name%`\n\n",
         "enable": true
       },
       "trashcan": {
@@ -654,7 +654,7 @@
       }
     },
     "top_chunks": {
-      "TopChunks@class-documentation": "This module provides the `/chunks` command, which shows the `top laggy chunks` in the server.\n\nThe output is a score list, each score means a chunk, and how laggy the chunk is. (Large score means more laggy)\n",
+      "TopChunks@class-documentation": "Command: /chunks\n\nThis module provides the `/chunks` command, which shows the `top laggy chunks` in the server.\n\nThe output is a score list, each score means a chunk, and how laggy the chunk is. (Large score means more laggy)\n",
       "enable": false,
       "top": {
         "Top@class-documentation": "The `top chunks` to show in `/chunks` command",
@@ -727,7 +727,7 @@
       }
     },
     "skin": {
-      "Skin@class-documentation": "This module provides player skin management.\n",
+      "Skin@class-documentation": "This module provides player skin management.\n\nCommand: /skin\n\n",
       "enable": false,
       "default_skin@field-documentation": "The `default skin` used for player who has no skin set.",
       "default_skin@skip-walk": "mojang type",
@@ -767,7 +767,7 @@
       ]
     },
     "world_downloader": {
-      "WorldDownloader@class-documentation": "This module provides `/download` command.\n\nThis command allows to downlaod nearby chunks around a player.\n\nUse-case: if a player wants to download his buildings, or just want to download the redstone-structure\nso that he can debug in his single-player world.\n",
+      "WorldDownloader@class-documentation": "Command: /download\n\nThis command allows to downlaod nearby chunks around a player.\n\nUse-case: if a player wants to download his buildings, or just want to download the redstone-structure\nso that he can debug in his single-player world.\n",
       "enable": false,
       "url_format@field-documentation": "The url format used to broadcast",
       "url_format": "http://example.com:%port%%path%",
@@ -782,11 +782,11 @@
       "enable": false
     },
     "head": {
-      "Head@class-documentation": "This module provides `/head` command, so that players can buy custom-head.\n",
+      "Head@class-documentation": "Command: /head\n",
       "enable": false
     },
     "profiler": {
-      "Profiler@class-documentation": "Enable this module requires `spark` mod installed.\n\nThis module provides `/profiler` command to show server health status (including os, vm, cpu, ram, tps, mspt and gc)\n",
+      "Profiler@class-documentation": "Enable this module requires `spark` mod installed.\n\nThis module shows server health status (including os, vm, cpu, ram, tps, mspt and gc)\n\nCommand: /profiler\n",
       "enable": false
     },
     "tester": {
@@ -889,7 +889,7 @@
         "enable": true
       },
       "attachment": {
-        "Attachment@class-documentation": "Provides a unified `attachment` facility, which can attach any `data` to any `object`.\n\nExample 1: `/attachment set news today hello world`\n\nExample 2: `/attachment get news today`\n\nCommand: /attachment\n\n",
+        "Attachment@class-documentation": "Provides a unified `attachment` facility, which can attach any `data` to any `object`.\n\nCommand: /attachment\n\nExample 1: `/attachment set news today hello world`\n\nExample 2: `/attachment get news today`\n\nCommand: /attachment\n\n",
         "enable": true
       },
       "shell": {
