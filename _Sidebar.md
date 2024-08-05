@@ -2,5 +2,6 @@
 * [Concept](./Concept)
 * [Configuration](./Configuration)
 * [Permission & Meta](./PermissionAndMeta)
+* [Transformer](./Transformer)
 * [Development](./Development)
 * [FAQ](./FAQ)
