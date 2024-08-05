@@ -404,7 +404,7 @@
       ]
     },
     "command_attachment": {
-      "CommandAttachment@class-documentation": "Allows you to `attch` commands to `item stack` !\n\nCommand: /command-attachment\n\nArgument:\n- --interactType\n- --maxUseTimes\n- --executeAsConsole\n- --destroyItem\n\nExample 1:\nCreate a magic-stick, which will heal the player when left-click/right-click it.\n```\nHold a `stick` item in your main hand.\nIssue command: /command-attachment attach-one heal\n```\n\nExample 2:\nCreate a magic-stick, give you dimaond when left click (with use limit 3 times), give you gold when right click (with use limit 5 times).\n```\nHold a `stick` item in your main hand.\nIssue command: /command-attachment attach-one --maxUseTimes 3 --interactType LEFT give %player:name% minecraft:diamond 1\nIssue command: /command-attachment attach-one --maxUseTimes 5 --interactType RIGHT give %player:name% minecraft:gold_ingot 1\n```\n\nExample 3: query the `attached commands` in the mainhand item.\n\nExample 4: a magic-stick, each click gives you an apple, don\u0027t destory if run out the times.\n```\nIssue command: /command-attachment attach-one --maxUseTimes 3 --destroyItem false give %player:name% minecraft:apple 1\n```\n\nExample 5: a magic-stick, which teleports the player to a specific destination.\n```\nIssue command: /command-attachment attach-one execute in minecraft:overworld run teleport %player:name% 0 64 0\n```\n\nTips:\n- You can sue `attached commands` to create some `magic items`: give player items, teleport player to target destination, execute routine commands, and more...\n\n\nNote:\n- If you hold `stick * 64` in your mainhand, then all the sticks share the same `attached commands`.\n\n",
+      "CommandAttachment@class-documentation": "Allows you to `attch` commands to `item stack` !\n\nCommand: /command-attachment\n\nArgument:\n- --interactType\n- --executeAsType\n- --maxUseTimes\n- --destroyItem\n\nExample 1:\nCreate a magic-stick, which will heal the player when left-click/right-click it.\n```\nHold a `stick` item in your main hand.\nIssue command: /command-attachment attach-one heal\n```\n\nExample 2:\nCreate a magic-stick, give you dimaond when left click (with use limit 3 times), give you gold when right click (with use limit 5 times).\n```\nHold a `stick` item in your main hand.\nIssue command: /command-attachment attach-one --maxUseTimes 3 --interactType LEFT give %player:name% minecraft:diamond 1\nIssue command: /command-attachment attach-one --maxUseTimes 5 --interactType RIGHT give %player:name% minecraft:gold_ingot 1\n```\n\nExample 3: query the `attached commands` in the mainhand item. -\u003e `/command-attachment query`\n\nExample 4: a magic-stick, each click gives you an apple, don\u0027t destory if run out the times.\n```\nIssue command: /command-attachment attach-one --maxUseTimes 3 --destroyItem false give %player:name% minecraft:apple 1\n```\n\nExample 5: a magic-stick, which teleports the player to a specific destination.\n```\nIssue command: /command-attachment attach-one execute in minecraft:overworld run teleport %player:name% 0 64 0\n```\n\nTips:\n- You can sue `attached commands` to create some `magic items`: give player items, teleport player to target destination, execute routine commands, and more...\n\n\nNote:\n- If you hold `stick * 64` in your mainhand, then all the sticks share the same `attached commands`.\n\n",
       "enable": false
     },
     "command_interactive": {
@@ -512,15 +512,23 @@
         "enable": true
       },
       "send_message": {
-        "SendMessage@class-documentation": "This module provides `/sendmessage` command.\n",
+        "SendMessage@class-documentation": "This module provides `/send-message` command.\n",
         "enable": true
       },
       "send_broadcast": {
-        "SendBroadcast@class-documentation": "This module provides `/sendbroadcast` command.\n",
+        "SendBroadcast@class-documentation": "This module provides `/send-broadcast` command.\n",
         "enable": true
       },
       "send_actionbar": {
-        "SendActionBar@class-documentation": "This module provides `/sendactionbar` command.\n",
+        "SendActionBar@class-documentation": "This module provides `/send-actionbar` command.\n",
+        "enable": true
+      },
+      "send_title": {
+        "SendTitle@class-documentation": "Command: /send-title\n\nExample 1: `/send-title SakuraWald --mainTitle \"\u003crainbow\u003eHello\" --subTitle \"\u003cblue\u003eWorld\" --fadeInTicks 60 --stayTicks 60 --fadeOutTicks 60`\n\nExample 2: `/foreach send-title SakuraWald --mainTitle \"\u003crainbow\u003eHello %player:name%\"`\n\n",
+        "enable": true
+      },
+      "send_toast": {
+        "SendToast@class-documentation": "Command: /send-toast\n\nExample 1: `/send-toast Steve --icon minecraft:golden_axe --toastType GOAL \u003crainbow\u003e hello %player:name%`\n\n",
         "enable": true
       },
       "trashcan": {
@@ -534,6 +542,26 @@
       "warp": {
         "Warp@class-documentation": "Command: /warp",
         "enable": true
+      },
+      "burn": {
+        "Burn@class-documentation": "Command: /burn",
+        "enable": true
+      },
+      "help_op": {
+        "HelpOp@class-documentation": "Command: /helpop",
+        "enable": true
+      },
+      "near": {
+        "Near@class-documentation": "Command: /near",
+        "enable": true
+      },
+      "jump": {
+        "Jump@class-documentation": "Command: /jump",
+        "enable": true
+      },
+      "compass": {
+        "Compass@class-documentation": "Command: /compass",
+        "enable": true
       }
     },
     "command_spy": {
@@ -541,26 +569,26 @@
       "enable": false
     },
     "command_event": {
-      "CommandEvent@class-documentation": "This module allows the `server` to execute commands after an `event` occurs.\n\nExample 1:\nLet\u0027s say you want to send broadcast and set random spawnpoint of a newbie player.\nYou can write the command list in player first join event\n```\n\"on_player_first_joined\": {\n  \"command_list\": [\n    \"sendbroadcast \u003clight_purple\u003eWelcome new player %player:name% to join us!\",\n    \"execute as %player:name% run rtp\",\n    \"delay 10 spawnpoint %player:name%\"\n  ]\n},\n```\n\nExample 2:\nYou want to give a `kit` to a newbie player.\n```\n\"on_player_first_joined\": {\n  \"command_list\": [\n    \"kit give %player:name% \u003ckit-name\u003e\"\n  ]\n},\n```\n\nNote:\n- You can use placeholders provided by `placeholder module`.\n\n",
+      "CommandEvent@class-documentation": "This module allows the `server` to execute commands after an `event` occurs.\n\nExample 1:\nLet\u0027s say you want to send broadcast and set random spawnpoint of a newbie player.\nYou can write the command list in player first join event\n```\n\"on_player_first_joined\": {\n  \"command_list\": [\n    \"send-broadcast \u003clight_purple\u003eWelcome new player %player:name% to join us!\",\n    \"execute as %player:name% run rtp\",\n    \"delay 10 spawnpoint %player:name%\"\n  ]\n},\n```\n\nExample 2:\nYou want to give a `kit` to a newbie player.\n```\n\"on_player_first_joined\": {\n  \"command_list\": [\n    \"kit give %player:name% \u003ckit-name\u003e\"\n  ]\n},\n```\n\nNote:\n- You can use placeholders provided by `placeholder module`.\n\n",
       "enable": false,
       "event": {
         "on_player_death": {
           "command_list@skip-walk": "list type",
           "command_list": [
-            "sendmessage %player:name% you just die."
+            "send-message %player:name% you just die."
           ]
         },
         "after_player_break_block": {
           "command_list@skip-walk": "list type",
           "command_list": [
-            "sendmessage %player:name% you just break a block.",
+            "send-message %player:name% you just break a block.",
             "experience add %player:name% %fuji:random 2 8%"
           ]
         },
         "after_player_place_block": {
           "command_list@skip-walk": "list type",
           "command_list": [
-            "sendmessage %player:name% you just place a block."
+            "send-message %player:name% you just place a block."
           ]
         },
         "after_player_respawn": {
@@ -572,25 +600,25 @@
         "after_player_change_world": {
           "command_list@skip-walk": "list type",
           "command_list": [
-            "sendmessage %player:name% You are in %world:id% now!"
+            "send-message %player:name% You are in %world:id% now!"
           ]
         },
         "on_player_first_joined": {
           "command_list@skip-walk": "list type",
           "command_list": [
-            "sendbroadcast \u003crainbow\u003ewelcome new player %player:name% to join us!"
+            "send-broadcast \u003crainbow\u003ewelcome new player %player:name% to join us!"
           ]
         },
         "on_player_joined": {
           "command_list@skip-walk": "list type",
           "command_list": [
-            "sendmessage %player:name% welcome to the server."
+            "send-message %player:name% welcome to the server."
           ]
         },
         "on_player_left": {
           "command_list@skip-walk": "list type",
           "command_list": [
-            "sendbroadcast %player:name% left the server."
+            "send-broadcast %player:name% left the server."
           ]
         }
       }
@@ -841,7 +869,7 @@
       "CommandMeta@class-documentation": "This module provides commands to run commands to run commands to run commands...\n\n",
       "enable": false,
       "run": {
-        "Run@class-documentation": "This module provides `/run` command, which can run a `command` with `context`.\n\nExample 1\nGive random diamonds to all online players: `/run as console give @a minecraft:diamond %fuji:random 8 32%`\n\nExample 2\nGive all online players random diamonds: `/run as console foreach give %fuji:escape player:name% minecraft:diamond %fuji:escape fuji:random 8 32%`\n\nExample 3\nExecute as a player, to run other commands. (Similar to `/execute as ...`): `/run as player Steve back`\n\n",
+        "Run@class-documentation": "This module provides `/run` command, which can run a `command` with `context`.\n\nExample 1\nGive random diamonds to all online players: `/run as console give @a minecraft:diamond %fuji:random 8 32%`\n\nExample 2\nGive all online players random diamonds: `/run as console foreach give %fuji:escape player:name% minecraft:diamond %fuji:escape fuji:random 8 32%`\n\nExample 3\nExecute as a player, to run other commands. (Similar to `/execute as ...`): `/run as player Steve back`\n\nExample 4\nExecute as fake-op: `/run as fake-op Steve give %player:name% minecraft:apple 1`\n\n",
         "enable": true
       },
       "for_each": {
@@ -857,7 +885,7 @@
         "enable": true
       },
       "json": {
-        "Json@class-documentation": "Provides a unified `json editor`.\n\nExample 1: `/json read \"config/fuji/config.json\" \"$.common.quartz.logger_level\"`\n\nExample 2: `/json read \"config/fuji/config.json\" \"$.modules.keys()\"`\n\nExample 3: `/json write \"config/fuji/config.json\" \"$.common.quartz.logger_level\"` NULL null\n\nNote:\n- You can see more about `json path`: https://goessner.net/articles/JsonPath/\n\nCommand: /json\n\n",
+        "Json@class-documentation": "Provides a unified `json editor`.\n\nExample 1: `/json read \"config/fuji/config.json\" \"$.common.quartz.logger_level\"`\n\nExample 2: `/json read \"config/fuji/config.json\" \"$.modules.keys()\"`\n\nExample 3: `/json write \"config/fuji/config.json\" \"$.common.quartz.logger_level\" NULL null`\n\nNote:\n- You can see more about `json path`: https://goessner.net/articles/JsonPath/\n\nCommand: /json\n\n",
         "enable": true
       },
       "attachment": {

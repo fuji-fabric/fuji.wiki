@@ -1581,9 +1581,9 @@
 >>> 
 >>> - --interactType
 >>> 
->>> - --maxUseTimes
+>>> - --executeAsType
 >>> 
->>> - --executeAsConsole
+>>> - --maxUseTimes
 >>> 
 >>> - --destroyItem
 >>> 
@@ -1619,7 +1619,7 @@
 >>> 
 >>> 
 >>> 
->>> Example 3: query the `attached commands` in the mainhand item.
+>>> Example 3: query the `attached commands` in the mainhand item. -> `/command-attachment query`
 >>> 
 >>> 
 >>> 
@@ -2164,7 +2164,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/sendmessage` command.
+>>>> This module provides `/send-message` command.
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2179,7 +2179,7 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/sendbroadcast` command.
+>>>> This module provides `/send-broadcast` command.
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2194,7 +2194,49 @@
 >>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> This module provides `/sendactionbar` command.
+>>>> This module provides `/send-actionbar` command.
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **send_title**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Command: /send-title
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 1: `/send-title SakuraWald --mainTitle "<rainbow>Hello" --subTitle "<blue>World" --fadeInTicks 60 --stayTicks 60 --fadeOutTicks 60`
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 2: `/foreach send-title SakuraWald --mainTitle "<rainbow>Hello %player:name%"`
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **send_toast**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Command: /send-toast
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 1: `/send-toast Steve --icon minecraft:golden_axe --toastType GOAL <rainbow> hello %player:name%`
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -2291,6 +2333,81 @@
 >>>> 
 >>>> 
 >>> 
+>>>> **burn**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Command: /burn
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **help_op**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Command: /helpop
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **near**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Command: /near
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **jump**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Command: /jump
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **compass**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Command: /compass
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>> 
 >> 
 >>> **command_spy**
 >>>  `module`
@@ -2328,7 +2445,7 @@
 >>> 
 >>>   "command_list": [
 >>> 
->>>     "sendbroadcast <light_purple>Welcome new player %player:name% to join us!",
+>>>     "send-broadcast <light_purple>Welcome new player %player:name% to join us!",
 >>> 
 >>>     "execute as %player:name% run rtp",
 >>> 
@@ -2378,7 +2495,7 @@
 >>>>> **on_player_death**
 >>>>> 
 >>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% you just die."]
+>>>>> "command_list": ["send-message %player:name% you just die."]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2386,7 +2503,7 @@
 >>>>> **after_player_break_block**
 >>>>> 
 >>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% you just break a block.","experience add %player:name% %fuji:random 2 8%"]
+>>>>> "command_list": ["send-message %player:name% you just break a block.","experience add %player:name% %fuji:random 2 8%"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2394,7 +2511,7 @@
 >>>>> **after_player_place_block**
 >>>>> 
 >>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% you just place a block."]
+>>>>> "command_list": ["send-message %player:name% you just place a block."]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2410,7 +2527,7 @@
 >>>>> **after_player_change_world**
 >>>>> 
 >>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% You are in %world:id% now!"]
+>>>>> "command_list": ["send-message %player:name% You are in %world:id% now!"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2418,7 +2535,7 @@
 >>>>> **on_player_first_joined**
 >>>>> 
 >>>>> ```json
->>>>> "command_list": ["sendbroadcast <rainbow>welcome new player %player:name% to join us!"]
+>>>>> "command_list": ["send-broadcast <rainbow>welcome new player %player:name% to join us!"]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2426,7 +2543,7 @@
 >>>>> **on_player_joined**
 >>>>> 
 >>>>> ```json
->>>>> "command_list": ["sendmessage %player:name% welcome to the server."]
+>>>>> "command_list": ["send-message %player:name% welcome to the server."]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -2434,7 +2551,7 @@
 >>>>> **on_player_left**
 >>>>> 
 >>>>> ```json
->>>>> "command_list": ["sendbroadcast %player:name% left the server."]
+>>>>> "command_list": ["send-broadcast %player:name% left the server."]
 >>>>> ```
 >>>>> 
 >>>>> 
@@ -3215,6 +3332,12 @@
 >>>> Example 3
 >>>> 
 >>>> Execute as a player, to run other commands. (Similar to `/execute as ...`): `/run as player Steve back`
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 4
+>>>> 
+>>>> Execute as fake-op: `/run as fake-op Steve give %player:name% minecraft:apple 1`
 >>>>
 >>>> </td></tr></table>
 >>>> 
@@ -3334,7 +3457,7 @@
 >>>> 
 >>>> 
 >>>> 
->>>> Example 3: `/json write "config/fuji/config.json" "$.common.quartz.logger_level"` NULL null
+>>>> Example 3: `/json write "config/fuji/config.json" "$.common.quartz.logger_level" NULL null`
 >>>> 
 >>>> 
 >>>> 
