@@ -864,6 +864,10 @@
       "Kit@class-documentation": "\nCommand: /kit\n\n",
       "enable": false
     },
+    "temp_ban": {
+      "TempBan@class-documentation": "Command: /temp-ban\n\nExample 1: `/temp-ban player Steve 12h30m15s bad boy`\n\n",
+      "enable": false
+    },
     "command_meta": {
       "CommandMeta@class-documentation": "This module provides commands to run commands to run commands to run commands...\n\n",
       "enable": false,

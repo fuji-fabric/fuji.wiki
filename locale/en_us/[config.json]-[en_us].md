@@ -3346,6 +3346,25 @@
 >>> 
 >>> 
 >> 
+>>> **temp_ban**
+>>>  `module`
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> Command: /temp-ban
+>>> 
+>>> 
+>>> 
+>>> Example 1: `/temp-ban player Steve 12h30m15s bad boy`
+>>>
+>>> </td></tr></table>
+>>> 
+>>> ```json
+>>> "enable": false
+>>> ```
+>>> 
+>>> 
+>> 
 >>> **command_meta**
 >>>  `module`
 >>> 
