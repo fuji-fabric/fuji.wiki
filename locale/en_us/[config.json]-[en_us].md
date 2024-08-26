@@ -19,6 +19,8 @@
 > - Most of the configuration files use `.json` file format, so you might want to use a better `text-editor` to highlight the file.
 > 
 >   A good editor for json is `visual studio code`: [Visual Studio Code - Web Online Editor](https://vscode.dev/)
+> 
+> - Some files are saved as `vanilla minecraft NBT format`, you can use the [Onlien NBT Editor](https://www.brandonfowler.me/nbtreader/)
 >
 > </td></tr></table>
 > 
@@ -592,7 +594,7 @@
 >>>> 
 >>>> 
 >>>> ```json
->>>> "footer": ["<#FFA1F5>-----------------<newline>TPS: %server:tps_colored% PING: %player:ping_colored%<newline><rainbow>Memory: %server:used_ram%/%server:max_ram% MB<newline>%fuji:rotate Welcome to the server. %","<#FFA1F5>-----------------<newline><rainbow>This is another one"]
+>>>> "footer": ["<#FFA1F5>-----------------<newline>TPS: %server:tps_colored% PING: %player:ping_colored%<newline><rainbow>Memory: %server:used_ram%/%server:max_ram% MB<newline>%fuji:rotate Welcome to the server. %"]
 >>>> ```
 >>>> 
 >>>> 
@@ -1858,7 +1860,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -1873,7 +1875,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -1888,7 +1890,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -1903,7 +1905,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -1918,7 +1920,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -1933,7 +1935,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -1960,7 +1962,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2000,7 +2002,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2023,7 +2025,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2038,7 +2040,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2053,7 +2055,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2068,7 +2070,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2091,7 +2093,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2106,7 +2108,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2121,7 +2123,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2136,7 +2138,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2151,7 +2153,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2170,7 +2172,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2185,7 +2187,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2200,7 +2202,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2215,7 +2217,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2252,7 +2254,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2279,7 +2281,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2294,7 +2296,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2351,7 +2353,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2366,7 +2368,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2381,7 +2383,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2396,7 +2398,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2411,7 +2413,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2426,7 +2428,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 
@@ -2441,7 +2443,7 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> ```json
->>>> "enable": true
+>>>> "enable": false
 >>>> ```
 >>>> 
 >>>> 

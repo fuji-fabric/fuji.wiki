@@ -1,5 +1,5 @@
 {
-  "ConfigModel@class-documentation": "Welcome to fuji-fabric \u0027s official documentation.\n\nTips:\n- The `quote bar` on the left side of your browser \u003d the strucutre nested level. You can see which level you are in.\n- You can press `CTRL + F` keys in your keyboard, and search any `configuration key` that you want to konw.\n- If anything is unclear, please create an issue in github.\n\nNote:\n- Most of the configuration files use `.json` file format, so you might want to use a better `text-editor` to highlight the file.\n  A good editor for json is `visual studio code`: [Visual Studio Code - Web Online Editor](https://vscode.dev/)\n\n",
+  "ConfigModel@class-documentation": "Welcome to fuji-fabric \u0027s official documentation.\n\nTips:\n- The `quote bar` on the left side of your browser \u003d the strucutre nested level. You can see which level you are in.\n- You can press `CTRL + F` keys in your keyboard, and search any `configuration key` that you want to konw.\n- If anything is unclear, please create an issue in github.\n\nNote:\n- Most of the configuration files use `.json` file format, so you might want to use a better `text-editor` to highlight the file.\n  A good editor for json is `visual studio code`: [Visual Studio Code - Web Online Editor](https://vscode.dev/)\n- Some files are saved as `vanilla minecraft NBT format`, you can use the [Onlien NBT Editor](https://www.brandonfowler.me/nbtreader/)\n\n",
   "common": {
     "Common@class-documentation": "Common options for this mod, which will influence `all modules`.\n",
     "quartz": {
@@ -125,8 +125,7 @@
         ],
         "footer@skip-walk": "list type",
         "footer": [
-          "\u003c#FFA1F5\u003e-----------------\u003cnewline\u003eTPS: %server:tps_colored% PING: %player:ping_colored%\u003cnewline\u003e\u003crainbow\u003eMemory: %server:used_ram%/%server:max_ram% MB\u003cnewline\u003e%fuji:rotate Welcome to the server. %",
-          "\u003c#FFA1F5\u003e-----------------\u003cnewline\u003e\u003crainbow\u003eThis is another one"
+          "\u003c#FFA1F5\u003e-----------------\u003cnewline\u003eTPS: %server:tps_colored% PING: %player:ping_colored%\u003cnewline\u003e\u003crainbow\u003eMemory: %server:used_ram%/%server:max_ram% MB\u003cnewline\u003e%fuji:rotate Welcome to the server. %"
         ]
       },
       "sort": {
@@ -436,31 +435,31 @@
       "enable": false,
       "bed": {
         "Bed@class-documentation": "This module provides `/bed` command, which teleports the player to his bed.",
-        "enable": true
+        "enable": false
       },
       "extinguish": {
         "Extinguish@class-documentation": "Command: /extinguish",
-        "enable": true
+        "enable": false
       },
       "feed": {
         "Feed@class-documentation": "Command: /feed",
-        "enable": true
+        "enable": false
       },
       "fly": {
         "Fly@class-documentation": "Command: /fly",
-        "enable": true
+        "enable": false
       },
       "god": {
         "God@class-documentation": "Command: /god",
-        "enable": true
+        "enable": false
       },
       "hat": {
         "Hat@class-documentation": "Command: /had",
-        "enable": true
+        "enable": false
       },
       "sit": {
         "Sit@class-documentation": "This module provides `/sit` command, and the ability to sit by right-click any chair.\n\nCommand: /sit\n\nNote:\n- You can only right-click to sit on the ChairBlock/SlabBlock.\n- You can sit on any block using `/sit` command, like, sitting on the bed...\n\n",
-        "enable": true,
+        "enable": false,
         "allow_right_click_sit": true,
         "allow_sneaking_to_sit": false,
         "require_empty_hand_to_sit": false,
@@ -469,99 +468,99 @@
       },
       "heal": {
         "Heal@class-documentation": "Command: /heal",
-        "enable": true
+        "enable": false
       },
       "lore": {
         "Lore@class-documentation": "Allows you to custom lore in your hand.\n\nCommand: /lore\n\nExample 1: `/lore set \u003crainbow\u003ethe first line\u003cnewline\u003e\u003cbold\u003e\u003cgreen\u003ethe second`\n\n\n",
-        "enable": true
+        "enable": false
       },
       "more": {
         "More@class-documentation": "Command: /more",
-        "enable": true
+        "enable": false
       },
       "ping": {
         "Ping@class-documentation": "Command: /ping",
-        "enable": true
+        "enable": false
       },
       "realname": {
         "Realname@class-documentation": "Command: /realname",
-        "enable": true
+        "enable": false
       },
       "nickname": {
         "Nickname@class-documentation": "Command: /nickname\n\nTips:\n- You can query real name using `realname module`\n- To show the `nickname`, you need to use `%player:displayname%` or `%player:displayname_visual%` placeholders.\n\n",
-        "enable": true
+        "enable": false
       },
       "repair": {
         "Repair@class-documentation": "Command: /repair",
-        "enable": true
+        "enable": false
       },
       "reply": {
         "Reply@class-documentation": "This module provides `/reply` command, which replys the recent player who `/msg` you",
-        "enable": true
+        "enable": false
       },
       "seen": {
         "Seen@class-documentation": "Command: /seen",
-        "enable": true
+        "enable": false
       },
       "suicide": {
         "Suicide@class-documentation": "Command: /suicide",
-        "enable": true
+        "enable": false
       },
       "top": {
         "Top@class-documentation": "Command: /top\n\nGo up to the ground conveniently !\n",
-        "enable": true
+        "enable": false
       },
       "send_message": {
         "SendMessage@class-documentation": "Command: /send-message\n",
-        "enable": true
+        "enable": false
       },
       "send_broadcast": {
         "SendBroadcast@class-documentation": "Command: /send-broadcast\n",
-        "enable": true
+        "enable": false
       },
       "send_actionbar": {
         "SendActionBar@class-documentation": "Command: /send-actionbar\n",
-        "enable": true
+        "enable": false
       },
       "send_title": {
         "SendTitle@class-documentation": "Command: /send-title\n\nArgument:\n- --mainTitle\n- --subTitle\n- --fadeInTicks\n- --stayTicks\n- --fadeOutTIcks\n\nExample 1: `/send-title SakuraWald --mainTitle \"\u003crainbow\u003eHello\" --subTitle \"\u003cblue\u003eWorld\" --fadeInTicks 60 --stayTicks 60 --fadeOutTicks 60`\n\nExample 2: `/foreach send-title SakuraWald --mainTitle \"\u003crainbow\u003eHello %player:name%\"`\n\n",
-        "enable": true
+        "enable": false
       },
       "send_toast": {
         "SendToast@class-documentation": "Command: /send-toast\n\nArgument:\n- --icon\n- --toastType\n\nExample 1: `/send-toast Steve --icon minecraft:golden_axe --toastType GOAL \u003crainbow\u003e hello %player:name%`\n\n",
-        "enable": true
+        "enable": false
       },
       "trashcan": {
         "TrashCan@class-documentation": "Command: /trashcan",
-        "enable": true
+        "enable": false
       },
       "tppos": {
         "Tppos@class-documentation": "The unified teleport command.\n\nArgument:\n- --dimension: target dimension\n- --x: target x\n- --y: target y\n- --z: target z\n- --yaw: target yaw\n- --pitch: target pitch\n- --centerX: centerX for rtp\n- --centerZ: centerZ for rtp\n- --circle: rtp shape, circle or rectangle\n- --minRange: rtp min range\n- --maxRange: rtp max range\n- --minY: rtp min Y\n- --maxY: rtp max Y\n- --maxTryTimes: rtp max try times.\n\nNote:\n- If you specify the `--x`, `--y` or `--z` argument, then the command will teleport to a `fix position`, or else to `random position`.\n\nCommand: /tppos\n",
-        "enable": true
+        "enable": false
       },
       "warp": {
         "Warp@class-documentation": "Command: /warp",
-        "enable": true
+        "enable": false
       },
       "burn": {
         "Burn@class-documentation": "Command: /burn",
-        "enable": true
+        "enable": false
       },
       "help_op": {
         "HelpOp@class-documentation": "Command: /helpop",
-        "enable": true
+        "enable": false
       },
       "near": {
         "Near@class-documentation": "Command: /near",
-        "enable": true
+        "enable": false
       },
       "jump": {
         "Jump@class-documentation": "Command: /jump",
-        "enable": true
+        "enable": false
       },
       "compass": {
         "Compass@class-documentation": "Command: /compass",
-        "enable": true
+        "enable": false
       }
     },
     "command_spy": {
