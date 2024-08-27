@@ -110,6 +110,46 @@
         "enable": true
       }
     },
+    "nametag": {
+      "Nametag@class-documentation": "Provides nametag custom.\n\nExample 1:\nSet `background` to standard BLUE\n```\n\"background\": -16776961\n```\n\nExample 2:\nSet `half transparency`\n```\n\"text_opacity\": 128\n```\n\nExample 3:\nScale the whole size of text into double\n```\n\"scale\": {\n  \"x\": 2.0,\n  \"y\": 2.0,\n  \"z\": 2.0\n},\n```\n\nNote:\n- Minecraft display entity: https://minecraft.wiki/w/Display\n\n",
+      "enable": false,
+      "update_cron": "* * * ? * *",
+      "style": {
+        "text": "\u003c#B1B2FF\u003e%fuji:player_playtime%🔥 %fuji:player_mined%⛏ %fuji:player_placed%🔳 %fuji:player_killed%🗡 %fuji:player_moved%🌍\n\u003cdark_green\u003e%player:displayname_visual%",
+        "offset": {
+          "x": 0.0,
+          "y": 0.2,
+          "z": 0.0
+        },
+        "size": {
+          "height": 0.0,
+          "width": 0.0
+        },
+        "scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "brightness": {
+          "override_brightness": false,
+          "block": 15,
+          "sky": 15
+        },
+        "shadow": {
+          "shadow": false,
+          "shadow_radius": 0.0,
+          "shadow_strength": 1.0
+        },
+        "color": {
+          "background": 1073741824,
+          "text_opacity": "-1"
+        }
+      },
+      "render": {
+        "see_through_blocks": false,
+        "view_range": 1.0
+      }
+    },
     "tab_list": {
       "TabList@class-documentation": "This module provides tab-list custom.\n\n",
       "enable": false,

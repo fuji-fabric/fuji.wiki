@@ -562,6 +562,195 @@
 >>>> 
 >>> 
 >> 
+>>> **nametag**
+>>>  `module`
+>>> 
+>>> <table><tr><td>
+>>> 
+>>> Provides nametag custom.
+>>> 
+>>> 
+>>> 
+>>> Example 1:
+>>> 
+>>> Set `background` to standard BLUE
+>>> 
+>>> ```
+>>> 
+>>> "background": -16776961
+>>> 
+>>> ```
+>>> 
+>>> 
+>>> 
+>>> Example 2:
+>>> 
+>>> Set `half transparency`
+>>> 
+>>> ```
+>>> 
+>>> "text_opacity": 128
+>>> 
+>>> ```
+>>> 
+>>> 
+>>> 
+>>> Example 3:
+>>> 
+>>> Scale the whole size of text into double
+>>> 
+>>> ```
+>>> 
+>>> "scale": {
+>>> 
+>>>   "x": 2.0,
+>>> 
+>>>   "y": 2.0,
+>>> 
+>>>   "z": 2.0
+>>> 
+>>> },
+>>> 
+>>> ```
+>>> 
+>>> 
+>>> 
+>>> Note:
+>>> 
+>>> - Minecraft display entity: https://minecraft.wiki/w/Display
+>>>
+>>> </td></tr></table>
+>>> 
+>>> ```json
+>>> "enable": false
+>>> ```
+>>> 
+>>> 
+>>> ```json
+>>> "update_cron": "* * * ? * *"
+>>> ```
+>>> 
+>>> 
+>>>> **style**
+>>>> 
+>>>> ```json
+>>>> "text": "<#B1B2FF>%fuji:player_playtime%🔥 %fuji:player_mined%⛏ %fuji:player_placed%🔳 %fuji:player_killed%🗡 %fuji:player_moved%🌍\n<dark_green>%player:displayname_visual%"
+>>>> ```
+>>>> 
+>>>> 
+>>>>> **offset**
+>>>>> 
+>>>>> ```json
+>>>>> "x": 0.0
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "y": 0.2
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "z": 0.0
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **size**
+>>>>> 
+>>>>> ```json
+>>>>> "height": 0.0
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "width": 0.0
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **scale**
+>>>>> 
+>>>>> ```json
+>>>>> "x": 1.0
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "y": 1.0
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "z": 1.0
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **brightness**
+>>>>> 
+>>>>> ```json
+>>>>> "override_brightness": false
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "block": 15
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "sky": 15
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **shadow**
+>>>>> 
+>>>>> ```json
+>>>>> "shadow": false
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "shadow_radius": 0.0
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "shadow_strength": 1.0
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>>>> **color**
+>>>>> 
+>>>>> ```json
+>>>>> "background": 1073741824
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>>> ```json
+>>>>> "text_opacity": "-1"
+>>>>> ```
+>>>>> 
+>>>>> 
+>>>> 
+>>> 
+>>>> **render**
+>>>> 
+>>>> ```json
+>>>> "see_through_blocks": false
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "view_range": 1.0
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>> 
 >>> **tab_list**
 >>>  `module`
 >>> 
