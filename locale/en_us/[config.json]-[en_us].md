@@ -838,14 +838,90 @@
 >>>> </td></tr></table>
 >>>> 
 >>>> 
+>>> 
+>>>> **afk_event**
+>>>> 
 >>>> <table><tr><td>
 >>>> 
->>>> Should we kick a player if he is afk ?
+>>>> Execute commands on afk evnets.
+>>>> 
+>>>> 
+>>>> 
+>>>> Example 1: kick the player if he enters afk state.
+>>>> 
+>>>> ```
+>>>> 
+>>>> "on_enter_afk": [
+>>>> 
+>>>>   "send-broadcast <gold>Player %player:name% is now afk",
+>>>> 
+>>>>   "kick %player:name% You are kicked beacause on afk."
+>>>> 
+>>>> ]
+>>>> 
+>>>> ```
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "on_enter_afk": ["send-broadcast <gold>Player %player:name% is now afk"]
+>>>> ```
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "on_leave_afk": ["send-broadcast <gold>Player %player:name% is no longer afk","effect give %player:name% minecraft:absorption 5 4"]
+>>>> ```
+>>>> 
+>>>> 
+>>> 
+>>>> **effect**
+>>>>  `module`
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Afk effects are applied if a player enters afk state.
+>>>>
+>>>> </td></tr></table>
+>>>> 
+>>>> ```json
+>>>> "enable": true
+>>>> ```
+>>>> 
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Immune to all damage?
 >>>>
 >>>> 
 >>>> 
 >>>> ```json
->>>> "kick_player": false
+>>>> "invulnerable": true
+>>>> ```
+>>>> 
+>>>> </td></tr></table>
+>>>> 
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Can be targeted by a hostile entity ?
+>>>>
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "targetable": false
+>>>> ```
+>>>> 
+>>>> </td></tr></table>
+>>>> 
+>>>> 
+>>>> <table><tr><td>
+>>>> 
+>>>> Can be moved if in afk state ?
+>>>>
+>>>> 
+>>>> 
+>>>> ```json
+>>>> "moveable": false
 >>>> ```
 >>>> 
 >>>> </td></tr></table>

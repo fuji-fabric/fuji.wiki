@@ -171,9 +171,29 @@
       "afk_checker@field-documentation": "The afk checker is a timer to check and mark the player\u0027s recently active time.",
       "afk_checker": {
         "cron@field-documentation": "The cron to define how the afk_checker is triggered.",
-        "cron": "0 0/5 * ? * *",
-        "kick_player@field-documentation": "Should we kick a player if he is afk ?",
-        "kick_player": false
+        "cron": "0 0/5 * ? * *"
+      },
+      "afk_event": {
+        "AfkEvent@class-documentation": "Execute commands on afk evnets.\n\nExample 1: kick the player if he enters afk state.\n```\n\"on_enter_afk\": [\n  \"send-broadcast \u003cgold\u003ePlayer %player:name% is now afk\",\n  \"kick %player:name% You are kicked beacause on afk.\"\n]\n```\n\n",
+        "on_enter_afk@skip-walk": "list type",
+        "on_enter_afk": [
+          "send-broadcast \u003cgold\u003ePlayer %player:name% is now afk"
+        ],
+        "on_leave_afk@skip-walk": "list type",
+        "on_leave_afk": [
+          "send-broadcast \u003cgold\u003ePlayer %player:name% is no longer afk",
+          "effect give %player:name% minecraft:absorption 5 4"
+        ]
+      },
+      "effect": {
+        "AfkEffect@class-documentation": "Afk effects are applied if a player enters afk state.\n",
+        "enable": true,
+        "invulnerable@field-documentation": "Immune to all damage?",
+        "invulnerable": true,
+        "targetable@field-documentation": "Can be targeted by a hostile entity ?",
+        "targetable": false,
+        "moveable@field-documentation": "Can be moved if in afk state ?",
+        "moveable": false
       }
     },
     "rtp": {
