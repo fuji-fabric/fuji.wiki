@@ -4,4 +4,5 @@
 * [Permission & Meta](./PermissionAndMeta)
 * [Transformer](./Transformer)
 * [Development](./Development)
+* [Recommended Server-side mods](./RecommendedServerSideMods.md)
 * [FAQ](./FAQ)
