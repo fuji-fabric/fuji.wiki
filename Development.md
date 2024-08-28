@@ -24,7 +24,7 @@ All the packages are ordered `by feature` at first, and `by role` at second.
 
 For example, you will see the structure like:
 ```
-- B module
+- A module
 -- gui
 
 - B module
