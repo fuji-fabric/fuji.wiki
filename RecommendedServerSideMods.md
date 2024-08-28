@@ -2,10 +2,12 @@
 
 ## Explanation
 > [!TIP]
-> The suggestion are personal, you can make decision according to your preference.
+> The suggestion is personal, you can make decision according to your preference.
 
-Here is some mods that existing and recommended to use, which can make your like easier in fabric server-side crafting.
+Here is some mods that existing and recommended to use, which can make your life easier in fabric server-side crafting.
+
 Note that fuji doesn't require these mods installed to work, and some of these mods have the same functionality as fuji.
+
 If you want to taste something difference, and if some of the mods provides a better experience than fuji, then you can just disable the module in fuji, and go use it.
 
 ## Mods list
