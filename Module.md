@@ -1,4 +1,3 @@
 # Modules
 
-> [!CAUTION]
-> _**This is page is outdated, read [configuration](https://github.com/sakurawald/fuji-fabric/wiki/Configuration)**_
+You can download a copy of [fuji-manual.pdf](https://github.com/sakurawald/fuji-fabric/raw/dev/docs/release/fuji.pdf)
