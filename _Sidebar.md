@@ -1,8 +1,0 @@
-* [Home](./Home)
-* [Concept](./Concept)
-* [Configuration](./Configuration)
-* [Permission & Meta](./PermissionAndMeta)
-* [Transformer](./Transformer)
-* [Development](./Development)
-* [Recommended Server-side mods](./RecommendedServerSideMods)
-* [FAQ](./FAQ)
