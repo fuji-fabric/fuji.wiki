@@ -1,1 +1,2 @@
-Download a copy of [fuji-manual.pdf](https://github.com/sakurawald/fuji-fabric/raw/dev/docs/release/fuji.pdf)
+- For the **core** documentation, please refer to the [Fuji Manual (PDF)](https://github.com/sakurawald/fuji/raw/dev/docs/release/fuji.pdf).
+- For the **modules** documentation, please visit the [online documentation site](https://fuji-fabric.github.io).
